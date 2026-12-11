@@ -1,0 +1,1452 @@
+{
+  "schema": "realmonsters.lifecycle/0.2",
+  "updatedAt": "2026-12-11",
+  "entries": [
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "18",
+      "status": "eol",
+      "releaseDate": "2022-04-19",
+      "eolDate": "2025-04-30",
+      "replacement": "24 or 26",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "18.x | End-of-Life | Hydrogen | 2022-04-19 | 2022-10-25 | 2023-10-18 | 2025-04-30",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "README table \"End-of-Life Releases\".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "20",
+      "status": "eol",
+      "releaseDate": "2023-04-18",
+      "eolDate": "2026-04-30",
+      "replacement": "24 or 26",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "20.x | End-of-Life | Iron | 2023-04-18 | 2023-10-24 | 2024-10-22 | 2026-04-30",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "README table \"End-of-Life Releases\".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "22",
+      "status": "maintenance",
+      "releaseDate": "2024-04-24",
+      "eolDate": "2027-04-30",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "22.x | Maintenance LTS | Jod | 2024-04-24 | 2024-10-29 | 2025-10-21 | 2027-04-30",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Maintenance LTS since 2025-10-21; end-of-life 2027-04-30. \"Dates are subject to change.\"",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "23",
+      "status": "eol",
+      "releaseDate": "2024-10-15",
+      "eolDate": "2025-06-01",
+      "replacement": "24 or 26",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "23.x | End-of-Life | | 2024-10-15 | - | 2025-04-01 | 2025-06-01",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Odd-numbered line, never LTS. README table \"End-of-Life Releases\".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "24",
+      "status": "maintenance",
+      "releaseDate": "2025-05-06",
+      "eolDate": "2028-04-30",
+      "type": "info",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "24.x | Maintenance LTS | Krypton | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Maintenance LTS since 2026-10-20. Merged from two earlier rows. Deprecations that took effect in v24 (https://nodejs.org/api/deprecations.html, checked 2026-12-10): DEP0169 url.parse() \"v24.0.0 | Application deprecation.\" (use the WHATWG URL API).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "25",
+      "status": "eol",
+      "releaseDate": "2025-10-15",
+      "eolDate": "2026-06-01",
+      "replacement": "26",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "25.x | End-of-Life | | 2025-10-15 | - | 2026-04-01 | 2026-06-01",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Odd-numbered line, never LTS. README table \"End-of-Life Releases\".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "26",
+      "status": "supported",
+      "releaseDate": "2026-05-05",
+      "eolDate": "2029-04-30",
+      "type": "info",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "26.x | Active LTS | Lithium | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Active LTS since 2026-10-28; maintenance starts 2027-10-20. Merged from two earlier rows. Breaking in v26 (https://nodejs.org/api/deprecations.html, checked 2026-12-10): DEP0063 ServerResponse.prototype.writeHeader() \"v26.0.0 | End-of-Life.\" (use writeHead()). The earlier notes about the http upgrade event and --experimental-transform-types were not re-checked.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "27",
+      "status": "preview",
+      "eolDate": "2030-04-30",
+      "type": "info",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "27.x | Alpha | | 2026-10-28 | 2027-04-22 | 2027-10-20 | 2030-04-30",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Alpha since 2026-10-28; first Current release planned 2027-04-22, LTS 2027-10-20. From Node.js 27 every line is promoted to LTS. \"Dates are subject to change.\"",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.9",
+      "status": "eol",
+      "releaseDate": "2020-10-05",
+      "eolDate": "2025-10-31",
+      "replacement": "3.13 or 3.14",
+      "type": "eol",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.9 | PEP 596 | end-of-life | 2020-10-05 | 2025-10-31 | Łukasz Langa",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.10",
+      "status": "eol",
+      "releaseDate": "2021-10-04",
+      "eolDate": "2026-10-01",
+      "replacement": "3.13 or 3.14",
+      "type": "eol",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.10 | PEP 619 | end-of-life | 2021-10-04 | 2026-10-01 | Pablo Galindo Salgado",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.11",
+      "status": "maintenance",
+      "releaseDate": "2022-10-24",
+      "replacement": "3.13 or 3.14",
+      "type": "eol",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.11 | PEP 664 | security | 2022-10-24 | 2027-10 | Pablo Galindo Salgado",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Security fixes only, source-only releases. End of life is given as a month (2027-10) with no day, so eolDate is left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.12",
+      "status": "maintenance",
+      "releaseDate": "2023-10-02",
+      "type": "info",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.12 | PEP 693 | security | 2023-10-02 | 2028-10 | Thomas Wouters",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Security fixes only. End of life is given as a month (2028-10) with no day, so eolDate is left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.13",
+      "status": "maintenance",
+      "releaseDate": "2024-10-07",
+      "type": "info",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.13 | PEP 719 | security | 2024-10-07 | 2029-10 | Thomas Wouters",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Security fixes only (moved from bugfix after two years). End of life is given as a month (2029-10) with no day, so eolDate is left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.14",
+      "status": "supported",
+      "releaseDate": "2025-10-07",
+      "type": "info",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.14 | PEP 745 | bugfix | 2025-10-07 | 2030-10 | Hugo van Kemenade",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Bugfix phase. End of life is given as a month (2030-10) with no day, so eolDate is left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.15",
+      "status": "supported",
+      "releaseDate": "2026-10-09",
+      "type": "info",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.15 | PEP 790 | bugfix | 2026-10-09 | 2031-10 | Hugo van Kemenade",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Bugfix phase; latest stable line. End of life is given as a month (2031-10) with no day, so eolDate is left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "13",
+      "status": "eol",
+      "releaseDate": "2020-09-24",
+      "eolDate": "2025-11-13",
+      "replacement": "17, 18 or 19",
+      "type": "eol",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "13 | 13.23 | No | September 24, 2020 | November 13, 2025",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "14",
+      "status": "eol",
+      "releaseDate": "2021-09-30",
+      "eolDate": "2026-11-12",
+      "type": "eol",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "14 | 14.25 | No | September 30, 2021 | November 12, 2026",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Final minor release 14.25; the versioning page now lists 14 as not supported.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "15",
+      "status": "supported",
+      "releaseDate": "2022-10-13",
+      "eolDate": "2027-11-11",
+      "replacement": "17, 18 or 19",
+      "type": "eol",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "15 | 15.20 | Yes | October 13, 2022 | November 11, 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Next line to reach end of life (final release 2027-11-11).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "16",
+      "status": "supported",
+      "releaseDate": "2023-09-14",
+      "eolDate": "2028-11-09",
+      "type": "info",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "16 | 16.16 | Yes | September 14, 2023 | November 9, 2028",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "17",
+      "status": "supported",
+      "releaseDate": "2024-09-26",
+      "eolDate": "2029-11-08",
+      "type": "info",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "17 | 17.12 | Yes | September 26, 2024 | November 8, 2029",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "18",
+      "status": "supported",
+      "releaseDate": "2025-09-25",
+      "eolDate": "2030-11-14",
+      "type": "info",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "18 | 18.7 | Yes | September 25, 2025 | November 14, 2030",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Upgrade notes (https://www.postgresql.org/docs/18/release-18.html, checked 2026-12-10): \"Deprecate MD5 password authentication\"; \"Change initdb default to enable data checksums\".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "19",
+      "status": "supported",
+      "releaseDate": "2026-11-19",
+      "eolDate": "2031-11-19",
+      "type": "info",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "19 | 19.0 | Yes | November 19, 2026 | November 19, 2031",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Generally available since 2026-11-19 (was preview). Upgrade notes (https://www.postgresql.org/docs/19/release-19.html, checked 2026-12-10): \"Change JIT to be disabled by default\"; \"Change default of max_locks_per_transaction from 64 to 128\"; \"Remove RADIUS support\"; warning after successful MD5 password authentication.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "20.04",
+      "status": "eol",
+      "replacement": "24.04 or 26.04",
+      "type": "eol",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "Ubuntu 20.04 LTS Released: Apr 2020 | Standard security maintenance May 2025",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Released Apr 2020; standard security maintenance ends May 2025. The page gives months only, so releaseDate and eolDate are left unset. Paid coverage (Ubuntu Pro) continues to May 2030.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "22.04",
+      "status": "supported",
+      "replacement": "24.04 or 26.04",
+      "type": "eol",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "Ubuntu 22.04 LTS Released: Apr 2022 | Standard security maintenance May 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Released Apr 2022; standard security maintenance ends May 2027. The page gives months only, so releaseDate and eolDate are left unset. Next LTS to leave standard support.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "24.04",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "Ubuntu 24.04 LTS Released: Apr 2024 | Standard security maintenance May 2029",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Released Apr 2024; standard security maintenance ends May 2029. The page gives months only, so releaseDate and eolDate are left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "26.04",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "Ubuntu 26.04 LTS Released: Apr 2026 | Standard security maintenance May 2031",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Released Apr 2026; standard security maintenance ends May 2031. The page gives months only, so releaseDate and eolDate are left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "26.10",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "Ubuntu 26.10 Released: Oct 2026 | Standard security maintenance Jul 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Released Oct 2026; standard security maintenance ends Jul 2027. The page gives months only, so releaseDate and eolDate are left unset. Interim release (nine months of support).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/debian",
+      "cycle": "11",
+      "status": "eol",
+      "releaseDate": "2021-08-14",
+      "eolDate": "2026-08-31",
+      "replacement": "13",
+      "type": "eol",
+      "source": {
+        "url": "https://www.debian.org/releases/",
+        "quote": "11 | Bullseye | 2021-08-14 | 2024-08-14 | 2026-08-31 | 2031-06-30 | Archived release, under third-party paid extended LTS support",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "eolDate is the \"End of LTS\" column (2026-08-31); regular security support ended 2024-08-14. Paid third-party ELTS runs to 2031-06-30.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/debian",
+      "cycle": "12",
+      "status": "maintenance",
+      "releaseDate": "2023-06-10",
+      "eolDate": "2028-06-30",
+      "replacement": "13",
+      "type": "info",
+      "source": {
+        "url": "https://www.debian.org/releases/",
+        "quote": "12 | Bookworm | 2023-06-10 | 2026-07-11 | 2028-06-30 | 2033-06-30 | Current oldstable release, under LTS support",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Regular security-team support ended 2026-07-11; now under LTS until 2028-06-30 (eolDate is the \"End of LTS\" column).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/debian",
+      "cycle": "13",
+      "status": "supported",
+      "releaseDate": "2025-08-09",
+      "eolDate": "2030-06-30",
+      "type": "info",
+      "source": {
+        "url": "https://www.debian.org/releases/",
+        "quote": "13 | Trixie | 2025-08-09 | 2028-08-09 | 2030-06-30 | 2035-06-30 | Current stable release",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Regular support ends 2028-08-09, then LTS until 2030-06-30 (eolDate is the \"End of LTS\" column).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "1.0.2",
+      "status": "eol",
+      "replacement": "3.5",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/policies/releasestrat/",
+        "quote": "Versions 3.0, 1.1.1 and 1.0.2 are no longer supported.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "No date on the release strategy page. Paid extended support is available from the vendor.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "1.1.1",
+      "status": "eol",
+      "replacement": "3.5",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/policies/releasestrat/",
+        "quote": "Versions 3.0, 1.1.1 and 1.0.2 are no longer supported.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "No date on the release strategy page. Paid extended support is available from the vendor.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.0",
+      "status": "eol",
+      "releaseDate": "2021-09-07",
+      "eolDate": "2026-09-07",
+      "replacement": "3.5",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-09-16-eol30/",
+        "quote": "OpenSSL 3.0 has reached its EOL as of 7 September 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.2",
+      "status": "eol",
+      "releaseDate": "2023-11-23",
+      "eolDate": "2025-11-23",
+      "replacement": "3.5",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-corporation.org/lifecycle.html",
+        "quote": "3.2 | Non-LTS | Released | 23 Nov 2023 | Until | 23 Nov 2025 | End of life",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Source is the OpenSSL Corporation lifecycle page (linked from openssl-library.org/source/); its cells are joined here with \" | \".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.3",
+      "status": "eol",
+      "releaseDate": "2024-04-09",
+      "eolDate": "2026-04-09",
+      "replacement": "3.5",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-corporation.org/lifecycle.html",
+        "quote": "3.3 | Non-LTS | Released | 09 Apr 2024 | Until | 09 Apr 2026 | End of life",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Source is the OpenSSL Corporation lifecycle page (linked from openssl-library.org/source/); its cells are joined here with \" | \".",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.4",
+      "status": "eol",
+      "releaseDate": "2024-10-22",
+      "eolDate": "2026-10-22",
+      "replacement": "3.5",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-11-01-eol34-36/",
+        "quote": "OpenSSL 3.4 has reached its EOL as of 22 October 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.5",
+      "status": "supported",
+      "eolDate": "2030-04-08",
+      "type": "info",
+      "source": {
+        "url": "https://openssl-library.org/policies/releasestrat/",
+        "quote": "Version 3.5 will be supported until 2030-04-08 (LTS)",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Current LTS line.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.6",
+      "status": "eol",
+      "releaseDate": "2025-10-01",
+      "eolDate": "2026-11-01",
+      "replacement": "3.5 or 4.1",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-11-01-eol34-36/",
+        "quote": "OpenSSL 3.6 has reached its EOL as of 1 November 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "4.0",
+      "status": "supported",
+      "eolDate": "2027-05-14",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/policies/releasestrat/",
+        "quote": "Version 4.0 will be supported until 2027-05-14",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Non-LTS line (13 months of support). 4.0 was a major release, so expect API changes when moving from 3.x.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "4.1",
+      "status": "supported",
+      "eolDate": "2027-11-23",
+      "type": "info",
+      "source": {
+        "url": "https://openssl-library.org/policies/releasestrat/",
+        "quote": "Version 4.1 will be supported until 2027-11-23",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Non-LTS line. The policy page says the next LTS and the 5.0 major release (October 2027) follow.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mysql",
+      "cycle": "5.7",
+      "status": "eol",
+      "replacement": "8.4",
+      "type": "eol",
+      "source": {
+        "url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf",
+        "quote": "MySQL Database 5.7 | Oct 2015 | Oct 2020 | Oct 2023 | Indefinite",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Oracle Lifetime Support Policy PDF (effective December 4, 2026), table \"Oracle MySQL Releases\", columns: Release | GA Date | Premier Support Ends | Extended Support Ends | Sustaining Support Ends. Months only, so dates are left unset. Premier ended Oct 2020, Extended ended Oct 2023.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mysql",
+      "cycle": "8.0",
+      "status": "eol",
+      "replacement": "8.4",
+      "type": "eol",
+      "source": {
+        "url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf",
+        "quote": "MySQL Database 8.0 | Apr 2018 | Apr 2025 | Apr 2026 | Indefinite",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Oracle Lifetime Support Policy PDF (effective December 4, 2026), table \"Oracle MySQL Releases\", columns: Release | GA Date | Premier Support Ends | Extended Support Ends | Sustaining Support Ends. Months only, so dates are left unset. Premier ended Apr 2025, Extended ended Apr 2026.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mysql",
+      "cycle": "8.4",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf",
+        "quote": "MySQL Database 8.4 | Apr 2024 | Apr 2029 | Apr 2032 | Indefinite",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Oracle Lifetime Support Policy PDF (effective December 4, 2026), table \"Oracle MySQL Releases\", columns: Release | GA Date | Premier Support Ends | Extended Support Ends | Sustaining Support Ends. Months only, so dates are left unset. LTS line: Premier to Apr 2029, Extended to Apr 2032.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mysql",
+      "cycle": "9.7",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf",
+        "quote": "MySQL Database 9.7 | Apr 2026 | Apr 2031 | Apr 2034 | Indefinite",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Oracle Lifetime Support Policy PDF (effective December 4, 2026), table \"Oracle MySQL Releases\", columns: Release | GA Date | Premier Support Ends | Extended Support Ends | Sustaining Support Ends. Months only, so dates are left unset. LTS line: Premier to Apr 2031, Extended to Apr 2034.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "10.5",
+      "status": "eol",
+      "releaseDate": "2020-06-24",
+      "eolDate": "2025-06-24",
+      "replacement": "11.8",
+      "type": "eol",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "10.5 | 24 Jun 2020 | 24 Jun 2025 | 16 Jul 2025 | 16 Jul 2025",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Table \"MariaDB Server long-term release maintenance periods\", columns: Release | GA release date | Community | Enterprise | Extended. eolDate is the Community end of life.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "10.6",
+      "status": "eol",
+      "releaseDate": "2021-07-06",
+      "eolDate": "2026-07-06",
+      "replacement": "11.8",
+      "type": "eol",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "10.6 | 6 Jul 2021 | 6 Jul 2026 | 23 Aug 2028 | 23 Aug 2029",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Table \"MariaDB Server long-term release maintenance periods\", columns: Release | GA release date | Community | Enterprise | Extended. eolDate is the Community end of life. Paid Enterprise maintenance continues to 23 Aug 2028.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "10.11",
+      "status": "supported",
+      "releaseDate": "2023-02-16",
+      "eolDate": "2028-02-16",
+      "replacement": "11.8",
+      "type": "eol",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "10.11 | 16 Feb 2023 | 16 Feb 2028 | 16 Feb 2028 | 16 Feb 2028",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Table \"MariaDB Server long-term release maintenance periods\", columns: Release | GA release date | Community | Enterprise | Extended. eolDate is the Community end of life. Next LTS line to reach community end of life.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "11.4",
+      "status": "supported",
+      "releaseDate": "2024-05-29",
+      "eolDate": "2029-05-29",
+      "type": "info",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "11.4 | 29 May 2024 | 29 May 2029 | 16 Jan 2030 | 16 Jan 2033",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Table \"MariaDB Server long-term release maintenance periods\", columns: Release | GA release date | Community | Enterprise | Extended. eolDate is the Community end of life.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "11.8",
+      "status": "supported",
+      "releaseDate": "2025-06-04",
+      "eolDate": "2028-06-04",
+      "type": "info",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "11.8 | 4 Jun 2025 | 4 Jun 2028 | 22 Oct 2030 | 22 Oct 2033",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Table \"MariaDB Server long-term release maintenance periods\", columns: Release | GA release date | Community | Enterprise | Extended. eolDate is the Community end of life. Community binaries for 3 years; the page says source-only critical fixes continue for 2 more years.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "12.3",
+      "status": "supported",
+      "releaseDate": "2026-05-28",
+      "eolDate": "2029-06-12",
+      "type": "info",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "12.3 | 28 May 2026 | 12 June 2029 | 3 Nov 2031 | 3 Nov 2034",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Table \"MariaDB Server long-term release maintenance periods\", columns: Release | GA release date | Community | Enterprise | Extended. eolDate is the Community end of life. Current LTS line.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "13.0",
+      "status": "supported",
+      "replacement": "13.1",
+      "type": "eol",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "13.0 | May 2026 | Q4 2026",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Rolling release. Table \"MariaDB Server rolling releases\" gives Community EOL as \"Q4 2026\" with no day, so eolDate is left unset; treat it as ending by 2026-12-31.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/mariadb",
+      "cycle": "13.1",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://mariadb.org/about/",
+        "quote": "13.1 | Sep 2026 | Q1 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Rolling release. Community EOL is given as \"Q1 2027\" with no day, so eolDate is left unset.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "6.2",
+      "status": "supported",
+      "eolDate": "2027-04-01",
+      "type": "eol",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 6.2 | Extended | GA | April 1, 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Extended (long-term) line; next extended line to reach end of life.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "7.2",
+      "status": "supported",
+      "eolDate": "2029-12-01",
+      "type": "info",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 7.2 | Extended | GA | December 1, 2029",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "7.4",
+      "status": "supported",
+      "eolDate": "2029-12-01",
+      "type": "info",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 7.4 | Extended | GA | December 1, 2029",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.0",
+      "status": "eol",
+      "eolDate": "2026-12-01",
+      "type": "eol",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.0 | Standard | GA | December 1, 2026",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.2",
+      "status": "supported",
+      "eolDate": "2030-09-01",
+      "type": "info",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.2 | Extended | GA | September 1, 2030",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Extended (long-term) line of the 8.x series.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.4",
+      "status": "eol",
+      "eolDate": "2026-08-10",
+      "replacement": "8.2 or 8.12",
+      "type": "eol",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.4 | Standard | GA | August 10, 2026",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Note: the Redis Software lifecycle page lists Redis 8.4 with EOL January 1, 2027; this entry follows the Open Source page.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.6",
+      "status": "eol",
+      "eolDate": "2026-11-25",
+      "type": "eol",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.6 | Standard | GA | November 25, 2026",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.8",
+      "status": "supported",
+      "eolDate": "2027-01-29",
+      "type": "eol",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.8 | Standard | GA | January 29, 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Standard releases get fixes for 6 months after the following minor version.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.10",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.10 | Standard | GA | TBD",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. EOL date not yet set (TBD).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/redis",
+      "cycle": "8.12",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+        "quote": "Redis 8.12 | Standard | GA | TBD",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Latest line; EOL date not yet set (TBD).",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/nginx",
+      "cycle": "1.26",
+      "status": "eol",
+      "replacement": "1.30",
+      "type": "eol",
+      "source": {
+        "url": "https://nginx.org/en/download.html",
+        "quote": "CHANGES-1.26 | nginx-1.26.3 pgp",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "nginx publishes no end-of-life dates. The download page groups lines as Mainline, Stable and Legacy; this row is under \"Legacy versions\", which we record as eol. No eolDate.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/nginx",
+      "cycle": "1.28",
+      "status": "eol",
+      "replacement": "1.30",
+      "type": "eol",
+      "source": {
+        "url": "https://nginx.org/en/download.html",
+        "quote": "CHANGES-1.28 | nginx-1.28.3 pgp",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "nginx publishes no end-of-life dates. The download page groups lines as Mainline, Stable and Legacy; this row is under \"Legacy versions\", which we record as eol. It became legacy when 1.30.0 stable was released on 2026-04-14 (nginx.org/2026.html). No eolDate.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/nginx",
+      "cycle": "1.30",
+      "status": "supported",
+      "releaseDate": "2026-04-14",
+      "type": "info",
+      "source": {
+        "url": "https://nginx.org/2026.html",
+        "quote": "2026-04-14 | nginx-1.30.0 stable version has been released, incorporating new features and bug fixes from the 1.29.x mainline branch",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Current stable line (download page: \"Stable version\", nginx-1.30.9). nginx publishes no end-of-life date; a stable line is normally replaced each April.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/nginx",
+      "cycle": "1.31",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://nginx.org/en/download.html",
+        "quote": "CHANGES | nginx-1.31.11 pgp",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "nginx publishes no end-of-life dates. The download page groups lines as Mainline, Stable and Legacy; this row is under \"Mainline version\" (nginx-1.31.11). No eolDate.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.18",
+      "status": "eol",
+      "releaseDate": "2023-05-09",
+      "eolDate": "2025-05-09",
+      "replacement": "3.24 or 3.25",
+      "type": "eol",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.18 | 2023-05-09 | 3.18-stable | | 3.18.12 | 3.18.11 | 3.18.10 | 3.18.9 | 3.18.8 | 3.18.7 | 3.18.6 | 3.18.5 | 3.18.4 | 3.18.3 | 3.18.2 | 3.18.0 | • 2025-05-09 | on request",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"on request\").",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.19",
+      "status": "eol",
+      "releaseDate": "2023-12-07",
+      "eolDate": "2025-11-01",
+      "replacement": "3.24 or 3.25",
+      "type": "eol",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.19 | 2023-12-07 | 3.19-stable | | 3.19.9 | 3.19.8 | 3.19.7 | 3.19.6 | 3.19.5 | 3.19.4 | 3.19.3 | 3.19.2 | 3.19.1 | 3.19.0 | • 2025-11-01 | on request",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"on request\").",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.20",
+      "status": "eol",
+      "releaseDate": "2024-05-22",
+      "eolDate": "2026-04-01",
+      "replacement": "3.24 or 3.25",
+      "type": "eol",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.20 | 2024-05-22 | 3.20-stable | | 3.20.10 | 3.20.9 | 3.20.8 | 3.20.7 | 3.20.6 | 3.20.5 | 3.20.4 | 3.20.3 | 3.20.2 | 3.20.1 | 3.20.0 | • 2026-04-01 | on request",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"on request\").",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.21",
+      "status": "eol",
+      "releaseDate": "2024-12-05",
+      "eolDate": "2026-11-01",
+      "type": "eol",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.21 | 2024-12-05 | 3.21-stable | | 3.21.10 | 3.21.9 | 3.21.8 | 3.21.7 | 3.21.6 | 3.21.5 | 3.21.4 | 3.21.3 | 3.21.2 | 3.21.1 | 3.21.0 | • 2026-11-01 | on request",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"on request\").",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.22",
+      "status": "supported",
+      "releaseDate": "2025-05-30",
+      "eolDate": "2027-05-01",
+      "type": "eol",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.22 | 2025-05-30 | 3.22-stable | | 3.22.8 | 3.22.7 | 3.22.6 | 3.22.5 | 3.22.4 | 3.22.3 | 3.22.2 | 3.22.1 | 3.22.0 | • 2027-05-01 | main",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"main\"). Next branch to reach end of support.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.23",
+      "status": "supported",
+      "releaseDate": "2025-12-03",
+      "eolDate": "2027-11-01",
+      "type": "info",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.23 | 2025-12-03 | 3.23-stable | | 3.23.8 | 3.23.7 | 3.23.6 | 3.23.5 | 3.23.4 | 3.23.3 | 3.23.2 | 3.23.0 | • 2027-11-01 | main",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"main\").",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.24",
+      "status": "supported",
+      "releaseDate": "2026-06-09",
+      "eolDate": "2028-06-01",
+      "type": "info",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.24 | 2026-06-09 | 3.24-stable | | 3.24.4 | 3.24.3 | 3.24.2 | 3.24.1 | 3.24.0 | • 2028-06-01 | main",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"main\").",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "runtime:other/alpine",
+      "cycle": "3.25",
+      "status": "supported",
+      "releaseDate": "2026-12-03",
+      "eolDate": "2028-11-01",
+      "type": "info",
+      "source": {
+        "url": "https://alpinelinux.org/releases/",
+        "quote": "v3.25 | 2026-12-03 | 3.25-stable | | 3.25.0 | • 2028-11-01 | main and community",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"main and community\"). Latest stable branch.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "schema": "realmonsters.lifecycle/0.2",
+  "updatedAt": "2026-12-11",
+  "entries": [
+    {
+      "upstream": "github-action:github-actions/*",
+      "cycle": "node20 action runtime",
+      "status": "retired",
+      "retirementDate": "2026-09-23",
+      "replacement": "node24",
+      "type": "breaking",
+      "source": {
+        "url": "https://github.blog/changelog/2026-09-23-deprecation-of-node-20-on-github-actions-runners/",
+        "quote": "This will only work until we upgrade the runner and remove Node20 on September 23rd, 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Editor’s note on the post (August 25, 2026) set the removal date to September 23rd, 2026. Node 24 has no official ARM32 support.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "github-action:github-actions/*",
+      "cycle": "pull_request_target (public repos)",
+      "status": "retired",
+      "retirementDate": "2026-12-02",
+      "replacement": "pull_request, or an Actions event policy that explicitly allows pull_request_target",
+      "type": "security",
+      "source": {
+        "url": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+        "quote": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly allows them.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Enforcement is now in effect (\"The enforcement date hasn't changed.\"). Private and internal repositories are not affected. Earlier announcement: https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "github-action:github-actions/*",
+      "cycle": "ARM32 job execution (hosted runners)",
+      "status": "retired",
+      "retirementDate": "2026-12-08",
+      "type": "breaking",
+      "source": {
+        "url": "https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement/",
+        "quote": "GitHub Actions hosted runners will be ending support for ARM32 job execution on Windows and Linux by 8th Dec 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "New entry. Follows the Node 20 removal, because Node 24 does not support ARM32.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/ubuntu-latest",
+      "cycle": "ubuntu-26.04 migration",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://github.blog/changelog/2026-09-17-ubuntu-26-generally-available-and-latest-migration",
+        "quote": "This migration will roll out gradually between October 19 and November 19, 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "The rollout window has ended, so ubuntu-latest should now resolve to Ubuntu 26.04 (was 24.04). Pin ubuntu-24.04 to stay on the old image.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/ubuntu-22.04",
+      "cycle": "ubuntu-22.04",
+      "status": "deprecated",
+      "deprecationDate": "2026-09-17",
+      "retirementDate": "2027-04-17",
+      "replacement": "ubuntu-24.04",
+      "type": "deprecation",
+      "source": {
+        "url": "https://github.com/actions/runner-images/issues/14254",
+        "quote": "Deprecation will begin on September 17th, 2026 and the images will be fully unsupported by April 17th,, 2027",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Covers ubuntu-22.04 and ubuntu-22.04-arm. Brownouts (jobs fail) on March 23, March 30, April 6 and April 13, 2027, from 14:00 UTC.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/macos-14",
+      "cycle": "macos-14",
+      "status": "retired",
+      "retirementDate": "2026-11-02",
+      "replacement": "macos-15",
+      "type": "eol",
+      "source": {
+        "url": "https://github.blog/changelog/2026-10-01-github-actions-macos-14-runner-image-retirement/",
+        "quote": "The macOS 14 runner image will be retired on November 2, 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "New entry. Labels: macos-14, macos-14-large, macos-14-xlarge. See also https://github.com/actions/runner-images/issues/13518.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/macos-15",
+      "cycle": "macos-15",
+      "status": "deprecated",
+      "deprecationDate": "2027-08-02",
+      "retirementDate": "2027-11-29",
+      "replacement": "macos-26",
+      "type": "deprecation",
+      "source": {
+        "url": "https://github.com/actions/runner-images/issues/15456",
+        "quote": "The deprecation date is August 2, 2027, and the retirement date is November 29, 2027.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "New entry (announced 2026-12-03). Intel and Arm64 images. Proposed brownouts in November 2027. Deprecation has been announced but does not begin until 2027-08-02.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/windows-2025-vs2026",
+      "cycle": "windows-2025-vs2026",
+      "status": "deprecated",
+      "deprecationDate": "2026-12-01",
+      "replacement": "windows-2025",
+      "type": "deprecation",
+      "source": {
+        "url": "https://github.com/actions/runner-images/issues/15373",
+        "quote": "The Visual Studio 2026 image labels `windows-2025-vs2026` and `windows-11-vs2026-arm` will begin deprecation on December 1, 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "New entry. Also covers windows-11-vs2026-arm (move to windows-11-arm). No retirement date is given in the announcement.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.github.com",
+      "cycle": "dependency-graph/sbom (sync)",
+      "status": "retired",
+      "deprecationDate": "2026-05-12",
+      "retirementDate": "2026-11-13",
+      "replacement": "GET .../sbom/generate-report + GET .../sbom/fetch-report/{sbom_uuid}",
+      "type": "deprecation",
+      "source": {
+        "url": "https://docs.github.com/en/rest/dependency-graph/sboms",
+        "quote": "Closing down notice: This operation is closing down and will not be accessible after November 13, 2026.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "The date has passed. The docs page still shows the notice and tells callers to migrate to the asynchronous flow. The 2026-05-12 deprecation date is carried over from the previous file and was not re-checked.",
+      "verification": {
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "64-day certificates",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://letsencrypt.org/2026/10/07/64-day-certs",
+        "quote": "On February 10, 2027, all Let’s Encrypt subscribers will move to certificates with 64 day lifetimes by default",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Effective 2027-02-10; staging switched 2026-10-14. Last 90-day certificate expected to expire May 11, 2027. Renew at about two-thirds of the lifetime rather than a hard-coded day count.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "45-day certificates",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+        "quote": "February 16, 2028: We will further update the classic profile to issue 45-day certificates",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Effective 2028-02-16, with a 7 hour authorization reuse period.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "OCSP",
+      "status": "retired",
+      "retirementDate": "2025-08-06",
+      "type": "deprecation",
+      "source": {
+        "url": "https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life",
+        "quote": "Today we turned off our Online Certificate Status Protocol (OCSP) service",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Post dated 2025-08-06. Revocation information is published through CRLs.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "intermediates R10-R14/E5-E9",
+      "status": "retired",
+      "replacement": "YE1, YE2, YR1, YR2",
+      "type": "breaking",
+      "source": {
+        "url": "https://letsencrypt.org/certificates/",
+        "quote": "These intermediate CAs are no longer being used to issue Subscriber certificates.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "E5-E9 and R10-R14 are listed under \"Retired\". The page says \"We currently maintain four intermediates in active rotation.\" (YE1, YE2, YR1, YR2; YE3 and YR3 are backups). Do not pin intermediates.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "expiry emails",
+      "status": "retired",
+      "retirementDate": "2025-06-04",
+      "type": "deprecation",
+      "source": {
+        "url": "https://letsencrypt.org/2025/01/22/ending-expiration-emails",
+        "quote": "We will be ending this service on June 4, 2025.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Source URL corrected (the quote in the previous file was not on the certificates page).",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "client-auth EKU profile",
+      "status": "retired",
+      "retirementDate": "2026-07-08",
+      "type": "breaking",
+      "source": {
+        "url": "https://letsencrypt.org/docs/profiles/",
+        "quote": "As of July 8, 2026, this profile is no longer available.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "The tlsclient ACME profile. Source URL corrected to the profiles page. Background: https://letsencrypt.org/2025/05/14/ending-tls-client-authentication",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.anthropic.com",
+      "cycle": "anthropic-version 2026-10-21",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://platform.claude.com/docs/en/api/versioning",
+        "quote": "The `temperature`, `top_p`, and `top_k` request parameters are removed. A request that sends any of them returns a 400 error on every model.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Applies when a request sends anthropic-version: 2026-10-21. Migration guide: https://platform.claude.com/docs/en/api/migration-2026-10-21",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.anthropic.com",
+      "cycle": "anthropic-version 2023-06-01",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://platform.claude.com/docs/en/api/versioning",
+        "quote": "* `2023-06-01`",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Still listed under \"Version history\" with no sunset announced. The quote in the previous file is no longer on the page, so it was replaced with the list item from the Markdown twin of the page.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.notion.com",
+      "cycle": "Notion-Version (older versions)",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://developers.notion.com/reference/versioning",
+        "quote": "We don’t currently have any plans to stop supporting older API versions.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Latest version on the page is now 2026-12-01 (upgrade guides for 2026-12-01, 2026-03-11 and 2025-09-03). The JavaScript SDK still defaults to 2025-09-03. The previous notes (pre-2025-09-03 breakage with multiple data sources; enhanced markdown deprecation) were not re-checked.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "node 20 functions",
+      "status": "retired",
+      "deprecationDate": "2026-10-01",
+      "retirementDate": "2026-10-01",
+      "replacement": "24.x or 26.x",
+      "type": "eol",
+      "source": {
+        "url": "https://vercel.com/changelog/node-js-20-is-being-deprecated",
+        "quote": "On October 1, 2026, Node.js 20 will be disabled in Project Settings.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Existing projects on Node.js 20 get an error when a new deployment is created.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "node 22 functions",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://vercel.com/docs/functions/runtimes/node-js/node-js-versions",
+        "quote": "- **22.x**",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Listed under \"Current available versions\" (26.x default, 24.x, 22.x). No deprecation notice for Node.js 22 on Vercel was found. Upstream Node.js 22 reaches end of life 2027-04-30.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "node 26 default (HTTP/2 fetch)",
+      "status": "supported",
+      "releaseDate": "2026-10-29",
+      "type": "behavioral",
+      "source": {
+        "url": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
+        "quote": "Node.js 26 is the default for all new projects.",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "HTTP/2 by default for built-in fetch; to keep HTTP/1.1 set VERCEL_FETCH_DISABLE_H2=1. Existing projects move to 26 on the next deployment if engines.node allows it (such as >=20).",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "edge runtime",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://vercel.com/docs/functions/runtimes/edge",
+        "quote": "We recommend migrating from edge to Node.js for improved performance and",
+        "seenAt": "2026-12-10"
+      },
+      "notes": "Replaces the earlier \"edge functions deprecated\" row, whose quote could not be found. The docs recommend migrating but give no deprecation or removal date.",
+      "verification": {
+        "state": "machine",
+        "method": "migration",
+        "at": "2026-12-10"
+      }
+    }
+  ]
+}
