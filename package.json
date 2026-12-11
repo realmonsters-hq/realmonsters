@@ -22,7 +22,7 @@
     "esbuild": "0.28.2",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "license": "Apache-2.0",
   "repository": {
