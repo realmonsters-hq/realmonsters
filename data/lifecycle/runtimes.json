@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "entries": [
     {
       "upstream": "runtime:other/node",
@@ -50,7 +50,6 @@
       "status": "maintenance",
       "releaseDate": "2024-04-24",
       "eolDate": "2027-04-30",
-      "replacement": "24 or 26",
       "type": "eol",
       "source": {
         "url": "https://github.com/nodejs/Release",
@@ -59,10 +58,10 @@
       },
       "notes": "Maintenance LTS since 2025-10-21; end-of-life 2027-04-30. \"Dates are subject to change.\"",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -328,7 +327,6 @@
       "status": "eol",
       "releaseDate": "2021-09-30",
       "eolDate": "2026-11-12",
-      "replacement": "17, 18 or 19",
       "type": "eol",
       "source": {
         "url": "https://www.postgresql.org/support/versioning/",
@@ -337,10 +335,10 @@
       },
       "notes": "Final minor release 14.25; the versioning page now lists 14 as not supported.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -710,10 +708,10 @@
         "seenAt": "2026-12-10"
       },
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -749,10 +747,10 @@
         "seenAt": "2026-12-10"
       },
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -760,7 +758,6 @@
       "cycle": "4.0",
       "status": "supported",
       "eolDate": "2027-05-14",
-      "replacement": "4.1",
       "type": "eol",
       "source": {
         "url": "https://openssl-library.org/policies/releasestrat/",
@@ -769,10 +766,10 @@
       },
       "notes": "Non-LTS line (13 months of support). 4.0 was a major release, so expect API changes when moving from 3.x.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1029,7 +1026,6 @@
       "cycle": "6.2",
       "status": "supported",
       "eolDate": "2027-04-01",
-      "replacement": "8.2",
       "type": "eol",
       "source": {
         "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
@@ -1038,10 +1034,10 @@
       },
       "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Extended (long-term) line; next extended line to reach end of life.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1087,7 +1083,6 @@
       "cycle": "8.0",
       "status": "eol",
       "eolDate": "2026-12-01",
-      "replacement": "8.2",
       "type": "eol",
       "source": {
         "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
@@ -1096,10 +1091,10 @@
       },
       "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1146,7 +1141,6 @@
       "cycle": "8.6",
       "status": "eol",
       "eolDate": "2026-11-25",
-      "replacement": "8.2 or 8.12",
       "type": "eol",
       "source": {
         "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
@@ -1155,10 +1149,10 @@
       },
       "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1166,7 +1160,6 @@
       "cycle": "8.8",
       "status": "supported",
       "eolDate": "2027-01-29",
-      "replacement": "8.2 or 8.12",
       "type": "eol",
       "source": {
         "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
@@ -1175,10 +1168,10 @@
       },
       "notes": "Redis Open Source \"Supported versions\" table, columns: Version | Release type | Status | EOL Date. Standard releases get fixes for 6 months after the following minor version.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1361,7 +1354,6 @@
       "status": "eol",
       "releaseDate": "2024-12-05",
       "eolDate": "2026-11-01",
-      "replacement": "3.24 or 3.25",
       "type": "eol",
       "source": {
         "url": "https://alpinelinux.org/releases/",
@@ -1370,10 +1362,10 @@
       },
       "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"on request\").",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1382,7 +1374,6 @@
       "status": "supported",
       "releaseDate": "2025-05-30",
       "eolDate": "2027-05-01",
-      "replacement": "3.24 or 3.25",
       "type": "eol",
       "source": {
         "url": "https://alpinelinux.org/releases/",
@@ -1391,10 +1382,10 @@
       },
       "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"main\"). Next branch to reach end of support.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {

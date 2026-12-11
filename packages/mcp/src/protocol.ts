@@ -1,5 +1,4 @@
-// Transport-independent MCP request handling, shared by the local stdio server and the hosted
-// Streamable HTTP server (packages/server). Read-only tools only.
+// Transport-independent MCP request handling for the local stdio server. Read-only tools only.
 import type { ChangeItem, MatchResult } from "@realmonsters/core";
 import type { LifecycleLine } from "../../match/src/changes-core.js";
 import { SERVER_INFO, TOOLS, PROMPTS, planMigrationPrompt, listRisks, getRisk, getImpact, checkUpgrade } from "./tools.js";

@@ -4,8 +4,10 @@
 import { writeFile } from "node:fs/promises";
 import { scan, SCANNER } from "./scan.js";
 
-const HELP = `${SCANNER.name} ${SCANNER.version}
-Usage: realmonsters-scan <dir> [--out <file>] [--quiet]
+const HELP = `realMonsters ${SCANNER.version}
+Usage: realmonsters check [dir] [options]     find the upstream changes that put this repository at risk
+       realmonsters check --help              all check options (--fail-on, --sarif, --report, --json, --data, ...)
+       realmonsters-scan <dir> [--out <file>] [--quiet]
 
 Builds inventory.json for a repository: packages, runtimes, container images,
 GitHub Actions, LLM model IDs and public vendor API hosts, each with file:line evidence.

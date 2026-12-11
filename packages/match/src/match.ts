@@ -25,7 +25,7 @@ interface Subject {
   callSites: CallSite[];
 }
 
-// reposPrefixed: file paths start with the repo directory (the hosted merge does this), so the first segment is not a path hint.
+// reposPrefixed: file paths start with a repository directory (several repositories merged into one inventory), so the first segment is not a path hint.
 export interface MatchOptions { tenant: string; today: string; includeUnverified?: boolean; reposPrefixed?: boolean }
 
 function subjects(inv: Inventory, installs: Install[]): Map<string, Subject> {
@@ -205,9 +205,13 @@ export function match(inv: Inventory, changes: ChangeItem[], opts: MatchOptions,
       const days = c.deadline ? daysBetween(opts.today, c.deadline) : undefined;
       let { level, why } = severityOf(c, usage, days, nonProduction);
       if (versionNote) why = why.replace("declared but not imported, so one level lower", "deployed version unknown, so one level lower");
+      // A platform-wide note (every GitHub Actions workflow, say) cannot tell whether this repository is affected: Info, not an
+      // alert, so a first run is not a wall of maybes (P5). Security items keep their level.
+      if (isBroadWildcard(c.subject) && level > 1 && c.type !== "security") { level = 1; why = why.replace(/; usage unconfirmed, capped at Low$/, "") + "; applies platform-wide and we cannot tell whether your workflows are affected, so shown as Info"; }
       if (v.state === "machine" && level > 2) { level = 2; why += "; not every evidence check passed and no person has reviewed it, so capped at Low"; }
       else if (v.state === "machine") why += "; not every evidence check passed and no person has reviewed it";
       if (v.state === "stale") why += `; source unreachable or changed since ${v.staleSince ?? "recently"}`;
+      if (v.disputed) why += "; a contributor disputes this entry and the maintainer is reviewing it";
       perSubject.push({
         id: "", changeItemId: c.id, subject: s.id, subjects: [s.id], verification: v.state, title: c.title, type: c.type, severity: level, severityLabel: SEVERITY_LABEL[level],
         whyThisSeverity: note && !why.includes(note) ? `${why} (${note})` : why, status: "open", usage,
@@ -217,6 +221,7 @@ export function match(inv: Inventory, changes: ChangeItem[], opts: MatchOptions,
         ...(c.replacement && c.replacementBasis !== "inferred" ? { recommendedTarget: c.replacement } : c.replacement ? { possibleReplacement: c.replacement } : {}),
         ...(c.dateBasis ? { dateBasis: c.dateBasis } : {}), ...(c.onRetirement ? { onRetirement: c.onRetirement } : {}),
         locations: locs, callSites: s.callSites, evidence: c.evidence,
+        ...(v.confirmedBy?.length ? { confirmedBy: v.confirmedBy } : {}), ...(v.disputed ? { disputed: v.disputed } : {}),
       });
     }
     if (perSubject.length) risks.push(mergeRisks(perSubject, "rsk_" + createHash("sha256").update(`${opts.tenant}|${c.id}`).digest("hex").slice(0, 10)));

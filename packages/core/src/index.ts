@@ -94,16 +94,22 @@ export type LifecycleStatus = "supported" | "maintenance" | "deprecated" | "eol"
 /**
  * candidate: not served. machine: extracted, not all checks passed (capped at Low). quote-checked: the vendor quote was found on
  * the live page and contains the id and the date (served in full, labeled "not yet reviewed by a person"). verified: a person
- * reviewed it. stale: the quote has gone from the page. retracted: withdrawn.
+ * reviewed it. community: quote-checked, then confirmed against the vendor page by two contributors, at least one of them a
+ * Checker (scripts/community-tiers.mjs); served like quote-checked, labeled "confirmed by the community". stale: the quote has
+ * gone from the page. retracted: withdrawn.
  */
-export type VerificationState = "candidate" | "machine" | "quote-checked" | "verified" | "stale" | "retracted";
+export type VerificationState = "candidate" | "machine" | "quote-checked" | "community" | "verified" | "stale" | "retracted";
 export interface Verification {
   state: VerificationState;
   by?: string;
   at?: string;                 // ISO time
   pr?: number;
   snapshot?: string;           // sha256 of the raw snapshot the quote was checked against
-  method?: "review" | "self-review" | "migration" | "legacy" | "live-quote-match";
+  method?: "review" | "self-review" | "migration" | "legacy" | "live-quote-match" | "community-check";
+  /** GitHub handles whose /confirm promoted this entry to "community" (two or more, distinct). */
+  confirmedBy?: string[];
+  /** A contributor disputed this entry with a vendor link. Shown with every finding until the maintainer resolves it; never hides it. */
+  disputed?: { at: string; ref: string };
   staleSince?: string;         // ISO date the item became stale
 }
 
@@ -117,8 +123,8 @@ export function verificationOf(e: { verification?: Verification; verified?: bool
 }
 
 /** Served states: everything except candidate and retracted. Trusted states may decide "avoid" and reach High/Critical. */
-export const SERVED_STATES: ReadonlySet<VerificationState> = new Set(["machine", "quote-checked", "verified", "stale"]);
-export const TRUSTED_STATES: ReadonlySet<VerificationState> = new Set(["quote-checked", "verified", "stale"]);
+export const SERVED_STATES: ReadonlySet<VerificationState> = new Set(["machine", "quote-checked", "community", "verified", "stale"]);
+export const TRUSTED_STATES: ReadonlySet<VerificationState> = new Set(["quote-checked", "community", "verified", "stale"]);
 
 /** What a date is: stated by the vendor, the vendor's earliest possible date, or the earliest of several Regions. */
 export type DateBasis = "vendor" | "earliest-possible" | "earliest-region";
@@ -173,6 +179,8 @@ export interface LifecycleEntry {
   aliasOf?: string;
   /** What happens to calls after retirement; absent = unknown. "redirects" requires a quote that states it. */
   onRetirement?: OnRetirement;
+  /** The vendor's own sentence stating what happens after retirement, when \`source.quote\` (the dated row) does not say it. */
+  outcomeSource?: { url: string; quote: string; seenAt: string };
   /** Ids this entry replaces; the dataset build fails if an id vanishes without a tombstone (19 §4.6). */
   supersedes?: string[];
   notes?: string;
@@ -262,6 +270,10 @@ export interface Risk {
   subjects: string[];
   /** Verification state of the change item behind this risk; `machine` risks never file issues. */
   verification: VerificationState;
+  /** For "community": the contributors who confirmed it. */
+  confirmedBy?: string[];
+  /** A contributor disputed the entry; the link is their comment. Never hides the risk. */
+  disputed?: { at: string; ref: string };
   /** A replacement we inferred (not named in the vendor quote): shown as a possibility, never as the target. */
   possibleReplacement?: string;
   dateBasis?: ChangeItem["dateBasis"];
@@ -270,6 +282,7 @@ export interface Risk {
 
 export interface MatchResult {
   schema: "realmonsters.matched/0.1";
+  /** The checked directory's name (\`realmonsters check\` sets it). The field name is kept for compatibility. */
   tenant: string;
   generatedAt: string;
   asOf: string;               // the "today" used for deadlines
@@ -314,6 +327,15 @@ export function safeLabel(s: unknown): string | undefined {
 export function safeUrl(s: unknown): string | undefined {
   if (typeof s !== "string") return undefined;
   try { const u = new URL(s); return u.protocol === "https:" && !u.username && !u.password ? u.href : undefined; } catch { return undefined; }
+}
+
+/**
+ * A vendor quote as readable text. Quotes are stored verbatim, often as a Markdown table row ("| **Jan 14, 2027** | `gpt-4o` |"),
+ * which is right for checking them against the page and wrong for showing them: drop emphasis and code markers, the row's
+ * outer pipes, and show cell breaks as " · ". The words, numbers and ids are unchanged.
+ */
+export function displayQuote(s: unknown, max = 500): string {
+  return cleanText(s, max * 2).replace(/\*\*|__|`/g, "").replace(/^\|\s*|\s*\|$/g, "").replace(/\s*\|\s*/g, " · ").replace(/\s{2,}/g, " ").trim().slice(0, max);
 }
 
 /** Markdown text: markup characters escaped and @mentions defused, so data cannot format, link, embed or ping. */

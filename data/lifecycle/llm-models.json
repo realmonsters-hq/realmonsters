@@ -1,11 +1,11 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "entries": [
     {
       "upstream": "llm-model:openai/gpt-5",
       "cycle": "gpt-5",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -17,16 +17,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-2025-08-07",
       "cycle": "gpt-5-2025-08-07",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -38,16 +38,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-mini",
       "cycle": "gpt-5-mini",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -59,16 +59,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-mini-2025-08-07",
       "cycle": "gpt-5-mini-2025-08-07",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -80,16 +80,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-nano",
       "cycle": "gpt-5-nano",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -101,16 +101,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-nano-2025-08-07",
       "cycle": "gpt-5-nano-2025-08-07",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -122,16 +122,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-pro",
       "cycle": "gpt-5-pro",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -143,16 +143,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/gpt-5-pro-2025-10-06",
       "cycle": "gpt-5-pro-2025-10-06",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -164,16 +164,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/o3",
       "cycle": "o3",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -185,16 +185,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/o3-2025-04-16",
       "cycle": "o3-2025-04-16",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -206,16 +206,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/o3-pro",
       "cycle": "o3-pro",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -227,16 +227,16 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
       "upstream": "llm-model:openai/o3-pro-2025-06-10",
       "cycle": "o3-pro-2025-06-10",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "deprecationDate": "2026-06-11",
       "retirementDate": "2026-12-11",
@@ -248,10 +248,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -269,10 +269,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -290,10 +290,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -311,10 +311,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -332,10 +332,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -353,10 +353,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -374,10 +374,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -395,10 +395,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -416,10 +416,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -437,10 +437,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -458,10 +458,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -479,10 +479,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -500,10 +500,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -521,10 +521,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -542,10 +542,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -563,10 +563,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026). The page lists this family name without a snapshot suffix; the -preview IDs of the family have separate, earlier shutdown rows.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -584,10 +584,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026). The page lists this family name without a snapshot suffix; the -preview IDs of the family have separate, earlier shutdown rows.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -605,10 +605,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -626,10 +626,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -647,10 +647,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -668,10 +668,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -689,10 +689,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026). The page lists this family name without a snapshot suffix; the -preview IDs of the family have separate, earlier shutdown rows.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -710,10 +710,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026). The page lists this family name without a snapshot suffix; the -preview IDs of the family have separate, earlier shutdown rows.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -731,10 +731,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -751,10 +751,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Nov 5, 2026). No model ID is given as a replacement; the page says: The most capable cyber model available to you.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -772,10 +772,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Nov 10, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -793,10 +793,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Nov 10, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -814,10 +814,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Aug 26, 2026). Replacement as listed: gpt-live-transcribe or gpt-transcribe.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -835,10 +835,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Aug 26, 2026). Replacement as listed: gpt-live-transcribe or gpt-transcribe.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -856,10 +856,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Aug 26, 2026). Replacement as listed: gpt-live-transcribe or gpt-transcribe.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -877,10 +877,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Aug 26, 2026). Replacement as listed: gpt-live-transcribe or gpt-transcribe.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -898,10 +898,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Aug 26, 2026). Replacement as listed: gpt-live-transcribe or gpt-transcribe.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -919,10 +919,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -940,10 +940,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -961,10 +961,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -982,10 +982,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1003,10 +1003,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1024,10 +1024,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Dec 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1045,10 +1045,10 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Dec 1, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1066,10 +1066,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 2, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1087,10 +1087,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 2, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1108,10 +1108,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 2, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1129,10 +1129,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 2, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1150,10 +1150,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1171,10 +1171,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1192,10 +1192,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1213,10 +1213,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1234,10 +1234,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1255,10 +1255,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1276,10 +1276,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1297,10 +1297,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1318,10 +1318,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1339,10 +1339,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1360,10 +1360,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1381,10 +1381,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1402,10 +1402,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1423,10 +1423,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1444,10 +1444,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026). Replacement as listed: gpt-image-2.5-sunburst or gpt-image-2.5-flare.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1465,10 +1465,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1486,10 +1486,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1507,10 +1507,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026). Replacement as listed: gpt-5.6-sol (reasoning.mode: pro).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1528,10 +1528,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026). Replacement as listed: gpt-5.6-sol (reasoning.mode: pro).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1549,10 +1549,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1570,10 +1570,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1591,10 +1591,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1612,10 +1612,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -1633,10 +1633,10 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -3555,10 +3555,10 @@
       "notes": "Alias. The deprecations page gives no shutdown date for the bare alias `gpt-4o`, so retirementDate is unset. Its model page says 'Status: Deprecated' with default snapshot `gpt-4o-2024-08-06`, which shuts down on 2027-01-14 (snapshots listed: gpt-4o-2024-11-20 deprecated, gpt-4o-2024-08-06 deprecated, gpt-4o-2024-05-13 shut down). Treat 2027-01-14 as the practical deadline.",
       "aliasOf": "gpt-4o-2024-08-06",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -3575,10 +3575,10 @@
       "notes": "Alias. The deprecations page gives no shutdown date for the bare alias `gpt-4o-mini`, so retirementDate is unset. Its model page says 'Status: Deprecated' with default snapshot `gpt-4o-mini-2024-07-18`, which shuts down on 2027-01-14 (snapshots listed: gpt-4o-mini-2024-07-18 deprecated). Treat 2027-01-14 as the practical deadline.",
       "aliasOf": "gpt-4o-mini-2024-07-18",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -3595,10 +3595,10 @@
       "notes": "Alias. The deprecations page gives no shutdown date for the bare alias `gpt-4.1`, so retirementDate is unset. Its model page says 'Status: Deprecated' with default snapshot `gpt-4.1-2025-04-14`, which shuts down on 2027-01-14 (snapshots listed: gpt-4.1-2025-04-14 deprecated). Treat 2027-01-14 as the practical deadline.",
       "aliasOf": "gpt-4.1-2025-04-14",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -3615,10 +3615,10 @@
       "notes": "Alias. The deprecations page gives no shutdown date for the bare alias `gpt-4.1-mini`, so retirementDate is unset. Its model page says 'Status: Deprecated' with default snapshot `gpt-4.1-mini-2025-04-14`, which shuts down on 2027-01-14 (snapshots listed: gpt-4.1-mini-2025-04-14 deprecated). Treat 2027-01-14 as the practical deadline.",
       "aliasOf": "gpt-4.1-mini-2025-04-14",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -4807,10 +4807,16 @@
       },
       "notes": "Sections 'Model status' and 'Deprecation history' (2026-11-23). Recommended replacement: claude-opus-5-5. Requests fail after the retirement date (404 not_found_error). The retirement includes the dateless alias claude-opus-4-5. Migration guide: https://platform.claude.com/docs/en/models/opus-5-5/migration-guide#migrating-from-claude-opus-45",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -4832,6 +4838,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -4853,6 +4865,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -4924,10 +4942,16 @@
       },
       "notes": "Sections 'Model status' and 'Deprecation history' (2026-09-30). Recommended replacement: claude-sonnet-5-5. Retired on Anthropic-operated platforms; requests fail with a 404 not_found_error. The retirement includes the dateless alias claude-sonnet-4-5. Still available as a deprecated model on Amazon Bedrock (bedrock-runtime), which sets its own dates. Migration guide: https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet-45",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -4949,6 +4973,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -4970,6 +5000,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5027,6 +5063,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5048,6 +5090,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5069,6 +5117,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5090,6 +5144,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5111,6 +5171,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5132,6 +5198,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5153,6 +5225,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5174,6 +5252,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5195,6 +5279,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5216,6 +5306,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5237,6 +5333,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5258,6 +5360,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5279,6 +5387,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5300,6 +5414,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5321,6 +5441,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "quote": "Requests to retired models fail.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -5435,10 +5561,10 @@
       "dateBasis": "earliest-possible",
       "onRetirement": "redirects",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -5634,10 +5760,10 @@
       "notes": "Section 'Gemini 3 models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -5656,10 +5782,10 @@
       "notes": "Section 'Gemini 3 models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -5759,10 +5885,10 @@
       "notes": "Section 'Gemini 2.5 Pro models > Deprecated models'. Vendor text: gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash. API requests are rerouted to the replacement rather than failing. Migration guide: https://aistudio.google.com/docs/whats-new-gemini-3.8#migrate-to-gemini-3-8-flash",
       "onRetirement": "redirects",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -5884,10 +6010,10 @@
       "notes": "Section 'Gemini 2.5 Flash models > Deprecated models'. Vendor text: gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite. API requests are rerouted to the replacement rather than failing. Migration guide: https://aistudio.google.com/docs/whats-new-gemini-3.6#migrate-to-gemini-3-5-flash-lite",
       "onRetirement": "redirects",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6172,10 +6298,10 @@
       "notes": "Section 'Live API models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6274,10 +6400,10 @@
       "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6296,10 +6422,10 @@
       "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6358,10 +6484,16 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'. Vendor text: effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2. API requests are rerouted to the replacement rather than failing.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://aistudio.google.com/docs/deprecations",
+        "quote": "effective November 6, 2026, API requests to `gemini-embedding-2-preview` route to `gemini-embedding-2`",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -6578,10 +6710,10 @@
       "notes": "Section 'Nano Banana models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6809,10 +6941,10 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6830,10 +6962,10 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6851,10 +6983,10 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -6996,10 +7128,16 @@
       },
       "notes": "Section 'Gemini Omni Flash models > Deprecated models'. Vendor text: gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash. API requests are rerouted to the replacement rather than failing.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://aistudio.google.com/docs/deprecations",
+        "quote": "Effective December 10, 2026, API requests to `gemini-omni-1.1-flash` route to `gemini-omni-1.2-flash`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -7017,10 +7155,10 @@
       },
       "notes": "Section 'Gemini Omni Flash models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7115,10 +7253,16 @@
       "notes": "Section 'Lyria models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Vendor text: lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview. No replacement. Page callout: Live Music sessions will fail with WebSocket close errors and REST calls return HTTP 4xx; the SDK live.music.connect methods retire the same day.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      },
+      "onRetirement": "fails",
+      "outcomeSource": {
+        "url": "https://aistudio.google.com/docs/deprecations",
+        "quote": "API requests won't automatically reroute. Live Music sessions will fail with WebSocket close errors, and REST calls to `lyria-realtime-exp` will return HTTP `4xx` errors.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -7235,10 +7379,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Codestral (version 25.08); release date from the model's own page. No alternative is listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7256,10 +7400,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Codestral (version 25.08); release date from the model's own page. Floating alias listed in the same row; Mistral can re-point -latest aliases, so confirm what it resolves to. No alternative is listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7278,10 +7422,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Mistral Large 3 (version 25.12); release date from the model's own page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7300,10 +7444,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Voxtral Mini Transcribe 2 (version 26.02); release date from the model's own page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7322,10 +7466,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Voxtral Mini Transcribe 2 (version 26.02); release date from the model's own page. Floating alias listed in the same row; Mistral can re-point -latest aliases, so confirm what it resolves to.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7344,10 +7488,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Voxtral Mini Transcribe Realtime (version 26.02); release date from the model's own page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7366,10 +7510,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Voxtral Mini Transcribe Realtime (version 26.02); release date from the model's own page. Floating alias listed in the same row; Mistral can re-point -latest aliases, so confirm what it resolves to.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7388,10 +7532,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Voxtral TTS (version 26.03); release date from the model's own page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7410,10 +7554,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Mistral Medium 3.5 (version 26.04); release date from the model's own page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7432,10 +7576,10 @@
       },
       "notes": "'Deprecated & retired models' table, row Mistral Medium 3.5 (version 26.04); release date from the model's own page. Floating alias listed in the same row; Mistral can re-point -latest aliases, so confirm what it resolves to.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7497,10 +7641,10 @@
       },
       "notes": "'Deprecated & retired models' table, row GLM 5.2 (version 5.2); release date from the model's own page. Per Mistral's lifecycle policy, requests to a retired ID either fail with 400 invalid_model or are routed to the Alternative and billed at its price. The model page still labels it 'Deprecated' although the retirement date has passed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -7519,10 +7663,10 @@
       },
       "notes": "'Deprecated & retired models' table, row GLM 5.2 (version 5.2); release date from the model's own page. Per Mistral's lifecycle policy, requests to a retired ID either fail with 400 invalid_model or are routed to the Alternative and billed at its price. The model page still labels it 'Deprecated' although the retirement date has passed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -9528,7 +9672,6 @@
       "status": "deprecated",
       "type": "deprecation",
       "deprecationDate": "2025-09-15",
-      "replacement": "command-a-03-2025",
       "source": {
         "url": "https://docs.cohere.com/docs/models.md",
         "quote": "| `command-r-plus`              | Deprecated Sept 15, 2025 | Alias for `command-r-plus-04-2024`",
@@ -9537,10 +9680,10 @@
       "notes": "Command table on the models page ('Deprecated Sept 15, 2025'); see also Deprecations page entry '2025-09-15'. Alias for command-r-plus-04-2024. No shutdown date is published; Cohere says deprecated models stay available to existing users until a shutdown date is assigned. Cohere recommends command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025.",
       "aliasOf": "command-r-plus-04-2024",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -9549,7 +9692,6 @@
       "status": "deprecated",
       "type": "deprecation",
       "deprecationDate": "2025-09-15",
-      "replacement": "command-a-03-2025",
       "source": {
         "url": "https://docs.cohere.com/docs/models.md",
         "quote": "| `command-r`                   | Deprecated Sept 15, 2025 | Alias for `command-r-03-2024`",
@@ -9558,10 +9700,10 @@
       "notes": "Command table on the models page ('Deprecated Sept 15, 2025'); see also Deprecations page entry '2025-09-15'. Alias for command-r-03-2024. No shutdown date is published; Cohere says deprecated models stay available to existing users until a shutdown date is assigned. Cohere recommends command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025.",
       "aliasOf": "command-r-03-2024",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -10252,6 +10394,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After **May 15, 2026 at 12:00 PM PT**, requests to the retired model slugs above will automatically redirect to `grok-4.3`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10272,6 +10420,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After **May 15, 2026 at 12:00 PM PT**, requests to the retired model slugs above will automatically redirect to `grok-4.3`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10292,6 +10446,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After **May 15, 2026 at 12:00 PM PT**, requests to the retired model slugs above will automatically redirect to `grok-4.3`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10312,6 +10472,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After **May 15, 2026 at 12:00 PM PT**, requests to the retired model slugs above will automatically redirect to `grok-4.3`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10332,6 +10498,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After **May 15, 2026 at 12:00 PM PT**, requests to the retired model slugs above will automatically redirect to `grok-4.3`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10352,6 +10524,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After May 15, requests to `grok-code-fast-1` are routed to `grok-build-0.1`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10372,6 +10550,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "After **May 15, 2026 at 12:00 PM PT**, requests to the retired model slugs above will automatically redirect to `grok-4.3`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10392,6 +10576,12 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+        "quote": "`grok-imagine-image-pro` will be redirected to `grok-imagine-image-quality`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10409,10 +10599,16 @@
       },
       "notes": "Migration guide 'grok-imagine-image-quality retirement on November 2, 2026'; the deprecation date is the start of the 60-day notice. xAI does not fail requests after this date: the slug keeps resolving and is redirected, billed at the target model's price. Redirect target is grok-imagine-image-2.0 with quality low.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
+      },
+      "onRetirement": "redirects",
+      "outcomeSource": {
+        "url": "https://docs.grok.com/developers/migration/imagine-image-quality-nov-2.md",
+        "quote": "After **November 2, 2026**, requests to `grok-imagine-image-quality` are served by `grok-imagine-image-2.0` with `quality` set to `low`.",
+        "seenAt": "2026-12-11"
       }
     },
     {
@@ -10428,10 +10624,10 @@
       },
       "notes": "Release notes, November 2026, 'grok-build-0.1 end of life'. No replacement is named; it was an early-access coding model released in May 2026, and the alias grok-build-latest is now listed on the grok-4.5 model page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11423,10 +11619,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11442,10 +11638,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Deprecated on Azure means existing customers only; new subscriptions cannot deploy it. Fine-tuned: training retires no earlier than 2027-04-14 (existing customers), fine-tuned deployments retire 2027-10-14.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11461,10 +11657,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Deprecated on Azure means existing customers only; new subscriptions cannot deploy it. 2027-04-14 applies to all active base-model inference offers in Azure public cloud (footnote 3); already-retired Regional Standard deployments remain retired. Provisioned deployments are not auto-upgraded. Fine-tuned: training retires no earlier than 2027-04-14 (existing customers), fine-tuned deployments retire 2027-10-14.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11480,10 +11676,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Deprecated on Azure means existing customers only; new subscriptions cannot deploy it. Fine-tuned: training retires no earlier than 2027-04-14 (existing customers), fine-tuned deployments retire 2028-04-13.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11500,10 +11696,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Deprecated on Azure means existing customers only; new subscriptions cannot deploy it. All active offers (Global Standard, Data Zone Standard, Regional/Global/Data Zone Provisioned, Global Batch) retire 2027-01-14; Regional Standard deployments already retired 2026-03-31. Global Standard and Data Zone Standard auto-upgrade to gpt-5.1 2025-11-13 at retirement; Provisioned deployments are not auto-upgraded.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11520,10 +11716,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Deprecated on Azure means existing customers only; new subscriptions cannot deploy it. The page names gpt-5.1 without a version; 2025-11-13 is the only version listed. 2027-04-14 applies to all active base-model inference offers in Azure public cloud (footnote 3); already-retired Regional Standard deployments remain retired. Provisioned deployments are not auto-upgraded. Fine-tuned: training retires no earlier than 2027-04-01 (existing customers), fine-tuned deployments retire 2027-10-01.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11540,10 +11736,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Legacy. Legacy means newer models exist and migration should be planned; not yet Deprecated. The page names gpt-5.1 without a version; 2025-11-13 is the only version listed. 2027-04-14 applies to all active base-model inference offers in Azure public cloud (footnote 3); already-retired Regional Standard deployments remain retired. Provisioned deployments are not auto-upgraded.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11559,10 +11755,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Deprecated on Azure means existing customers only; new subscriptions cannot deploy it. 2027-04-14 applies to all active base-model inference offers in Azure public cloud (footnote 3); already-retired Regional Standard deployments remain retired. Provisioned deployments are not auto-upgraded. Fine-tuned: training retires no earlier than 2027-04-01 (existing customers), fine-tuned deployments retire 2027-10-01.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11578,10 +11774,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Replacement column on the page: gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11616,10 +11812,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. Replacement column on the page: Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11654,10 +11850,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Replacement column on the page: gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11673,10 +11869,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Replacement column on the page: Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 (with diarization enabled).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11692,10 +11888,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11711,10 +11907,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11749,10 +11945,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11768,10 +11964,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11806,10 +12002,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11825,10 +12021,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11844,10 +12040,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -11863,10 +12059,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12168,10 +12364,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. The page names gpt-audio-1.5 without a version; 2026-02-23 is the only version listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12207,10 +12403,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. The page names gpt-audio-1.5 without a version; 2026-02-23 is the only version listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12246,10 +12442,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Preview.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12265,10 +12461,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Preview.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12284,10 +12480,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Preview.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12303,10 +12499,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12322,10 +12518,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12341,10 +12537,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Preview.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12360,10 +12556,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12494,10 +12690,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. The page names gpt-realtime-2.1 without a version; 2026-07-07 is the only version listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12534,10 +12730,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. The page names gpt-realtime-2.1 without a version; 2026-07-07 is the only version listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12592,10 +12788,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. The page names gpt-realtime-2.1-mini without a version; 2026-07-07 is the only version listed.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12689,10 +12885,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-sol without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12709,10 +12905,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-sol without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12729,10 +12925,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-sol without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12749,10 +12945,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-sol without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12769,10 +12965,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-terra without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12789,10 +12985,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-sol without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12809,10 +13005,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Deprecated. Retirement date has passed, so this is marked retired; the page (updated 2026-11-24) still shows the stage as Deprecated. The page names gpt-5.6-terra without a version; 2026-07-09 is the only version listed. Replacement applies only where it is available for the deployment type and region (footnote 4); not offered for Batch or Regional Standard, where the page suggests gpt-5.4, gpt-5.4-mini, gpt-4.1 or gpt-5.1 as starting points. Fine-tuned: training retires no earlier than 2027-05-19 (existing customers), fine-tuned deployments retire 2027-11-19. The lifecycle policy page (model-retirements) lists different fine-tune dates (2027-04-16 and 2027-10-16).",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12904,10 +13100,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: Preview. Replacement column on the page: Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12923,10 +13119,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Replacement column on the page: Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -12942,10 +13138,10 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Replacement column on the page: Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -13090,10 +13286,10 @@
       },
       "notes": "Azure OpenAI table of the Retired Microsoft Foundry Models page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14149,10 +14345,10 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14227,10 +14423,10 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14342,10 +14538,10 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14362,10 +14558,10 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14382,10 +14578,10 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14402,10 +14598,10 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14556,10 +14752,10 @@
       },
       "notes": "Table 'Models available for shorter availability periods'. Short-term availability model: Google gives at least 45 days of notice once a retirement date is posted.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -14577,10 +14773,10 @@
       },
       "notes": "Table 'Models available for shorter availability periods'. Short-term availability model: Google gives at least 45 days of notice once a retirement date is posted.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15240,10 +15436,10 @@
       },
       "notes": "Partner model deprecations page; the section lists 'Model ID claude-opus-4-5'. Google's pages now print only the unversioned ID; the trailing * is there so '@YYYYMMDD' version IDs used in code also match (those versioned strings are not shown on the page on 2026-12-10). Available to existing customers only. No replacement is named on the page.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15261,10 +15457,10 @@
       },
       "notes": "Partner model deprecations page; the section lists 'Model ID claude-sonnet-4-5'. Google's pages now print only the unversioned ID; the trailing * is there so '@YYYYMMDD' version IDs used in code also match (those versioned strings are not shown on the page on 2026-12-10). Replacement is named as 'Claude Sonnet 4.6' (model ID claude-sonnet-4-6). Shut down on 2026-12-08.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15449,9 +15645,10 @@
       },
       "notes": "Model page for Claude Haiku 4.5 (Versions: claude-haiku-4-5). Launch stage is still 'Generally available' and the model is not on the partner deprecations page, but the page posts 'Retirement Date: February 28, 2027.' No deprecation date or replacement is given. The trailing * also matches '@YYYYMMDD' version IDs.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15685,10 +15882,10 @@
       },
       "notes": "Jamba 1.5 Large. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1). The EOL date has passed although the page still lists the model under 'scheduled EOL'. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15706,10 +15903,10 @@
       },
       "notes": "Jamba 1.5 Mini. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1). The EOL date has passed although the page still lists the model under 'scheduled EOL'. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15727,10 +15924,10 @@
       "notes": "Claude 3 Sonnet. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-south-1, ap-southeast-1, eu-west-2). Other rows: sa-east-1: EOL November 13, 2026; ca-central-1: EOL November 27, 2026. The EOL date has passed although the page still lists the model under 'scheduled EOL'. Only these Regions appear on the page on 2026-12-10; earlier EOL rows for other Regions are no longer shown. No replacement is named by AWS.",
       "dateBasis": "earliest-region",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15747,10 +15944,10 @@
       },
       "notes": "Claude 3.5 Sonnet. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-2, ap-south-1, ap-southeast-1). The EOL date has passed although the page still lists the model under 'scheduled EOL'. Only these Regions appear on the page on 2026-12-10; earlier EOL rows for other Regions are no longer shown. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15767,10 +15964,10 @@
       },
       "notes": "Claude 3.5 Sonnet v2. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-2, ap-south-1, ap-southeast-1). The EOL date has passed although the page still lists the model under 'scheduled EOL'. Only these Regions appear on the page on 2026-12-10; earlier EOL rows for other Regions are no longer shown. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15787,10 +15984,10 @@
       },
       "notes": "Claude 3.7 Sonnet. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-south-1, eu-west-2). The EOL date has passed although the page still lists the model under 'scheduled EOL'. Only these Regions appear on the page on 2026-12-10; earlier EOL rows for other Regions are no longer shown. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15809,9 +16006,10 @@
       "notes": "Claude Sonnet 4.5. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Legacy date October 8, 2026 (October 27 in GovCloud); EOL is April 27, 2027 in us-gov-east-1/us-gov-west-1. The lifecycle (Legacy) page lists the same dates. Cross-region IDs: us./eu./au./jp./global. prefixes. No replacement is named by AWS.",
       "dateBasis": "earliest-region",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15829,10 +16027,10 @@
       },
       "notes": "Claude Opus 4.1. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-2). Cross-region ID: us. prefix. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15850,9 +16048,10 @@
       },
       "notes": "Claude Opus 4.5. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Legacy date November 23, 2026 per the lifecycle (Legacy) page. Cross-region IDs: us./eu./global. prefixes. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15869,10 +16068,10 @@
       },
       "notes": "DeepSeek-R1. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15889,10 +16088,10 @@
       },
       "notes": "DeepSeek-V3.1. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2). The page gives two IDs for this model: deepseek.v3-v1:0 (bedrock-runtime), deepseek.v3.1 (bedrock-mantle). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15909,10 +16108,10 @@
       },
       "notes": "DeepSeek-V3.1. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2). The page gives two IDs for this model: deepseek.v3-v1:0 (bedrock-runtime), deepseek.v3.1 (bedrock-mantle). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15929,10 +16128,10 @@
       },
       "notes": "Gemma 3 12B IT. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15949,10 +16148,10 @@
       },
       "notes": "Gemma 3 27B PT. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). The page names this row 'Gemma 3 27B PT' while the ID ends in -it. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15969,10 +16168,10 @@
       },
       "notes": "Gemma 3 4B IT. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -15990,10 +16189,10 @@
       "notes": "Llama 3 70B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-south-1, ca-central-1, eu-west-2, us-east-1, us-west-2). Other rows: us-gov-west-1: EOL May 9, 2027. No replacement is named by AWS.",
       "dateBasis": "earliest-region",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16011,10 +16210,10 @@
       "notes": "Llama 3 8B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-south-1, ca-central-1, eu-west-2, us-east-1, us-west-2). Other rows: us-gov-west-1: EOL May 9, 2027. No replacement is named by AWS.",
       "dateBasis": "earliest-region",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16031,10 +16230,10 @@
       },
       "notes": "Llama 3.1 70B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16051,10 +16250,10 @@
       },
       "notes": "Llama 3.1 8B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16071,10 +16270,10 @@
       },
       "notes": "Llama 3.3 70B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16091,10 +16290,10 @@
       },
       "notes": "Llama 4 Maverick 17B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-1, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16111,10 +16310,10 @@
       },
       "notes": "Llama 4 Scout 17B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-1, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16131,10 +16330,10 @@
       },
       "notes": "MiniMax M2. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16151,10 +16350,10 @@
       },
       "notes": "MiniMax M2.1. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16171,10 +16370,10 @@
       },
       "notes": "Devstral 2 123B. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16191,10 +16390,10 @@
       },
       "notes": "Mistral 7B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-south-1, ap-southeast-2, ca-central-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16211,10 +16410,10 @@
       },
       "notes": "Mixtral 8x7B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-south-1, ap-southeast-2, ca-central-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16231,10 +16430,10 @@
       },
       "notes": "Voxtral Mini 3B 2507. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16251,10 +16450,10 @@
       },
       "notes": "Voxtral Small 24B 2507. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16271,10 +16470,10 @@
       },
       "notes": "Kimi K2 Thinking. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, sa-east-1, us-east-1, us-east-2, us-west-2). The page gives two IDs for this model: moonshot.kimi-k2-thinking (bedrock-runtime), moonshotai.kimi-k2-thinking (bedrock-mantle). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16291,10 +16490,10 @@
       },
       "notes": "Kimi K2 Thinking. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, sa-east-1, us-east-1, us-east-2, us-west-2). The page gives two IDs for this model: moonshot.kimi-k2-thinking (bedrock-runtime), moonshotai.kimi-k2-thinking (bedrock-mantle). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16311,10 +16510,10 @@
       },
       "notes": "NVIDIA Nemotron Nano 12B v2 VL BF16. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16331,10 +16530,10 @@
       },
       "notes": "NVIDIA Nemotron Nano 9B v2. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16351,9 +16550,10 @@
       },
       "notes": "Qwen3-Coder-30B-A3B-Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). The page gives two IDs for this model: qwen.qwen3-coder-30b-a3b-v1:0 (bedrock-runtime), qwen.qwen3-coder-30b-a3b-instruct (bedrock-mantle). The Regions list is too long to quote together with the model ID; the quote is the end of this model's block on the page. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16370,9 +16570,10 @@
       },
       "notes": "Qwen3-Coder-30B-A3B-Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). The page gives two IDs for this model: qwen.qwen3-coder-30b-a3b-v1:0 (bedrock-runtime), qwen.qwen3-coder-30b-a3b-instruct (bedrock-mantle). The Regions list is too long to quote together with the model ID; the quote is the end of this model's block on the page. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16389,9 +16590,10 @@
       },
       "notes": "Qwen3 Coder 480B A35B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2). The page gives two IDs for this model: qwen.qwen3-coder-480b-a35b-v1:0 (bedrock-runtime), qwen.qwen3-coder-480b-a35b-instruct (bedrock-mantle). The Regions list is too long to quote together with the model ID; the quote is the end of this model's block on the page. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16408,9 +16610,10 @@
       },
       "notes": "Qwen3 Coder 480B A35B Instruct. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2). The page gives two IDs for this model: qwen.qwen3-coder-480b-a35b-v1:0 (bedrock-runtime), qwen.qwen3-coder-480b-a35b-instruct (bedrock-mantle). The Regions list is too long to quote together with the model ID; the quote is the end of this model's block on the page. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16427,10 +16630,10 @@
       },
       "notes": "Marengo Embed v2.7. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-2, eu-west-1, us-east-1). The EOL date has passed although the page still lists the model under 'scheduled EOL'. No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16447,10 +16650,10 @@
       },
       "notes": "Marengo Embed 3.0. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16467,9 +16670,10 @@
       },
       "notes": "Pegasus v1.2. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. The Regions list is too long to quote with the model ID; the quote is the end of the 'Model ID: twelvelabs.pegasus-1-2-v1:0' block. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16486,10 +16690,10 @@
       },
       "notes": "Palmyra X4. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-1, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16506,10 +16710,10 @@
       },
       "notes": "Palmyra X5. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (us-east-1, us-east-2, us-west-1, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16526,10 +16730,10 @@
       },
       "notes": "GLM 4.7. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16546,10 +16750,10 @@
       },
       "notes": "GLM 4.7 Flash. Lifecycle (Legacy) page, section 'Models with a scheduled EOL date'; deprecationDate is the Bedrock Legacy date. Dates apply to the listed Regions (ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2). No replacement is named by AWS.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16671,9 +16875,10 @@
       },
       "notes": "Claude Sonnet 4. Lifecycle (Legacy) page, section 'Models that have reached EOL'; deprecationDate is the Bedrock Legacy date. Legacy date April 14, 2026 per the lifecycle (Legacy) page, section 'Models that have reached EOL'. Cross-region IDs: us./eu./apac./global. prefixes. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16831,9 +17036,10 @@
       },
       "notes": "Model card (Model ID mistral.ministral-3-14b-instruct; lifecycle 'Legacy', '+ **Legacy date:** October 25, 2026'). Not listed on the lifecycle (Legacy) page tables. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16851,9 +17057,10 @@
       },
       "notes": "Model card (Model ID mistral.ministral-3-8b-instruct; lifecycle 'Legacy', '+ **Legacy date:** October 25, 2026'). Not listed on the lifecycle (Legacy) page tables. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -16871,9 +17078,10 @@
       },
       "notes": "Model card (Model ID mistral.ministral-3-3b-instruct; lifecycle 'Legacy', '+ **Legacy date:** October 25, 2026'). Not listed on the lifecycle (Legacy) page tables. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -17971,9 +18179,10 @@
       },
       "notes": "Kimi K2.5. Model card, Model Details: lifecycle 'Legacy'; deprecationDate is the Bedrock Legacy date. The model ID is in the card's Programmatic Access table (bedrock-runtime, bedrock-mantle), too far from the dates to fit one quote, so this entry is not quote-checked. Not listed on the model-lifecycle-legacy page as fetched on 2026-12-10. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -18801,9 +19010,10 @@
       },
       "notes": "GLM 5. Model card, Model Details: lifecycle 'Legacy'; deprecationDate is the Bedrock Legacy date. The model ID is in the card's Programmatic Access table (bedrock-runtime, bedrock-mantle), too far from the dates to fit one quote, so this entry is not quote-checked. Not listed on the model-lifecycle-legacy page as fetched on 2026-12-10. No replacement is named by AWS.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     }
   ]

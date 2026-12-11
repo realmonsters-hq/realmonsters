@@ -118,7 +118,14 @@ export async function runCheck(argv: string[]): Promise<number> {
     if (unknownModels.length) out(`Not in the library yet: ${unknownModels.slice(0, 15).map((n) => cleanText(n, 80)).join(", ")}${unknownModels.length > 15 ? `, and ${unknownModels.length - 15} more` : ""}.`);
     out();
     const min = SEVERITY_LEVEL[a.min as Severity];
-    for (const r of open.filter((x) => x.severity >= min)) {
+    const shown = open.filter((x) => x.severity >= min);
+    if (!shown.length) {
+      // An empty result says what it means and what comes next, so "nothing found" is not mistaken for "nothing checked" (P5).
+      const next = changes.filter((c) => c.deadline && c.deadline > today && c.deadlineKind === "retirement").sort((x, y) => x.deadline!.localeCompare(y.deadline!))[0];
+      out(`No upstream risks at ${a.min} or above in what this repository uses.${open.length ? ` ${open.length} Info note${open.length === 1 ? "" : "s"} (use --min-severity info to list ${open.length === 1 ? "it" : "them"}).` : ""}`);
+      if (next) out(`Next retirement in the library: ${cleanText(next.title, 120)}. Add realMonsters to CI (report-only) to hear first.`);
+    }
+    for (const r of shown) {
       const loc = r.locations.find((l) => !l.install);
       out(`  ${r.severityLabel.toUpperCase().padEnd(8)} ${cleanText(r.title, 120)}${loc ? ` · ${cleanText(loc.file, 160)}:${loc.line}` : ""} · ${cleanText(r.whyThisSeverity, 160)}`);
     }

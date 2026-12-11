@@ -4,11 +4,12 @@
 end-of-life runtime, a deprecated platform) and tells you where they land in your code, weeks before your customers would
 find out.
 
-- **Runs on your stack.** A CLI, a GitHub Action and a local MCP server for your coding agent. Nothing leaves your machine or
-  runner, and nothing needs an account.
-- **Every finding quotes the vendor.** The vendor's own words, a link and the date we checked, so you can verify it in one click.
-- **An open library behind it.** 1,000+ lifecycle entries across nine AI model platforms and eleven runtimes, re-checked
-  against the vendors' pages every day, under CC BY 4.0.
+- **Runs on your stack.** A CLI, a GitHub Action and a local MCP server for your coding agent. It makes no network calls at
+  run time (the library ships inside the package), and nothing needs an account.
+- **Every finding cites the vendor.** With `--report` (and in SARIF, the Action's job summary and the MCP tools): the vendor's
+  own words, a link and the date it was checked.
+- **An open library behind it.** 1,046 lifecycle entries across nine AI model platforms and eleven runtimes, under CC BY 4.0.
+  A daily job re-checks every cited vendor page.
 
 > Status: pre-release (0.x). Interfaces may change before 1.0.
 

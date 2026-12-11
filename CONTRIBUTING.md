@@ -35,7 +35,7 @@ npx tsc --noEmit -p .          # strict type check
 npx tsx packages/scan/src/cli.ts check fixtures/northwind
 ```
 
-Keep the guarantees intact: no network or process modules in the scanner, `check` or the MCP server; no source lines or secrets
+Keep these properties intact: no network or process modules in the scanner, `check` or the MCP server; no source lines or secrets
 in output; every dataset-derived string through the helpers in `packages/core` (`cleanText`, `safeId`, `mdText` and friends).
 `node scripts/security-gate.mjs` checks these.
 
@@ -54,5 +54,7 @@ your GitHub noreply address works.
 ## How decisions are made
 
 realMonsters has one maintainer today, who reviews and merges every change and is the only one who can mark an entry
-`verified`. As more people contribute regularly, that will change, and this file will say how. Please be kind: see
-[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+`verified`. How a data change is reviewed, and what happens when the maintainer is away, are in
+[docs/contributing-data.md](docs/contributing-data.md#how-a-data-change-is-reviewed) and
+[If the maintainer is away](docs/contributing-data.md#if-the-maintainer-is-away). As more people contribute regularly, that
+will change, and this file will say how. Please be kind: see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

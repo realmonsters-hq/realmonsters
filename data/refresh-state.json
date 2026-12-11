@@ -1,0 +1,1154 @@
+{
+  "schema": "realmonsters.refresh-state/0.1",
+  "pages": {
+    "https://aistudio.google.com/docs/deprecations": {
+      "hash": "f345460a34d4e6a7c205754732decf5e4263f96771a078636b0f76d4909811b1",
+      "kind": "md",
+      "fetchedFrom": "https://aistudio.google.com/docs/deprecations.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://alpinelinux.org/releases/": {
+      "hash": "322687ed8d857772834c4eba0d7a5cc3fc55aad4b00ee9e2e6bd1af87b34ff5b",
+      "kind": "html-text",
+      "fetchedFrom": "https://alpinelinux.org/releases/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.notion.com/reference/versioning": {
+      "hash": "ddd79e32f1613d33aedefe6ec8d3d510ec723115b813d85e1b2f927d372300ee",
+      "kind": "html-text",
+      "fetchedFrom": "https://developers.notion.com/reference/versioning",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/deprecations.md": {
+      "hash": "efa11b7f4fd642af549f7e1afac74f69ab92787d0b330eef97a5d3d412f0416d",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/deprecations.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models.md": {
+      "hash": "b041e89acd1f850a347b4fd89a22e8b75c872816fea2aa683b84f794a3f09dd7",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/all.md": {
+      "hash": "c223bc1708ff232b61d9ad7057b2d412c1eb9f59b2338ba0713e04bd046cafa2",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/all.md",
+      "checkedAt": "2026-12-11",
+      "changedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.2-pro.md": {
+      "hash": "9c48adc4481f560b84a8a7b627b23d9488be683e2270a31d2a0bb2485fb2e5ac",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.2-pro.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.2.md": {
+      "hash": "1c6b49fa8bd321295be88f45226595ca132fde96c2b1b997199d52ec48195bc7",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.4-mini.md": {
+      "hash": "db9d9e7dcbebc848e1bfe0ed9ec0c6a86a4c45af000b4f6e8af37c56806787e3",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.4-mini.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.4-pro.md": {
+      "hash": "b39d86c11a29419387c858c412f3bb7e8153d95756bf186a2b58fdcad9120207",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.4-pro.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.4.md": {
+      "hash": "5f95e45c5d53289337056642e2a9e0b2d3c12b67f3ed3a7a3f036f318734c2ee",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.4.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.5-pro.md": {
+      "hash": "0c95526a54f63aa304a0b36054e7c9e83f101cbadb3ad3bd22c47f433905d622",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.5-pro.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-5.5.md": {
+      "hash": "3a92b7ab4f1257b88df3c793c352d681f27aab279a23b8541a3d4ef7cf39d2a4",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-5.5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare.md": {
+      "hash": "5588880ab0f5159d448d88809e71fa484cf363868c744a07913e4a053d425821",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md": {
+      "hash": "0af2c735691a021f575f3259eaf9d0fc979c7403e0be55f5431d4230083f4999",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://developers.openai.com/api/docs/models/omni-moderation-latest.md": {
+      "hash": "210070c5168258795054b67d0ffe4e33b6ae1455e6898d99f2211296f8ddfe96",
+      "kind": "md",
+      "fetchedFrom": "https://developers.openai.com/api/docs/models/omni-moderation-latest.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://devguide.python.org/versions/": {
+      "hash": "01c302d2a039745d540f98d195bfc0e6e885b11e110c23d7a40476ab3a168b42",
+      "kind": "html-text",
+      "fetchedFrom": "https://devguide.python.org/versions/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-amazon-nova-multimodal-embeddings.md": {
+      "hash": "9be5949c072b739efdb95c7d411e8e85508a57541dab8b3eb9e11a2ecf64482f",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-amazon-nova-multimodal-embeddings.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md": {
+      "hash": "921df72b7bd5fcad3d59354eeed2f209535b58de4ab3db7ab95848f798d8d848",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md",
+      "checkedAt": "2026-12-11",
+      "changedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.md": {
+      "hash": "6070f7c4b1345cfa88764c2b2533575fdd3d0eb0994c146cd88ab264b0be85c5",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.md": {
+      "hash": "515054791da8309c618ff6d29384c06c3c2badef7bae041a2f8fcb93ac303c80",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-sonic.md": {
+      "hash": "d66b77ee33e285ea41df4ba870e75c7b4a3109496328ebf4fa5f18499e89fd58",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-sonic.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-lite.md": {
+      "hash": "e5746a80b2d51fe48cbb265863005d7f68db6f09218c6e8c986839eafeafacef",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-lite.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-micro.md": {
+      "hash": "b8ee1006ede5582af31196c8f49ff747b3e355377611eae2a3c33908a5c214c7",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-micro.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.md": {
+      "hash": "63e13ac30d7c295c1afb440be437b0a369e4c62a440e534b0e8f968e40700b20",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-pro.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-embeddings-g1---text.md": {
+      "hash": "b90fe6d87303ea61435f2fce4841941bb4e75ca38263af35de2fbdef848c2aca",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-embeddings-g1---text.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.md": {
+      "hash": "d6ead0e106cc9e188fb0abbfc966531db5ce39d4bee9d7575e5e6f5998b0dc4d",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2-2.md": {
+      "hash": "6c2e2234d8855bdec377764d4847e7f23326898f2de7ebcb79398e3f7e47aa65",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2-2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2.md": {
+      "hash": "c5d869ad73c0d3e9a61d1994b1f27c2c5385d84fab1b3fede55cb581bd7169ff",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-1.md": {
+      "hash": "e1bc8b4ce66321e0f05081cdb96f9707b0f9e3397ac0223a40ee93c89a49f733",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-1.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.md": {
+      "hash": "5bc23597b0708b270d525a96f2913d3907e107a91c60370f2a1176c6bdfd460c",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5.md": {
+      "hash": "36862f94f0b8d58001db322f6a111260021fa29a07fd734e2bcbc31dfc1b8db9",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-4-5.md": {
+      "hash": "144e3bd6d0dba26681dde09358a720127c2dea8bb61f2a839549d8e7bececddd",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-4-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.md": {
+      "hash": "1df9d8a4fb695eb42fe07ebdd716f75a048d01ea936f41edcbc1dd013bd406ef",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5-1.md": {
+      "hash": "1e5061932f0239c87cedb32fd3244b5030d91c60c1e9ee05afacb50b3d89b752",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5-1.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5-2.md": {
+      "hash": "0ec997804bd0f0575f00328591cf26524132bd433735c7dbf7135160d58504ae",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5-2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5.md": {
+      "hash": "dfedd95399e2fd1c882ee1aadb1b3fe4906afcb9e6e59c2e0ef32fe2b49149ac",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-5.md": {
+      "hash": "7a39f028fac5629fec69bc1569e2b6cc26b766019e3e0e980eba1e840bda72db",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-6.md": {
+      "hash": "ea30c8247eec459d352766d2d638144eb1cdd5f1c0a10fd7a7a0738eb3bfb75b",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-6.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-7.md": {
+      "hash": "f562899d8b7b981c48358cfa1cac4994f840a30ec76c606b6014d73cabe216ff",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-7.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-8.md": {
+      "hash": "25bf917a3c30db4e76af0683b8bf0ae5a0556d1b0d6cc4f5953ad00697486806",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-8.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.md": {
+      "hash": "de02b3782ebc06961b9109fa5a7da23df243dbf6a780cc892d695e7ba42b1433",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5.md": {
+      "hash": "621efffa663266f79b95650056b262fd2e6c1baf8179584cd5891d606bd63411",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-5.md": {
+      "hash": "77effb32a8822fe9b9693f79ddc5f8e4fe3e4feea36e409f9b291b11e4777dab",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-6.md": {
+      "hash": "890e37f7bf822cdbe14d6d962a9e742aec614ef696ce4a1142fab628ba096e47",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-6.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4.md": {
+      "hash": "660dc5d255dfa079d0588e6e4f72e39fa9abb6bdd84d16f734810da666d2ece7",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.md": {
+      "hash": "58b92ba2fb7bd965108ba7d85597755adccdbcb4812e96b21e725c359c55b129",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.md": {
+      "hash": "7d143f031c34d9c897ced6d71fce2b04d9250b6c08657be59f87682ded217693",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-english.md": {
+      "hash": "6558b23ecaf242040e1a62e6050c2ad8189d781a9c76992a11e7de7d03fe7272",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-english.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-multilingual.md": {
+      "hash": "92adff6b41e028fac1b444af484f3eefb00ca3b2f205b5d65df7b2a70736e5a2",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-multilingual.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-v4.md": {
+      "hash": "6b6b212094ebe9095e72000d79c69d49498ec6863105aeaa86f8c28f5132f3ce",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-v4.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-rerank-3-5.md": {
+      "hash": "3f9e87ac5cf833c0c4472a72be4650118403fc09112c3f33a418ecf894627208",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-rerank-3-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-2.md": {
+      "hash": "2a5cd16dd4fdba50310f261cba48c37935bf21f34a3d11b933686b8f94331e0f",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-magistral-small-2509.md": {
+      "hash": "d22858b7bceaac700c2c5ec7020c9501e9d02534b5aa076fa0e8d7bc8511d277",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-magistral-small-2509.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md": {
+      "hash": "2d4cb9a9be119155db83451f5fbf95a0da48038ff6afbce8200769087fd40a7a",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md": {
+      "hash": "5ca6dab69de0417030ca82d3331ff4e55bd7083203940ef43e2681a193cdcb90",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md": {
+      "hash": "e63ba6f07ac6c528d7fdb42741dd3aef6fb66ef76b900abc422d2dc57206d42e",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large-3.md": {
+      "hash": "398362c3a8aa4c2019de03bacd78d095cd3217f6e3f8d3889a310247b4c60f51",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large-3.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large.md": {
+      "hash": "3e3b872077b3b454777dc5a7fe900d2196b52a57129190e7d5666026569a269b",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-small.md": {
+      "hash": "2711df06bf38a85b9d3d318b997922af1019bb2ce645d4a677ed4b2ea7264337",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-small.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-pixtral-large.md": {
+      "hash": "0fcf7e388e87379cf7358a0e970191b9299e7ab8f49b7cf31acee474003fafec",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-pixtral-large.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-54.md": {
+      "hash": "3266892ea4638d75f6c7a1bc4356d7cfeb63450058c2be9648b2e81b6ce38ff5",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-54.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-55.md": {
+      "hash": "265b90a40f57d6606654e88cf9edb3a8d62e669cd43af52aa669a01f8d2340cf",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-55.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-luna.md": {
+      "hash": "7ff48ab8f37444957e33f9cf1b3f16fb656bab38ca6db4717e03df56cfd75db8",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-luna.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.md": {
+      "hash": "ecdbe61f21c8d868d0833e5dbe114e76b6142112c8bf45b16fa47abaccae3ac2",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-terra.md": {
+      "hash": "21ec3e989082e1577532c0fd3798a575bc17b87f296296ebbbba3c281c284179",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-terra.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-sol.md": {
+      "hash": "8240a23893aa0c9e3232cea29881211171bff3d28bf41b7beef238e788c52862",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-sol.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-terra.md": {
+      "hash": "929a50b3dc0d806d7c640202543b6e41fe959d0e7d3bd35b991c1a86f0c97f94",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-1-terra.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.md": {
+      "hash": "a2af8b2f413a0731adcd72080aa6ba03be723fcc5901eeee1d426a961c30292b",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-sol.md": {
+      "hash": "a4cb8feb312b296460d5c53f91bdbe0cd94d373f5a00eafb1ddbdba438687bbc",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-sol.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-astra.md": {
+      "hash": "a6b61b43b545e303dd754c8ed6a875f282e04c1797cd24ed101e37820a60473e",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-astra.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-luna.md": {
+      "hash": "7cdb195467a71422adf02af097c1bd0e1a0088fa27529c8c0d4493c6895c8e97",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-luna.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-sol.md": {
+      "hash": "eaf3f15f6c6ac583e5bd29b6856dc413aaffbdc48bc1d7549d56ffdca6fdc686",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-sol.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-120b.md": {
+      "hash": "5308e97fcf13096045fa834bcd5d44d240757f91a90386db76c6ac73c80d7bbd",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-120b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-20b.md": {
+      "hash": "2cfcbb16b35f09e29cbb21dafc037bb2539dff9aeefdd4de6c1bd133ca690567",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-20b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.md": {
+      "hash": "e442b328aa5136ea352ea4b1ce778b699b4eb5af59a98d13195e340e3f1f6839",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/deprecations/partner-models": {
+      "hash": "32ce727cbdc48cb6a4729e9854e669ac87a3abe4fd0a126fb8eb7e464ec6980d",
+      "kind": "md",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/deprecations/partner-models.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/model-versions": {
+      "hash": "cd7ac5071dd6c5ed45b0a122232a3249c8066ff129a2fd3f60860fbad90c2f11",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5": {
+      "hash": "7ce2957265d13d76a0edc54bf166badbca46094a9862fc3f372f38f6d8ff9ab3",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5-1": {
+      "hash": "4ef9346cc4508b8176dd455f37354d24f76979a9ec64b40aa2451c6d7338f290",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5-1",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5-2": {
+      "hash": "c8035c08713f081fceef74df2768a19a4e966c3d424674547d09b76c7f27099f",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5-2",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/haiku-4-5": {
+      "hash": "3d436dd52a8baeb86cb8105e99bea1ef52de5839415c3395d87a9dce41472e87",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/haiku-4-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/haiku-5-5": {
+      "hash": "30e1addccec6ff5fd321b8a23d99323fdfe953007c2831614200f8f78653c4c2",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/haiku-5-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-6": {
+      "hash": "99a9f8874d8bc58c27ad69fae4911704d87a8f033cca099261b18bc5fccde071",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-6",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-7": {
+      "hash": "53e2f1d3768776727e74edf04f24674eec8562a79a5519204339d10996901728",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-7",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-8": {
+      "hash": "88fcf34dc152b5a02db141dc538a2a5d05b64bd50c29b8aa0f79f41845db4614",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-8",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-5": {
+      "hash": "2d44ad12272ce856119c1ccd49ed774a86d6c47c0973eebc80b2f543431d318b",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-5-5": {
+      "hash": "62920d032469b651762006af10dd6996bbd3978575564686180186673e4c05d0",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-5-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/sonnet-4-6": {
+      "hash": "852da2f28ac7851634ee8e645fece3c4eed9cecc529f1607f802e5a7a235f314",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/sonnet-4-6",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/sonnet-5": {
+      "hash": "da86f2528f56e8d685c07e20a6b57274108dd978c1c911d85a4d05db06439545",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/sonnet-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/sonnet-5-5": {
+      "hash": "1b15ec40c601fc21da3a51e125899a9f4a94210d3a5caa39ecddd67668c5b3a6",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/sonnet-5-5",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cohere.com/docs/deprecations.md": {
+      "hash": "b8a690ed4e9a3a7fc275a5b6dfefe3d1791c6ddffd438547b112d1a408054f74",
+      "kind": "md",
+      "fetchedFrom": "https://docs.cohere.com/docs/deprecations.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.cohere.com/docs/models.md": {
+      "hash": "8131925d870888882e12e20889b4a5df5a070f1e482c57a83dc63664858f282d",
+      "kind": "md",
+      "fetchedFrom": "https://docs.cohere.com/docs/models.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.github.com/en/rest/dependency-graph/sboms": {
+      "hash": "119671b37ab8167093ff5abdac064d51f6f9e397533f4e9a735ce54b2a48ffd9",
+      "kind": "md",
+      "fetchedFrom": "https://docs.github.com/en/rest/dependency-graph/sboms.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/migration/imagine-image-quality-nov-2.md": {
+      "hash": "9a8d7f348fb5483cb3c4bd3e49618de0f46b71e82cd9bca6796e8a74c0fb4738",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/migration/imagine-image-quality-nov-2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/migration/may-15-retirement.md": {
+      "hash": "28a0b04c53a85e77ca1484cbdc2931cd35945e5a282aea6ec041f867b0732aba",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md": {
+      "hash": "ea6e3d7e683abc664eca412827f6dd9a3276a6066e25f24bb42a74f140148982",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text.md": {
+      "hash": "6e21d86e5efa9823412465e5577536064ac9ef817d40059d416c60c95c843876",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models.md": {
+      "hash": "ef1102ba93da157d26204a61a4c816717696843cb40cfc7fca05b372f1f35410",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.20-0309-non-reasoning.md": {
+      "hash": "92ce939f288461fe3f6512f366e15d1c0bd48e854a910066e80f137279b173b7",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.20-0309-non-reasoning.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md": {
+      "hash": "17c38e04cd108a51048503944ba2d44245748488588702b657b1cf52dd8f4536",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.20-multi-agent-0309.md": {
+      "hash": "83fcc27c1e56549860240ec7c4d1427658c859aca0acae5274d24b5a17260f85",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.20-multi-agent-0309.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.3.md": {
+      "hash": "651167d674a9282a699c96ed1dd1fa33b2a43ea1f59af1be197881de90d25a1b",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.5.md": {
+      "hash": "e3b4ac92f57064fae3d5a8676bfd9790b6ecdc2efa563e30b06fb34081ef95e7",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.6.md": {
+      "hash": "4f884e5b70d9939c82651455857c9cc5037fae9766378b644b397a028aa8588c",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.6.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-4.7.md": {
+      "hash": "1aa751db50c3dfe82bad709cd2a611454b6348b1a76f12941c086e146118e300",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-4.7.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-imagine-image.md": {
+      "hash": "438e4632bc8289df87687043df39d693c796b8ab44ac6563ba13d118daa62117",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-imagine-image.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/models/grok-imagine-video-1.5.md": {
+      "hash": "7655b7069628cc0611e6e11fcf3ba008c33a5fd98c4aa9f215e0ef27ea3f2da3",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/models/grok-imagine-video-1.5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.grok.com/developers/release-notes.md": {
+      "hash": "db520dcf524ee2fea12cdc5f26c57b1c468a96816eb754883c8e74cacee9d28d",
+      "kind": "md",
+      "fetchedFrom": "https://docs.grok.com/developers/release-notes.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.mistral.ai/llms/models/llms.txt": {
+      "hash": "b0f2879b9a9fce25ad261a26cdd1ae67755790937b6fdc2cc487cca2490cc410",
+      "kind": "html-text",
+      "fetchedFrom": "https://docs.mistral.ai/llms/models/llms.txt",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.blog/changelog/2026-09-17-ubuntu-26-generally-available-and-latest-migration": {
+      "hash": "d27f66fec97eea76e3a5f5efaf7dbd6dbe858eaf2041bd125c3b6d067a279d0d",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.blog/changelog/2026-09-17-ubuntu-26-generally-available-and-latest-migration",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.blog/changelog/2026-09-23-deprecation-of-node-20-on-github-actions-runners/": {
+      "hash": "0169159e45fda9ce7777ceddc83d56e1fcca93d160898f37a9e4f30230b0edf2",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.blog/changelog/2026-09-23-deprecation-of-node-20-on-github-actions-runners/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.blog/changelog/2026-10-01-github-actions-macos-14-runner-image-retirement/": {
+      "hash": "fbe315da31bdc2a43f11ef9ac9f1a4b434e339d2999648040e2485027bd31708",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.blog/changelog/2026-10-01-github-actions-macos-14-runner-image-retirement/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement/": {
+      "hash": "6a4fd39f5e171cef3d297cb30865464db804dd32a0ca55357e482092e046b540",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/": {
+      "hash": "c1a0b2c3d0509a8d1113dfc2f777664f0de75e0182dacde7e35a4d3583c40651",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.com/actions/runner-images/issues/14254": {
+      "hash": "255e892d0ca919df852fa2990e1bac23e7586b977eaff6c34d0c10850e5a50e6",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.com/actions/runner-images/issues/14254",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.com/actions/runner-images/issues/15373": {
+      "hash": "f3b33b249c42eb7435a0e39b54e4ab8d72fcd12477203b655afb69c6ba6f156c",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.com/actions/runner-images/issues/15373",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.com/actions/runner-images/issues/15456": {
+      "hash": "80f6584703acc5a105bd76e7769770b15a5e9f5c3270b61eae549f048f439591",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.com/actions/runner-images/issues/15456",
+      "checkedAt": "2026-12-11"
+    },
+    "https://github.com/nodejs/Release": {
+      "hash": "a2f011f9f5655c3e584499de5ca8b83453f8b0a7c8b86b11c9c17337d64fac15",
+      "kind": "html-text",
+      "fetchedFrom": "https://github.com/nodejs/Release",
+      "checkedAt": "2026-12-11"
+    },
+    "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure": {
+      "hash": "a57de94a737216d4347cb0dfdd31af66bca865ca1f4633950c0f30be8b43a0c0",
+      "kind": "html-text",
+      "fetchedFrom": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "checkedAt": "2026-12-11"
+    },
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule": {
+      "hash": "fc45878b21e1f47ffebbcfe3714701c1251dac28c25dd77e7aef96199aea4a13",
+      "kind": "html-text",
+      "fetchedFrom": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "checkedAt": "2026-12-11"
+    },
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models": {
+      "hash": "f242aba2df990b077929eb3e6f9f425341a9052822668eab8138179457e21de7",
+      "kind": "html-text",
+      "fetchedFrom": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
+      "checkedAt": "2026-12-11"
+    },
+    "https://letsencrypt.org/2025/01/22/ending-expiration-emails": {
+      "hash": "0a21ea4830a88c1cbd046122d47bea3888f103304f40a64b8f9e81c81b336b15",
+      "kind": "html-text",
+      "fetchedFrom": "https://letsencrypt.org/2025/01/22/ending-expiration-emails",
+      "checkedAt": "2026-12-11"
+    },
+    "https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life": {
+      "hash": "90e38cfac181253b2aa4c6033d0cbe03bde623b8227e635a254d7e93543067ed",
+      "kind": "html-text",
+      "fetchedFrom": "https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life",
+      "checkedAt": "2026-12-11"
+    },
+    "https://letsencrypt.org/2025/12/02/from-90-to-45": {
+      "hash": "9b6d5491989d0a4268fcfbf60df5a2eb215224a1251cc0dc4c6f66fd3313a21e",
+      "kind": "html-text",
+      "fetchedFrom": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+      "checkedAt": "2026-12-11"
+    },
+    "https://letsencrypt.org/2026/10/07/64-day-certs": {
+      "hash": "39b0f72e26581f7a6d2dec8baef96cfe36fa063a56208288e3caf38773059345",
+      "kind": "html-text",
+      "fetchedFrom": "https://letsencrypt.org/2026/10/07/64-day-certs",
+      "checkedAt": "2026-12-11"
+    },
+    "https://letsencrypt.org/certificates/": {
+      "hash": "e9252b32a19be0181c628cfa566a024e3cd2c3280536959727712d1f5cd165c3",
+      "kind": "html-text",
+      "fetchedFrom": "https://letsencrypt.org/certificates/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://letsencrypt.org/docs/profiles/": {
+      "hash": "453925792b332d3c3bb7336e05b2757b595c35cc9cd30e5504488955c8cd98da",
+      "kind": "html-text",
+      "fetchedFrom": "https://letsencrypt.org/docs/profiles/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://mariadb.org/about/": {
+      "hash": "5c5a451e0f680cd872f63fd72901a63e9615ad3f193ed4f099d57233b1790c17",
+      "kind": "html-text",
+      "fetchedFrom": "https://mariadb.org/about/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://nginx.org/2026.html": {
+      "hash": "be1cae33ea3a33316086abd10be2d4ff7274960b796b02319f19bcce72083dec",
+      "kind": "html-text",
+      "fetchedFrom": "https://nginx.org/2026.html",
+      "checkedAt": "2026-12-11"
+    },
+    "https://nginx.org/en/download.html": {
+      "hash": "84a6a0861986679a542416112121adfb7daa7d9f976cfa91d9d97c6e60bdb0e9",
+      "kind": "html-text",
+      "fetchedFrom": "https://nginx.org/en/download.html",
+      "checkedAt": "2026-12-11"
+    },
+    "https://openssl-corporation.org/lifecycle.html": {
+      "hash": "f375313dce3279615d5ba9df5c5b82534661c17cb962761a582a643d943be282",
+      "kind": "html-text",
+      "fetchedFrom": "https://openssl-corporation.org/lifecycle.html",
+      "checkedAt": "2026-12-11"
+    },
+    "https://openssl-library.org/policies/releasestrat/": {
+      "hash": "40b9c7d05cc9a6eb2992cd6b594a5fcc114ddb1384e57a1e9404229064733c8f",
+      "kind": "html-text",
+      "fetchedFrom": "https://openssl-library.org/policies/releasestrat/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://openssl-library.org/post/2026-09-16-eol30/": {
+      "hash": "71fd9a7099dd9ec63298421bcd7c6cfcda1080ffa236c8cf58988a7c6c95c917",
+      "kind": "html-text",
+      "fetchedFrom": "https://openssl-library.org/post/2026-09-16-eol30/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://openssl-library.org/post/2026-11-01-eol34-36/": {
+      "hash": "195ed75d9a776f843f4d990313112d5a32098a08a76f2b6105f1729dda6faaae",
+      "kind": "html-text",
+      "fetchedFrom": "https://openssl-library.org/post/2026-11-01-eol34-36/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://platform.claude.com/docs/en/about-claude/model-deprecations": {
+      "hash": "e2ff07e5bb7f9154b3f37679b9deb6da523f891433da84eae5d9481782ac94ba",
+      "kind": "md",
+      "fetchedFrom": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://platform.claude.com/docs/en/api/versioning": {
+      "hash": "31a86af94eb2acd881153815d0e61cb9728a5ef9e697583557ef80e69e1bd24a",
+      "kind": "md",
+      "fetchedFrom": "https://platform.claude.com/docs/en/api/versioning.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/": {
+      "hash": "610a8653773eeb29a4bef22b371ea25bc18a5e9e17988aa95be9044ac33236fb",
+      "kind": "html-text",
+      "fetchedFrom": "https://redis.io/docs/latest/operate/oss_and_stack/install/version-mgmt/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://ubuntu.com/about/release-cycle": {
+      "hash": "4ec55a626c0be00945f7d6c4041d320417fe4518ad0ba7f242e40e59d2161685",
+      "kind": "html-text",
+      "fetchedFrom": "https://ubuntu.com/about/release-cycle",
+      "checkedAt": "2026-12-11"
+    },
+    "https://vercel.com/changelog/node-js-20-is-being-deprecated": {
+      "hash": "6395282f451ec140d49d1517bdd025aa6f22b10007f053040b9825d97eaaca5f",
+      "kind": "md",
+      "fetchedFrom": "https://vercel.com/changelog/node-js-20-is-being-deprecated.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel": {
+      "hash": "b5941371f2173860fcb34b9ff8f8a2488045b4830025effefc0974dce90b5a34",
+      "kind": "md",
+      "fetchedFrom": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://vercel.com/docs/functions/runtimes/edge": {
+      "hash": "1b7dfb89c747a22e0c02261e6d4d4d2e8e0802e0a3ae0b4928396af095fd898d",
+      "kind": "md",
+      "fetchedFrom": "https://vercel.com/docs/functions/runtimes/edge.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://vercel.com/docs/functions/runtimes/node-js/node-js-versions": {
+      "hash": "620042110a035b1ac455a70a539d89f7518cb7865e1488e6796b45c240c7f19f",
+      "kind": "md",
+      "fetchedFrom": "https://vercel.com/docs/functions/runtimes/node-js/node-js-versions.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://www.debian.org/releases/": {
+      "hash": "faf39e13052eca158acdcf8dbb1f8970cf1212f7c1991978ac092b89723855a0",
+      "kind": "html-text",
+      "fetchedFrom": "https://www.debian.org/releases/",
+      "checkedAt": "2026-12-11"
+    },
+    "https://www.postgresql.org/support/versioning/": {
+      "hash": "6c319f4309150ccab71019a9fc5d6580ea33bc1f7aee32c528c3f3730bfa0766",
+      "kind": "html-text",
+      "fetchedFrom": "https://www.postgresql.org/support/versioning/",
+      "checkedAt": "2026-12-11",
+      "changedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-26b-a4b.md": {
+      "hash": "a3488257563050ce8ffe73a7ce9796c5504ab7e83c2ba5ade22fca0903bad8bc",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-26b-a4b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-31b.md": {
+      "hash": "01dfc9ae259084e670787634b48c84fdbbad06c2bf1853704250e1f127195305",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-31b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-e2b.md": {
+      "hash": "f8ec820a7e9e7988f752f714e3da5661adf2f65d7c8e5ea5f7f2384c2b781c43",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-e2b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2.md": {
+      "hash": "5eab6146c4b226818621c06c8763e90d4fc22cfa34ccf629c1cc597abb719438",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-5.md": {
+      "hash": "b35adb7d6ac5e7f3cd22cbe468e5d72d06ba326d983063c28d468cab5e5edd6c",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md": {
+      "hash": "fc8dd0793dd73e2f33526da942880dae47f025ff4e3f89466c8e9966ccf00296",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-1-highspeed.md": {
+      "hash": "28475b580802fb12c01d5358ee870854b1aacce557745d2a12bd6fa2759f4130",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-1-highspeed.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.md": {
+      "hash": "28117a48c310a4b49cafa3b205e49bfa5cf7cea83ff7e8fa4c51b4156deeee60",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nemotron-nano-3-30b.md": {
+      "hash": "e09665f3983b2f69a4be83de19dc3fabb55a9bda156d2a48906f284da735042e",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nemotron-nano-3-30b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nemotron-super-3-120b.md": {
+      "hash": "9f4e9f65533f11c12f88939eafdc12282bf8435dc97f9f7a6cf04ec9c732aedb",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nemotron-super-3-120b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-cyber.md": {
+      "hash": "e1f847b59fc9df4dadf0a441cb8af27d281743279bc52fa5a35737f668922b68",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-cyber.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.md": {
+      "hash": "9908149d783cb84374ba5da78d1a857f60af10a5448fa3bcce517bf8ff16d79e",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.md": {
+      "hash": "c4e4ee30ab26672734f7f56a51df90837ecbd0535c2ba8db4bfd1f52cb12d9aa",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.md": {
+      "hash": "f2b3d12c32a5026bd06089b10fdbbf7d60c4d6ac9d52756db90c1da7c8757b23",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.md": {
+      "hash": "1cb67b04d8abab9e008cf40d9bbb2c51eb739aeef06528d6f7f4746fdeafd6f7",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-safeguard-120b.md": {
+      "hash": "122bc61b094690bf6aa9266b7ebdf3061e012bd287a354dbae7fe078f5c5499a",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-safeguard-120b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-safeguard-20b.md": {
+      "hash": "8f6ca65f91b52e89399f2673a4fb64a8ac98f72a94ee9c21f780e6ffdada0dc2",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-safeguard-20b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-235b-a22b-2507.md": {
+      "hash": "cda88f6a4a69ae4a89f87261b8a11a4e5744620b6ba11112df5a75e7cad68c4d",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-235b-a22b-2507.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-32b.md": {
+      "hash": "3750cb18a9183244b0b70a7d05e6279848633ab5d75179065267a426927477f2",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-32b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.md": {
+      "hash": "886c26dac249bdd177bf9dfa15f639874965d2bf87fae33248cb3c619e1da33f",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.md": {
+      "hash": "7a187e738f3c04190d1836636509016ecc5837f802c398501433020cc8f3900f",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-vl-235b-a22b.md": {
+      "hash": "98b62bde8abb5096eba9d4fe5d828e158dc8c9d2fa19eb588c80b7e238a68ed8",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-vl-235b-a22b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-diffusion-3-5-large.md": {
+      "hash": "a2f0c26703a9e9151b3cc3dfdd8a40a3e32d7c2d82435bad0d8949612c74e29f",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-diffusion-3-5-large.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-conservative-upscale.md": {
+      "hash": "6f6b80fd699442aec3d668fe4556429ab45eb9d3054450b1f3d34a360b41e16f",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-conservative-upscale.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-control-sketch.md": {
+      "hash": "461c37621afa0cef63c63645b0ad5b1bc4d34c9b8da85bd19c23e182f80332aa",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-control-sketch.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-control-structure.md": {
+      "hash": "3d7e9672139d2ab16c353abdac811dc42034e77fce9c3202f61f4cd61e4a9ee0",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-control-structure.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-core-1-0.md": {
+      "hash": "2c8ddfce4cc8af707a2e9dd37d12fc96401eee75ae5cb3846160cdced56c4580",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-core-1-0.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-creative-upscale.md": {
+      "hash": "545ea4fc8a461fd5c6ca5284f71827757b19477ceee81b029f97bd83d341fa67",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-creative-upscale.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-erase-object.md": {
+      "hash": "d8a80b92837d55e483c6d5c766cdb8473488d9751280eb2981e8262c1be4cfed",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-erase-object.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-fast-upscale.md": {
+      "hash": "52aca4e14929e0a3f244d380552b939e04cea93ade109d5e806ee4b4e36dd0df",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-fast-upscale.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-inpaint.md": {
+      "hash": "fc2a96483d8ce183ef328cbc446f364005e0716fcf14a8c36220aa204caf5b62",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-inpaint.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-outpaint.md": {
+      "hash": "2b6fdbb7311b43155bb70fe112738d06755b832bd7db7dc814e432d0e7741b7c",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-outpaint.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-remove-background.md": {
+      "hash": "0078a038260b9f4dfd74d91fd90973adb56c2abd9ea91cdf330e4782cf9fe87e",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-remove-background.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-recolor.md": {
+      "hash": "35de66a50a4bcff8dcc60bdeba21b5671770baaefaf416fc780f90919be6fe67",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-recolor.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-replace.md": {
+      "hash": "e0d5e6e188f46826d0f9bc4f51f6b5880cfe289ab872506a8493ab11403cf1ee",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-replace.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-guide.md": {
+      "hash": "94811f1ad3a358dd3b20834979b495e8f78f03881cf4920c257ff98ffc03803c",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-guide.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-transfer.md": {
+      "hash": "69cd4ae475a7c77e74d0a27df0d2a4214185553e8109acc17c351ae5bcf17478",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-transfer.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-ultra-1-0.md": {
+      "hash": "2612b5b875ed04a0c9c7dac25df2530d509883a2ac932373d2a6eb6d13da12c1",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-ultra-1-0.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-twelvelabs-pegasus-v1-5.md": {
+      "hash": "341351a51e11196117a212b32365ae2ae27f640f46ed771f7d835d2cd8f10344",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-twelvelabs-pegasus-v1-5.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-writer-palmyra-vision-7b.md": {
+      "hash": "6917b576e5ed3eb4613f573f9fcd5a94f4e5696a8117e804fecebe85ae143219",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-writer-palmyra-vision-7b.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-3.md": {
+      "hash": "37637c5e48780ee303c0fd596d2c3b140600832a870daef0b1bb735805accb8a",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-3.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-6.md": {
+      "hash": "840f2f7b898067fde9c77996c8607d69f615710bec5242f2630a0e3bd7c3acbe",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-6.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-7.md": {
+      "hash": "50d24feac3db75bf84ba8ec8a98f2e23105556d44accb7983f4fe4de519e7618",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-7.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.md": {
+      "hash": "65a6b2eb3cff34c1636ab10ce450976bb0e2728acb2aa0a2fe61bd45678184ed",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.md": {
+      "hash": "901e08dbf32b818a9ce49ca7c96c2c1e9a8b8ff727797753f8febe2b32433d74",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.md",
+      "checkedAt": "2026-12-11"
+    },
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md": {
+      "hash": "af729221549ad24de19eabd33dd8cbb1c13597fd25af06b82cdfa5481a4a68c4",
+      "kind": "md",
+      "fetchedFrom": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
+      "checkedAt": "2026-12-11"
+    }
+  }
+}

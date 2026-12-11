@@ -1,7 +1,7 @@
 {
   "name": "@realmonsters/scan",
-  "version": "0.0.2",
-  "description": "realMonsters local inventory scanner. Runs offline; writes inventory.json (paths, lines, symbols, versions). Never source, never secrets.",
+  "version": "0.1.0",
+  "description": "realMonsters CLI: finds the upstream changes that will break your product (retiring AI models, end-of-life runtimes, deprecated platforms) and where they land in your code. Runs offline; never reads secrets or copies source.",
   "type": "module",
   "bin": {
     "realmonsters": "dist/cli.js",
@@ -24,7 +24,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "prepack": "node build.mjs"
   },
   "devDependencies": {
     "@realmonsters/core": "0.0.1"
@@ -33,12 +34,15 @@
     "type": "git",
     "url": "git+https://github.com/realmonsters-hq/realmonsters.git"
   },
-  "homepage": "https://realmonsters.dev",
+  "homepage": "https://github.com/realmonsters-hq/realmonsters",
   "keywords": [
     "inventory",
     "dependencies",
     "deprecation",
     "eol",
     "realmonsters"
-  ]
+  ],
+  "bugs": {
+    "url": "https://github.com/realmonsters-hq/realmonsters/issues"
+  }
 }

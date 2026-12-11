@@ -63,7 +63,10 @@ export function evidenceGates(e: LifecycleEntry): GateResult {
 export const passesGates = (g: GateResult) => g.date && g.id && g.host;
 
 /** Quote wording that states calls are rerouted rather than failing. `redirects` needs this plus the replacement id. */
-export const REDIRECT_WORDS = /rerout|redirect|auto-?upgrad|automatically\s+(?:\w+\s+){0,3}(?:upgrad|rout|migrat)|routed to|point(?:s|ed)? to/i;
+export const REDIRECT_WORDS = /rerout|redirect|auto-?upgrad|automatically\s+(?:\w+\s+){0,3}(?:upgrad|rout|migrat)|\broute[sd]? to|served by|point(?:s|ed)? to/i;
+
+/** Quote wording that states calls fail after retirement. \`fails\` needs this in the dated quote or in outcomeSource. */
+export const FAIL_WORDS = /\bfail|\b4\d\d\b|4xx|not_found|no longer (?:available|served|accessible)|will return (?:an )?error/i;
 
 /** Notes are maintainer-only text, but they still go public with the data: absolute dates only. */
 export const RELATIVE_TIME = /\b(?:yesterday|today|tomorrow|\d+ days? ago|(?:one|two|three|four|five|six|seven|\d+) (?:days?|weeks?) (?:before|after) (?:this|the|our) check)\b/i;

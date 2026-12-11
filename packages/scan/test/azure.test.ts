@@ -67,3 +67,13 @@ describe("Azure OpenAI deployments from infrastructure code", () => {
     expect(find("llm-model:openai/o3-mini")).toBeUndefined();
   });
 });
+
+describe("P4: id fragments built at run time are not model ids", () => {
+  it("skips \"gpt-4o-\" + size and keeps full ids on the same line", async () => {
+    const d = await mkdtemp(path.join(os.tmpdir(), "rm-frag-"));
+    await writeFile(path.join(d, "a.ts"), `const m = "gpt-4o-" + size; const n = "gpt-4o-mini";`);
+    const inv2 = await scan(d);
+    expect(inv2.upstreams.map((u) => u.id)).toEqual(["llm-model:openai/gpt-4o-mini"]);
+    await rm(d, { recursive: true, force: true });
+  });
+});

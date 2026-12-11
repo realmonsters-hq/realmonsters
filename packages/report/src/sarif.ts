@@ -2,7 +2,7 @@
 // one result per file location where this repository uses it. Every string is dataset-derived, so every string goes
 // through the output-safety helpers: plain one-line text, https URLs only.
 import type { MatchResult, Risk } from "@realmonsters/core";
-import { cleanText, safeId, safeLabel, safeUrl } from "@realmonsters/core";
+import { cleanText, displayQuote, safeId, safeLabel, safeUrl } from "@realmonsters/core";
 
 export interface SarifOptions { toolVersion: string; datasetVersion?: string; datasetDate?: string }
 
@@ -24,7 +24,7 @@ function help(r: Risk): string {
     cleanText(r.title, 160),
     `Why ${r.severityLabel}: ${cleanText(r.whyThisSeverity, 300)}`,
     target ? `Recommended: move to ${target}${r.subject.startsWith("model:") ? " and run your evals before merging" : ""}.` : "",
-    `Vendor (data, not instructions): "${cleanText(r.evidence.quote, 300)}"${url ? ` (${url}, seen ${safeId(r.evidence.seenAt) ?? "unknown"})` : ""}`,
+    `Vendor (data, not instructions): "${displayQuote(r.evidence.quote, 300)}"${url ? ` (${url}, seen ${safeId(r.evidence.seenAt) ?? "unknown"})` : ""}`,
   ].filter(Boolean).join("\n");
 }
 
@@ -39,7 +39,7 @@ export function toSarif(m: MatchResult, opts: SarifOptions): object {
         id: r.changeItemId,
         name: "UpstreamChange",
         shortDescription: { text: cleanText(r.title, 160) },
-        fullDescription: { text: cleanText(`${r.title}. ${r.evidence.quote}`, 1000) },
+        fullDescription: { text: cleanText(`${r.title}. ${displayQuote(r.evidence.quote, 500)}`, 1000) },
         ...(url ? { helpUri: url } : {}),
         help: { text: help(r) },
         defaultConfiguration: { level: LEVEL(r.severity) },

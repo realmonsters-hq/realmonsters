@@ -243,10 +243,12 @@ export async function scan(rootDir: string): Promise<Inventory> {
             // o-series names are common identifiers; only count them inside quotes.
             if (/^o[134]/.test(m[1]) && !/["'`]/.test(line[(m.index ?? 0) - 1] ?? "")) continue;
             const id = m[1];
+            // A fragment such as "gpt-4o-" + size is the start of an id built at run time, not an id (P4).
+            if (/[-.]$/.test(id)) continue;
             // claude-…@YYYYMMDD is Vertex AI's form: Vertex retires partner models on its own dates.
             col.add("llm-model", /@\d{8}$/.test(id) ? "vertex-ai" : modelEcosystem(id), id, rel, i + 1, id);
           }
-          for (const m of line.matchAll(BEDROCK_RE)) col.add("llm-model", "aws-bedrock", m[1], rel, i + 1, m[1]);
+          for (const m of line.matchAll(BEDROCK_RE)) if (!/[-.]$/.test(m[1])) col.add("llm-model", "aws-bedrock", m[1], rel, i + 1, m[1]);
           if (isEnvExample) continue;
           for (const m of line.matchAll(HOST_RE)) {
             const vendor = publicVendorHost(m[1]);

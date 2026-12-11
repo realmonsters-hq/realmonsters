@@ -67,3 +67,16 @@ describe("maintainer notes never leave the dataset (N11)", () => {
     expect(mach).not.toMatch(/Reviewed by a person/);
   });
 });
+
+describe("launch fixes P2/P3: readable quotes, no hosted-era report text", () => {
+  it("displayQuote turns a Markdown table row into readable text without changing the words", async () => {
+    const { displayQuote } = await import("@realmonsters/core");
+    expect(displayQuote("| **Jan 14, 2027** | `gpt-4o-2024-08-06` | Deprecated | `gpt-6-luna` |")).toBe("Jan 14, 2027 · gpt-4o-2024-08-06 · Deprecated · gpt-6-luna");
+    expect(displayQuote("Requests to models past the retirement date will fail.")).toBe("Requests to models past the retirement date will fail.");
+  });
+  it("the report has no rating line and no 'Weekly' title", () => {
+    const md = weeklyMarkdown(m);
+    expect(md).not.toMatch(/Rate this|Weekly risk report/);
+    expect(md).toMatch(/^# Upstream risks · t · as of 2026-12-10/);
+  });
+});

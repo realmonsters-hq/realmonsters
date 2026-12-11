@@ -78,11 +78,12 @@ describe("match on the northwind fixture", () => {
     expect(pg14.daysToDeadline).toBe(4);
     expect(res.risks.some((r) => r.title.startsWith("PostgreSQL 16"))).toBe(false); // info / unverified
   });
-  it("platform-wide wildcards collapse to one unknown-usage risk capped at Low", () => {
+  it("platform-wide wildcards collapse to one unknown-usage risk shown as Info", () => {
     const gh = res.risks.filter((r) => r.title.startsWith("GitHub Actions: node20"));
     expect(gh).toHaveLength(1);
     expect(gh[0].usage).toBe("unknown");
-    expect(gh[0].severityLabel).toBe("low");
+    expect(gh[0].severityLabel).toBe("info");
+    expect(gh[0].whyThisSeverity).toMatch(/platform-wide/);
   });
   it("declared-but-unimported tooling drops a level; previews are Info", () => {
     expect(byTitle("Vite 8")!.usage).toBe("declared");

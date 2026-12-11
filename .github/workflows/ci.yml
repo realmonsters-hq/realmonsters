@@ -38,6 +38,11 @@ jobs:
         with:
           node-version: 26
       - run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: No network or process modules in the shipped bundles
+        run: |
+          node packages/scan/build.mjs
+          node packages/mcp/build.mjs
+          node scripts/check-no-network.mjs
       - run: node packages/scan/build-action.mjs
       - name: Run the bundle with no network
         run: |

@@ -1,0 +1,11 @@
+{
+  "name": "@realmonsters/ingest",
+  "version": "0.0.1",
+  "private": true,
+  "description": "realMonsters ingestion: text layers, quote checks and hashes for vendor pages (used by the daily library refresh)",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "license": "Apache-2.0"
+}

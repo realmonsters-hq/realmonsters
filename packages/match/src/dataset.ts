@@ -1,10 +1,10 @@
 // Versioned lifecycle dataset (19-ingestion-architecture §4.8). One build = every lifecycle file plus a manifest.
-// The version is derived from content, so the Worker, the MCP server and the App job agree on it without talking
-// to each other. No filesystem access here: the Worker loads a build from KV, tools load it from disk.
+// The version is derived from content, so every tool that loads the same data reports the same version.
+// No filesystem access here: callers pass the files in.
 import type { ChangeItem, LifecycleEntry, LifecycleFile, VerificationState } from "@realmonsters/core";
 import { SAFE_ID, SAFE_LABEL, verificationOf } from "@realmonsters/core";
 import { changeItemsFrom, lifecycleIndex, legacyChangeId, toChangeItem, type LifecycleLine } from "./changes-core.js";
-import { REDIRECT_WORDS, RELATIVE_TIME, evidenceGates, hostAllowed, looseText, passesGates } from "./gates.js";
+import { FAIL_WORDS, REDIRECT_WORDS, RELATIVE_TIME, evidenceGates, hostAllowed, looseText, passesGates } from "./gates.js";
 
 export const DATASET_SCHEMA = "realmonsters.dataset/0.1";
 
@@ -20,7 +20,7 @@ export interface DatasetManifest {
   schema: typeof DATASET_SCHEMA;
   version: string;
   sha256: string;             // of the serialised build, so a consumer can refuse a corrupt or swapped object
-  key: string;                // where the build lives (KV key or R2 object)
+  key: string;                // where the build is stored
   builtAt: string;
   commit?: string;
   counts: { entries: number; changeItems: number } & Record<VerificationState | "legacy", number>;
@@ -49,7 +49,7 @@ export async function buildDataset(files: LifecycleFile[], opts: { builtAt: stri
   const version = await datasetVersion(files);
   const build: DatasetBuild = { schema: DATASET_SCHEMA, version, builtAt: opts.builtAt, ...(opts.commit ? { commit: opts.commit } : {}), files };
   const body = JSON.stringify(build);
-  const counts: DatasetManifest["counts"] = { entries: 0, changeItems: 0, candidate: 0, machine: 0, "quote-checked": 0, verified: 0, stale: 0, retracted: 0, legacy: 0 };
+  const counts: DatasetManifest["counts"] = { entries: 0, changeItems: 0, candidate: 0, machine: 0, "quote-checked": 0, community: 0, verified: 0, stale: 0, retracted: 0, legacy: 0 };
   for (const f of files) for (const e of f.entries) {
     counts.entries++;
     const v = verificationOf(e);
@@ -67,7 +67,9 @@ export async function buildDataset(files: LifecycleFile[], opts: { builtAt: stri
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const STATUSES = new Set(["supported", "maintenance", "deprecated", "eol", "retired", "preview"]);
 const TYPES = new Set(["eol", "deprecation", "breaking", "behavioral", "security", "preview", "info"]);
-const STATES = new Set(["candidate", "machine", "quote-checked", "verified", "stale", "retracted"]);
+const STATES = new Set(["candidate", "machine", "quote-checked", "community", "verified", "stale", "retracted"]);
+const GH_HANDLE = /^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/;
+const GH_COMMENT = /^https:\/\/github\.com\/[A-Za-z0-9-]+\/[A-Za-z0-9._-]+\/(?:issues|pull)\/\d+#(?:issuecomment|discussion_r)-?\d+$/;
 const ID = /^chg_[0-9a-z]{10,12}(-\d+)?$/;
 const HIDDEN = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/;
 
@@ -103,7 +105,12 @@ export function lintDataset(files: LifecycleFile[], previous?: DatasetBuild): st
       // Round-2 rules (N2, N3, N7, N11). 0.2 files must say who checked what; the bare 0.1 flag claims too much.
       if (f.schema === "realmonsters.lifecycle/0.2" && (e as { verified?: unknown }).verified !== undefined) errors.push(`${at}: the legacy "verified" flag is not allowed in 0.2 files; use a verification record`);
       if (e.source?.url && !hostAllowed(e)) errors.push(`${at}: source host ${(() => { try { return new URL(e.source.url).host; } catch { return "?"; } })()} is not on the allow-list for this ecosystem (gates.ts SOURCE_HOSTS)`);
-      if (e.verification?.state === "quote-checked") {
+      if (e.verification?.state === "community") {
+        const by = e.verification.confirmedBy ?? [];
+        if (new Set(by.map((h) => h.toLowerCase())).size < 2 || !by.every((h) => GH_HANDLE.test(h))) errors.push(`${at}: community needs confirmedBy with two or more distinct GitHub handles`);
+      }
+      if (e.verification?.disputed && (!DATE.test(e.verification.disputed.at ?? "") || !GH_COMMENT.test(e.verification.disputed.ref ?? ""))) errors.push(`${at}: disputed needs a date and a link to the GitHub comment`);
+      if (e.verification?.state === "quote-checked" || e.verification?.state === "community") {
         const g = evidenceGates(e);
         if (!passesGates(g)) errors.push(`${at}: quote-checked but the quote does not prove it (${[!g.date && "date not in quote", !g.id && "id not in quote", !g.host && "host"].filter(Boolean).join(", ")}); use machine`);
       }
@@ -112,7 +119,17 @@ export function lintDataset(files: LifecycleFile[], previous?: DatasetBuild): st
         const eco = e.upstream.slice(0, e.upstream.indexOf("/"));
         if (!files.some((g) => g.entries.some((x) => x.cycle === e.aliasOf && x.upstream.startsWith(eco + "/")))) errors.push(`${at}: aliasOf ${e.aliasOf} is not an entry in the same ecosystem`);
       }
-      if (e.onRetirement === "redirects" && !(e.replacement && REDIRECT_WORDS.test(e.source?.quote ?? "") && looseText(e.source.quote).includes(looseText(e.replacement)))) errors.push(`${at}: onRetirement "redirects" needs a quote that states the rerouting and names the replacement`);
+      // An outcome ("fails" or "redirects") must be stated by the vendor, in the dated quote or in outcomeSource (launch fix P1).
+      const outcomeQuotes = [e.source?.quote ?? "", e.outcomeSource?.quote ?? ""];
+      if (e.onRetirement === "redirects" && !(e.replacement && outcomeQuotes.some((q) => REDIRECT_WORDS.test(q) && looseText(q).includes(looseText(e.replacement!))))) errors.push(`${at}: onRetirement "redirects" needs a vendor quote that states the rerouting and names the replacement`);
+      if (e.onRetirement === "fails" && !outcomeQuotes.some((q) => FAIL_WORDS.test(q))) errors.push(`${at}: onRetirement "fails" needs a vendor quote that says requests fail`);
+      if (e.outcomeSource) {
+        const o = e.outcomeSource;
+        if (!o.url?.startsWith("https://") || !o.quote?.trim() || !DATE.test(o.seenAt ?? "")) errors.push(`${at}: outcomeSource needs an https url, a quote and seenAt`);
+        if (o.quote && o.quote.length > 300) errors.push(`${at}: outcomeSource quote longer than 300 characters`);
+        if (o.quote && HIDDEN.test(o.quote)) errors.push(`${at}: outcomeSource quote contains hidden characters`);
+        if (o.url && !hostAllowed({ upstream: e.upstream, source: { ...e.source, url: o.url } })) errors.push(`${at}: outcomeSource host is not on the allow-list for this ecosystem`);
+      }
       if (e.notes && RELATIVE_TIME.test(e.notes)) errors.push(`${at}: notes use relative time ("${e.notes.match(RELATIVE_TIME)![0]}"); write the date`);
       if (e.notes) for (const m of e.notes.matchAll(/https?:\/\/([^\s/)'"]+)/g)) if (!hostAllowed({ upstream: e.upstream, source: { ...e.source, url: `https://${m[1]}/` } })) errors.push(`${at}: notes link to ${m[1]}, which is not a vendor documentation host`);
       if (e.id !== undefined && !ID.test(e.id)) errors.push(`${at}: bad id ${e.id}`);
@@ -142,7 +159,7 @@ export async function loadDataset(body: string, manifest?: Pick<DatasetManifest,
   return { version: build.version, builtAt: build.builtAt, changes: changeItemsFrom(build.files), lifecycle: lifecycleIndex(build.files) };
 }
 
-/** The dataset bundled into a build of the Worker or tool: used until (or when) storage cannot be read. */
+/** The dataset bundled into a tool build (the CLI, the MCP server and the Action read it from disk). */
 export async function bundledDataset(files: LifecycleFile[], today?: string): Promise<LoadedDataset> {
   return { version: await datasetVersion(files), changes: changeItemsFrom(files, today), lifecycle: lifecycleIndex(files, today) };
 }

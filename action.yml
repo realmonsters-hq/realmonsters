@@ -1,5 +1,5 @@
 # realMonsters GitHub Action: runs `realmonsters check` on the runner, offline, under Node's permission model.
-# Nothing is installed from npm and nothing leaves the runner: the bundle and the lifecycle data ship inside the action.
+# Nothing is installed from npm and it makes no network calls at run time: the bundle and the lifecycle data ship inside the action.
 name: realMonsters
 description: Find the upstream changes that will break your product (retiring AI models, end-of-life runtimes, deprecated platforms) before your customers do. Runs offline on your runner.
 author: realMonsters
@@ -47,7 +47,7 @@ runs:
     - id: before
       shell: bash
       run: echo "node-dir=$(dirname "$(command -v node 2>/dev/null || echo /nonexistent/node)")" >> "$GITHUB_OUTPUT"
-    # Node 26: its permission model also blocks network access, which is the guarantee this action makes.
+    # Node 26: its permission model also blocks network access: defense in depth for this action's no-network design.
     - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
       with:
         node-version: 26

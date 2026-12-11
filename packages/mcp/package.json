@@ -1,7 +1,7 @@
 {
   "name": "@realmonsters/mcp",
-  "version": "0.0.1",
-  "description": "realMonsters local MCP server: scans your repo on your machine and serves upstream risks to your coding agent. Read-only, offline.",
+  "version": "0.1.0",
+  "description": "realMonsters local MCP server: tells your coding agent which upstream changes put this repository at risk, with file and line and the vendor's own words. Read-only, offline.",
   "type": "module",
   "bin": {
     "realmonsters-mcp": "./dist/server.js"
@@ -27,13 +27,16 @@
   },
   "devDependencies": {
     "@realmonsters/core": "0.0.1",
-    "@realmonsters/scan": "0.0.2",
+    "@realmonsters/scan": "0.1.0",
     "@realmonsters/match": "0.0.1"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/realmonsters-hq/realmonsters"
   },
-  "homepage": "https://realmonsters.dev",
-  "license": "Apache-2.0"
+  "homepage": "https://github.com/realmonsters-hq/realmonsters",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/realmonsters-hq/realmonsters/issues"
+  }
 }

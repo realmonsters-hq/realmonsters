@@ -17,7 +17,7 @@ export function loadLifecycle(dir: string, today?: string) {
   return lifecycleIndex(files, today);
 }
 
-/** The dataset in a directory, with its content-derived version (the same version the Worker reports for this data). */
+/** The lifecycle data in a directory, with its content-derived version. */
 export async function loadDatasetDir(dir: string, today?: string): Promise<LoadedDataset> {
   const files = readdirSync(dir).filter((x) => x.endsWith(".json")).sort().map((f) => JSON.parse(readFileSync(path.join(dir, f), "utf8")) as LifecycleFile);
   return bundledDataset(files, today);

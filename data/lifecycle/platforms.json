@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "entries": [
     {
       "upstream": "github-action:github-actions/*",
@@ -35,9 +35,10 @@
       },
       "notes": "Enforcement is now in effect (\"The enforcement date hasn't changed.\"). Private and internal repositories are not affected. Earlier announcement: https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -53,9 +54,10 @@
       },
       "notes": "New entry. Follows the Node 20 removal, because Node 24 does not support ARM32.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -90,9 +92,10 @@
       },
       "notes": "Covers ubuntu-22.04 and ubuntu-22.04-arm. Brownouts (jobs fail) on March 23, March 30, April 6 and April 13, 2027, from 14:00 UTC.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -109,10 +112,10 @@
       },
       "notes": "New entry. Labels: macos-14, macos-14-large, macos-14-xlarge. See also https://github.com/actions/runner-images/issues/13518.",
       "verification": {
-        "state": "quote-checked",
-        "method": "live-quote-match",
-        "by": "refresh-data",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {
@@ -161,7 +164,7 @@
       "status": "retired",
       "deprecationDate": "2026-05-12",
       "retirementDate": "2026-11-13",
-      "replacement": "POST .../sbom/generate-report + GET .../sbom/fetch-report/{sbom-uuid}",
+      "replacement": "GET .../sbom/generate-report + GET .../sbom/fetch-report/{sbom_uuid}",
       "type": "deprecation",
       "source": {
         "url": "https://docs.github.com/en/rest/dependency-graph/sboms",
@@ -170,9 +173,10 @@
       },
       "notes": "The date has passed. The docs page still shows the notice and tells callers to migrate to the asynchronous flow. The 2026-05-12 deprecation date is carried over from the previous file and was not re-checked.",
       "verification": {
-        "state": "machine",
-        "method": "migration",
-        "at": "2026-12-10"
+        "state": "verified",
+        "method": "review",
+        "by": "maintainer",
+        "at": "2026-12-11"
       }
     },
     {

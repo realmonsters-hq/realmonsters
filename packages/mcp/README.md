@@ -24,14 +24,14 @@ Quickest (Claude Code, from the repository you want watched):
 claude mcp add realmonsters -- npx -y @realmonsters/mcp --repo .
 ```
 
-Hardened: install once, then run under Node's permission model so the runtime itself guarantees no network, no child
-processes and no writes (Node 26 or later for the network lock):
+Hardened: install once, then run under Node's permission model so Node refuses network access, child processes and writes
+(defense in depth; Node 26 or later for the network lock):
 
 ```sh
 npm install -g @realmonsters/mcp
 ```
 
-Run it under Node's permission model so the Node runtime itself guarantees no network, no child processes and no writes:
+Run it under Node's permission model so Node refuses network access, child processes and writes (defense in depth):
 
 **Claude Code** (from the repository you want watched):
 

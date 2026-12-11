@@ -1,4 +1,4 @@
-// Lifecycle entries -> global change items (chg_). No filesystem access here (runs in Workers too). Pure function of the dataset: the same
+// Lifecycle entries -> global change items (chg_). No filesystem access here. Pure function of the dataset: the same
 // change item ID for every tenant, so a change is classified once and matched many times.
 import { createHash } from "node:crypto";
 import type { ChangeItem, LifecycleEntry, LifecycleFile, VerificationState } from "@realmonsters/core";
@@ -95,7 +95,7 @@ export function toChangeItem(entry: LifecycleEntry, today: string = isoToday()):
   };
 }
 
-/** Change items from already-loaded lifecycle files (used where there is no filesystem, e.g. Workers). */
+/** Change items from already-loaded lifecycle files. */
 export function changeItemsFrom(files: LifecycleFile[], today: string = isoToday()): ChangeItem[] {
   const out: ChangeItem[] = [];
   const entries = files.flatMap((d) => d.entries);
