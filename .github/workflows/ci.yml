@@ -1,0 +1,45 @@
+# Public repository CI. Pull requests from forks run with a read-only token and no secrets.
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24, 26]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - run: npx tsc --noEmit -p .
+      - run: npx vitest run
+      - name: Lint the lifecycle library
+        run: npx tsx scripts/build-dataset.ts --out "$RUNNER_TEMP/dataset"
+  action:
+    # The Action bundle must build and run offline under the permission model.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+        with:
+          node-version: 26
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - run: node packages/scan/build-action.mjs
+      - name: Run the bundle with no network
+        run: |
+          node --permission --allow-fs-read="$PWD/action-dist/*" --allow-fs-read="$PWD/fixtures/northwind/*" \
+            --allow-fs-write="$RUNNER_TEMP/*" action-dist/realmonsters.mjs check fixtures/northwind --sarif "$RUNNER_TEMP/out.sarif"

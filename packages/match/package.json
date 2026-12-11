@@ -1,0 +1,14 @@
+{
+  "name": "@realmonsters/match",
+  "version": "0.0.1",
+  "private": true,
+  "description": "realMonsters matcher: change items (global) x inventory (tenant) -> risks",
+  "type": "module",
+  "exports": {
+    ".": "./src/match.ts"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@realmonsters/core": "0.0.1"
+  }
+}

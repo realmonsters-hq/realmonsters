@@ -1,0 +1,202 @@
+{
+  "schema": "realmonsters.lifecycle/0.1",
+  "updatedAt": "2026-11-08",
+  "entries": [
+    {
+      "upstream": "package:npm/@anthropic-ai/sdk",
+      "cycle": "1",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://platform.claude.com/docs/en/api/migration-2026-10-21",
+        "quote": "Upgrade the `@anthropic-ai/sdk` package to version 1.0.0.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "1.x sends anthropic-version 2026-10-21 (temperature/top_p/top_k return 400) and Authorization: Bearer instead of X-Api-Key; Text Completions removed. Requires Node.js 20 LTS or later. Latest sdk-v1.6.0.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/@anthropic-ai/sdk",
+      "cycle": "0",
+      "status": "supported",
+      "replacement": "1",
+      "type": "info",
+      "source": {
+        "url": "https://platform.claude.com/docs/en/api/migration-2026-10-21",
+        "quote": "Earlier SDK and CLI versions sent `anthropic-version: 2023-06-01` with every request.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "No sunset announced for 2023-06-01.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/typescript",
+      "cycle": "5",
+      "status": "supported",
+      "replacement": "6",
+      "type": "deprecation",
+      "source": {
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/",
+        "quote": "TypeScript 7.0 will not support any of these deprecated options.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/typescript",
+      "cycle": "6",
+      "status": "supported",
+      "releaseDate": "2026-03-23",
+      "type": "deprecation",
+      "source": {
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/",
+        "quote": "TypeScript 6.0 is a unique release in that we intend for it to be the last release based on the current JavaScript codebase.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Defaults: strict true, types [], rootDir = tsconfig dir; deprecates moduleResolution node10, baseUrl, target es5; outFile removed.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/typescript",
+      "cycle": "7",
+      "status": "supported",
+      "releaseDate": "2026-07-08",
+      "type": "breaking",
+      "source": {
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/",
+        "quote": "While TypeScript 7.0 is here, it does not ship with an API.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "typescript@latest = 7.0.2; 7.1 Beta announced 2026-10-20 expected to ship a new API.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/vite",
+      "cycle": "8",
+      "status": "supported",
+      "releaseDate": "2026-03-12",
+      "type": "breaking",
+      "source": {
+        "url": "https://vite.dev/blog/announcing-vite8",
+        "quote": "Vite 8 requires Node.js 20.19+, 22.12+, the same requirements as Vite 7.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Rolldown/Oxc replace esbuild/Rollup options. Latest 8.3.6.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/@vitejs/plugin-react",
+      "cycle": "6",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://vite.dev/guide/migration",
+        "quote": "Vite 7 and below are no longer supported. If you are using Vite 7, please upgrade to Vite 8.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Babel is no longer a dependency. Latest 6.2.1 (2026-11-02). Source is the plugin CHANGELOG per report.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/vitest",
+      "cycle": "5",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://vitest.dev/guide/migration",
+        "quote": "Vitest 5.0 requires Vite >= 6.4.0 and Node.js >= 22.12.0.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Blog dated September 3, 2026. clearMocks defaults true; sequential options removed. Latest 5.1.0.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/vitest",
+      "cycle": "4",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://v4.vitest.dev/guide/migration",
+        "quote": "poolOptions is removed. All previous poolOptions are now top-level options.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "workspace renamed to projects.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/react",
+      "cycle": "19",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://react.dev/reference/react/forwardRef",
+        "quote": "`forwardRef` will be deprecated in a future release.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "19.3.1 (2026-10-14) latest; no removals in 19.3; no React 20 announced.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "package:npm/vite",
+      "cycle": "9",
+      "status": "preview",
+      "type": "breaking",
+      "source": {
+        "url": "https://example.com/changelog",
+        "quote": "Vite 9 beta: breaking changes for plugin authors",
+        "seenAt": "2026-11-08"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      },
+      "notes": "Synthetic test entry."
+    },
+    {
+      "upstream": "package:npm/react",
+      "cycle": "20",
+      "status": "preview",
+      "type": "breaking",
+      "source": {
+        "url": "https://example.com/changelog",
+        "quote": "React 20 canary",
+        "seenAt": "2026-11-08"
+      },
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      },
+      "notes": "Synthetic test entry (unverified)."
+    }
+  ]
+}

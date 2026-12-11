@@ -1,0 +1,39 @@
+{
+  "name": "@realmonsters/mcp",
+  "version": "0.0.1",
+  "description": "realMonsters local MCP server: scans your repo on your machine and serves upstream risks to your coding agent. Read-only, offline.",
+  "type": "module",
+  "bin": {
+    "realmonsters-mcp": "./dist/server.js"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/server.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "prepack": "node build.mjs"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@realmonsters/core": "0.0.1",
+    "@realmonsters/scan": "0.0.2",
+    "@realmonsters/match": "0.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/realmonsters-hq/realmonsters"
+  },
+  "homepage": "https://realmonsters.dev",
+  "license": "Apache-2.0"
+}

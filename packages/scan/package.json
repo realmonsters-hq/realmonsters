@@ -1,0 +1,44 @@
+{
+  "name": "@realmonsters/scan",
+  "version": "0.0.2",
+  "description": "realMonsters local inventory scanner. Runs offline; writes inventory.json (paths, lines, symbols, versions). Never source, never secrets.",
+  "type": "module",
+  "bin": {
+    "realmonsters": "dist/cli.js",
+    "realmonsters-scan": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/scan.js"
+    }
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "typescript": "5.9.3"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@realmonsters/core": "0.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/realmonsters-hq/realmonsters.git"
+  },
+  "homepage": "https://realmonsters.dev",
+  "keywords": [
+    "inventory",
+    "dependencies",
+    "deprecation",
+    "eol",
+    "realmonsters"
+  ]
+}

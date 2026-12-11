@@ -1,0 +1,69 @@
+// Evidence gates for lifecycle entries (round-2 decision N7). An entry may be served as `quote-checked` (full severity,
+// labeled "not yet reviewed by a person") only when its own quote proves what it claims: the date is in the quote, the
+// id is in the quote, and the quote comes from the vendor's own documentation host. Anything less is `machine` (Low).
+import type { LifecycleEntry } from "@realmonsters/core";
+
+/** Vendor documentation hosts per model ecosystem, and for runtimes/platforms. Adding a vendor is a reviewed code change. */
+export const SOURCE_HOSTS: Record<string, readonly string[]> = {
+  openai: ["developers.openai.com", "platform.openai.com"],
+  anthropic: ["platform.claude.com", "docs.anthropic.com", "docs.claude.com"],
+  google: ["aistudio.google.com", "ai.google.dev"],
+  mistral: ["docs.mistral.ai"],
+  cohere: ["docs.cohere.com"],
+  xai: ["docs.grok.com", "docs.x.ai"],
+  "azure-openai": ["learn.microsoft.com"],
+  "vertex-ai": ["docs.cloud.google.com", "cloud.google.com"],
+  "aws-bedrock": ["docs.aws.amazon.com"],
+  meta: ["llama.developer.meta.com", "www.llama.com"],
+  other: [
+    "github.com", "github.blog", "blog.github.com", "docs.github.com", "devguide.python.org", "www.postgresql.org", "ubuntu.com", "www.debian.org", "wiki.debian.org",
+    "openssl-library.org", "openssl-corporation.org", "www.oracle.com", "mariadb.org", "redis.io", "nginx.org", "alpinelinux.org", "nodejs.org",
+    "letsencrypt.org", "platform.claude.com", "developers.notion.com", "vercel.com", "devblogs.microsoft.com", "react.dev", "vite.dev", "vitest.dev",
+  ],
+};
+
+export const ecosystemOf = (upstream: string) => upstream.startsWith("llm-model:") ? upstream.slice("llm-model:".length).split("/")[0] : "other";
+export const hostAllowed = (e: Pick<LifecycleEntry, "upstream" | "source">) => {
+  try { return (SOURCE_HOSTS[ecosystemOf(e.upstream)] ?? []).includes(new URL(e.source.url).host); } catch { return false; }
+};
+
+const MONTHS: Record<string, number> = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, sept: 9, oct: 10, nov: 11, dec: 12 };
+const MON = "(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?";
+const iso = (y: number, m: number, d: number) => (m >= 1 && m <= 12 && d >= 1 && d <= 31 ? `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}` : undefined);
+const mon = (s: string) => MONTHS[s.toLowerCase().replace(/\.$/, "").slice(0, s.toLowerCase().startsWith("sept") ? 4 : 3)] ?? MONTHS[s.toLowerCase().slice(0, 3)];
+
+/** Every calendar date written in a text, as YYYY-MM-DD: ISO, "Dec 11, 2026", "11 Dec 2026", "12/11/2026" (US order). */
+export function datesIn(text: string): Set<string> {
+  const out = new Set<string>();
+  const add = (v?: string) => { if (v) out.add(v); };
+  const t = text.replace(/\*\*|`|\^\d+\^/g, "");
+  for (const m of t.matchAll(/\b(\d{4})[-/](\d{1,2})[-/](\d{1,2})\b/g)) add(iso(+m[1], +m[2], +m[3]));
+  for (const m of t.matchAll(new RegExp(`\\b${MON}\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(\\d{4})\\b`, "gi"))) add(iso(+m[3], mon(m[1]), +m[2]));
+  for (const m of t.matchAll(new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+${MON},?\\s+(\\d{4})\\b`, "gi"))) add(iso(+m[3], mon(m[2]), +m[1]));
+  for (const m of t.matchAll(/\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/g)) add(iso(+m[3], +m[1], +m[2]));
+  return out;
+}
+
+/** Lowercase alphanumerics only, so "Claude Opus 4.5", "claude-opus-4-5" and "`gpt-4o` | 2024-08-06" compare by content. */
+export const looseText = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
+
+/** The date this entry is about: the shutdown, end-of-life or deprecation date. */
+export const deadlineOf = (e: LifecycleEntry) => e.retirementDate ?? e.eolDate ?? e.deprecationDate;
+
+export interface GateResult { date: boolean; id: boolean; host: boolean }
+/** Gates (b) date in quote, (c) id in quote, (d) vendor host. Gate (a), quote found on the live page, is the daily job's. */
+export function evidenceGates(e: LifecycleEntry): GateResult {
+  const d = deadlineOf(e);
+  return {
+    date: !d || datesIn(e.source.quote).has(d),
+    id: looseText(e.source.quote).includes(looseText(e.cycle)),
+    host: hostAllowed(e),
+  };
+}
+export const passesGates = (g: GateResult) => g.date && g.id && g.host;
+
+/** Quote wording that states calls are rerouted rather than failing. `redirects` needs this plus the replacement id. */
+export const REDIRECT_WORDS = /rerout|redirect|auto-?upgrad|automatically\s+(?:\w+\s+){0,3}(?:upgrad|rout|migrat)|routed to|point(?:s|ed)? to/i;
+
+/** Notes are maintainer-only text, but they still go public with the data: absolute dates only. */
+export const RELATIVE_TIME = /\b(?:yesterday|today|tomorrow|\d+ days? ago|(?:one|two|three|four|five|six|seven|\d+) (?:days?|weeks?) (?:before|after) (?:this|the|our) check)\b/i;

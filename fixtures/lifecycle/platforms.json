@@ -1,0 +1,318 @@
+{
+  "schema": "realmonsters.lifecycle/0.1",
+  "updatedAt": "2026-11-08",
+  "entries": [
+    {
+      "upstream": "github-action:github-actions/*",
+      "cycle": "node20 action runtime",
+      "status": "retired",
+      "retirementDate": "2026-09-23",
+      "replacement": "node24",
+      "type": "breaking",
+      "source": {
+        "url": "https://github.blog/changelog/2026-09-23-deprecation-of-node-20-on-github-actions-runners/",
+        "quote": "will only work until we upgrade the runner and remove Node20 on September 23rd, 2026.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "github-action:github-actions/*",
+      "cycle": "pull_request_target (public repos)",
+      "status": "deprecated",
+      "retirementDate": "2026-12-02",
+      "type": "security",
+      "source": {
+        "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
+        "quote": "Starting December 2, 2026, GitHub Actions will block pull_request_target events by default in all public repositories",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Brownouts 2026-11-09 and 2026-11-16.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/ubuntu-latest",
+      "cycle": "ubuntu-26.04 migration",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://github.blog/changelog/2026-09-17-ubuntu-26-generally-available-and-latest-migration",
+        "quote": "This migration will roll out gradually between October 19 and November 19, 2026.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "github-runner:github-actions/ubuntu-22.04",
+      "cycle": "ubuntu-22.04",
+      "status": "deprecated",
+      "deprecationDate": "2026-09-17",
+      "retirementDate": "2027-04-17",
+      "replacement": "ubuntu-24.04",
+      "type": "deprecation",
+      "source": {
+        "url": "https://github.com/actions/runner-images/issues/14254",
+        "quote": "Deprecation will begin on September 17th, 2026 and the images will be fully unsupported by April 17th,, 2027",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Brownouts March 23 - April 13.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.github.com",
+      "cycle": "dependency-graph/sbom (sync)",
+      "status": "deprecated",
+      "deprecationDate": "2026-05-12",
+      "retirementDate": "2026-11-13",
+      "replacement": "POST .../sbom/generate-report + GET .../sbom/fetch-report/{sbom-uuid}",
+      "type": "deprecation",
+      "source": {
+        "url": "https://docs.github.com/en/rest/dependency-graph/sboms",
+        "quote": "Closing down notice: This operation is closing down and will not be accessible after November 13, 2026.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "64-day certificates",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://letsencrypt.org/2026/10/07/64-day-certs",
+        "quote": "On February 10, 2027, all Let's Encrypt subscribers will move to certificates with 64 day lifetimes by default",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Effective 2027-02-10; staging switched 2026-10-14.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "45-day certificates",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+        "quote": "February 16, 2028: We will further update the classic profile to issue 45-day certificates",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Effective 2028-02-16.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "OCSP",
+      "status": "retired",
+      "type": "deprecation",
+      "source": {
+        "url": "https://letsencrypt.org/2025/08/06/ocsp-service-has-reached-end-of-life",
+        "quote": "Today we turned off our Online Certificate Status Protocol (OCSP) service",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Must-Staple requests fail since 2025-05-07.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "intermediates R10-R14/E5-E9",
+      "status": "retired",
+      "replacement": "YE1, YE2, YR1, YR2",
+      "type": "breaking",
+      "source": {
+        "url": "https://letsencrypt.org/certificates/",
+        "quote": "We currently maintain four intermediates in active rotation.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "expiry emails",
+      "status": "retired",
+      "retirementDate": "2025-06-04",
+      "type": "deprecation",
+      "source": {
+        "url": "https://letsencrypt.org/certificates/",
+        "quote": "This service ended on June 4, 2025.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Report gives no specific URL for this quote; URL is the certificates page cited elsewhere in #15.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/acme-v02.api.letsencrypt.org",
+      "cycle": "client-auth EKU profile",
+      "status": "retired",
+      "retirementDate": "2026-07-08",
+      "type": "breaking",
+      "source": {
+        "url": "https://letsencrypt.org/certificates/",
+        "quote": "As of July 8, 2026, this profile is no longer available.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Report gives no specific URL for this quote.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.anthropic.com",
+      "cycle": "anthropic-version 2026-10-21",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://platform.claude.com/docs/en/api/versioning",
+        "quote": "The `temperature`, `top_p`, and `top_k` request parameters are removed. A request that sends any of them returns a 400 error on every model.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.anthropic.com",
+      "cycle": "anthropic-version 2023-06-01",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://platform.claude.com/docs/en/api/versioning",
+        "quote": "Earlier SDK and CLI versions sent `anthropic-version: 2023-06-01` with every request.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "No sunset announced.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/api.notion.com",
+      "cycle": "Notion-Version (older versions)",
+      "status": "supported",
+      "type": "behavioral",
+      "source": {
+        "url": "https://developers.notion.com/reference/versioning",
+        "quote": "We don't currently have any plans to stop supporting older API versions.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Pre-2025-09-03 versions break when a second data source is added to a database. Enhanced markdown (v1) deprecated 2026-10-30.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "node 20 functions",
+      "status": "retired",
+      "deprecationDate": "2026-10-01",
+      "replacement": "24.x or 26.x",
+      "type": "eol",
+      "source": {
+        "url": "https://vercel.com/changelog/node-js-20-is-being-deprecated",
+        "quote": "Node.js 20 is being deprecated on October 1, 2026",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "node 26 default (HTTP/2 fetch)",
+      "status": "supported",
+      "releaseDate": "2026-10-29",
+      "type": "behavioral",
+      "source": {
+        "url": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
+        "quote": "Node.js 26 is the default for all new projects.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "HTTP/2 by default for built-in fetch; opt out VERCEL_FETCH_DISABLE_H2=1. Existing projects auto-upgraded if engines.node allows 26.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "edge functions",
+      "status": "deprecated",
+      "type": "deprecation",
+      "source": {
+        "url": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
+        "quote": "Edge Functions are deprecated for new projects.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Report does not give a distinct URL for this quote.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "active cpu pricing",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
+        "quote": "Active CPU pricing is now enabled by default for all Hobby, Pro, and new Enterprise teams.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Report does not give a distinct URL for this quote. Hobby max duration 300s.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "api-host:other/vercel.com",
+      "cycle": "node 22 functions",
+      "status": "supported",
+      "type": "eol",
+      "source": {
+        "url": "https://vercel.com/changelog",
+        "quote": "Node 22 deprecation on Vercel: unverified, no notice found",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    }
+  ]
+}

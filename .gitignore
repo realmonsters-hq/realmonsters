@@ -1,0 +1,11 @@
+node_modules/
+dist/
+action-dist/
+packages/*/dist/
+*.tgz
+.DS_Store
+# Scanner and check output written into a repository by hand
+inventory.json
+matched.json
+*.sarif
+sbom/

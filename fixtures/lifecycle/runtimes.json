@@ -1,0 +1,457 @@
+{
+  "schema": "realmonsters.lifecycle/0.1",
+  "updatedAt": "2026-11-08",
+  "entries": [
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "20",
+      "status": "eol",
+      "releaseDate": "2023-04-18",
+      "eolDate": "2026-04-30",
+      "replacement": "24 or 26",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "20.x | End-of-Life | Iron | 2023-04-18 | 2023-10-24 | 2024-10-22 | 2026-04-30",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "22",
+      "status": "maintenance",
+      "eolDate": "2027-04-30",
+      "replacement": "24 or 26",
+      "type": "eol",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "22.x | Maintenance LTS | Jod | … | 2027-04-30",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "24",
+      "status": "maintenance",
+      "eolDate": "2028-04-30",
+      "type": "info",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "24.x | Maintenance LTS | Krypton | … | 2026-10-20 | 2028-04-30",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "26",
+      "status": "supported",
+      "releaseDate": "2026-05-05",
+      "eolDate": "2029-04-30",
+      "type": "info",
+      "source": {
+        "url": "https://github.com/nodejs/Release",
+        "quote": "26.x | Active LTS | Lithium | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "24",
+      "status": "supported",
+      "type": "deprecation",
+      "source": {
+        "url": "https://nodejs.org/api/deprecations.html",
+        "quote": "v24.0.0: Application deprecation.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "DEP0169 url.parse(): use the WHATWG URL API instead. Other deprecations from report #5: DEP0063 writeHeader() EOL v26.0.0; DEP0147 fs.rmdir recursive EOL v25.0.0; DEP0176 fs.F_OK EOL v25.0.0; DEP0193 _stream_* EOL v26.0.0; DEP0040 punycode application deprecation v22.14.0.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/node",
+      "cycle": "26",
+      "status": "supported",
+      "type": "breaking",
+      "source": {
+        "url": "https://nodejs.org/api/deprecations.html",
+        "quote": "v26.0.0: End-of-Life.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "DEP0063 writeHeader() removed in v26 (use writeHead). Also: http upgrade event 'Request bodies are no longer exposed raw (unparsed) on the socket argument.'; --experimental-transform-types removed.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "13",
+      "status": "eol",
+      "releaseDate": "2020-09-24",
+      "eolDate": "2025-11-13",
+      "type": "eol",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "13 | 13.23 | No | September 24, 2020 | November 13, 2025",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "14",
+      "status": "supported",
+      "releaseDate": "2021-09-30",
+      "eolDate": "2026-11-12",
+      "replacement": "16, 17 or 18",
+      "type": "eol",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "14 | 14.24 | Yes | September 30, 2021 | November 12, 2026",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "August release fixed 28 CVEs; final minor 2026-11-12.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "16",
+      "status": "supported",
+      "eolDate": "2028-11-09",
+      "type": "info",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "16 is supported to 2028-11-09",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Quote is the report's paraphrase, not a verbatim vendor quote.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "17",
+      "status": "supported",
+      "eolDate": "2029-11-08",
+      "type": "info",
+      "source": {
+        "url": "https://www.postgresql.org/support/versioning/",
+        "quote": "17 to 2029-11-08",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Quote is the report's paraphrase, not a verbatim vendor quote.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "18",
+      "status": "supported",
+      "releaseDate": "2025-09-25",
+      "eolDate": "2030-11-14",
+      "type": "behavioral",
+      "source": {
+        "url": "https://www.postgresql.org/docs/18/release-18.html",
+        "quote": "Deprecate MD5 password authentication",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Also: initdb enables data checksums by default; virtual generated columns default; time zone abbreviation handling changed. EOL 2030-11-14 per report paraphrase of versioning page.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/postgres",
+      "cycle": "19",
+      "status": "preview",
+      "type": "behavioral",
+      "source": {
+        "url": "https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/",
+        "quote": "PostgreSQL 19 should be made generally available on November 19, 2026.",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Planned GA 2026-11-19. Draft notes: JIT disabled by default; max_locks_per_transaction 64->128; MD5 auth warning; RADIUS removed.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.9",
+      "status": "eol",
+      "releaseDate": "2020-10-05",
+      "eolDate": "2025-10-31",
+      "type": "eol",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.9 | PEP 596 | end-of-life | 2020-10-05 | 2025-10-31",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.10",
+      "status": "eol",
+      "releaseDate": "2021-10-04",
+      "eolDate": "2026-10-01",
+      "replacement": "3.12-3.14",
+      "type": "eol",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.10 | PEP 619 | end-of-life | 2021-10-04 | 2026-10-01",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.11",
+      "status": "supported",
+      "releaseDate": "2022-10-24",
+      "type": "info",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.11 | PEP 664 | security | 2022-10-24 | 2027-10",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Security-only; EOL month 2027-10 (no day given).",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/python",
+      "cycle": "3.15",
+      "status": "supported",
+      "releaseDate": "2026-10-09",
+      "type": "info",
+      "source": {
+        "url": "https://devguide.python.org/versions/",
+        "quote": "3.15 | PEP 790 | bugfix | 2026-10-09 | 2031-10",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "EOL month 2031-10 (no day given).",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "20.04",
+      "status": "eol",
+      "type": "eol",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "May 2025",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Standard security ends May 2025.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "22.04",
+      "status": "supported",
+      "replacement": "24.04 or 26.04",
+      "type": "eol",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "May 2027",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Standard security ends May 2027.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "24.04",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "May 2029",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Standard security ends May 2029.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/ubuntu",
+      "cycle": "26.04",
+      "status": "supported",
+      "type": "info",
+      "source": {
+        "url": "https://ubuntu.com/about/release-cycle",
+        "quote": "Released: Apr 2026",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Released Apr 2026; ends May 2031.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/debian",
+      "cycle": "11",
+      "status": "eol",
+      "eolDate": "2026-08-31",
+      "type": "eol",
+      "source": {
+        "url": "https://wiki.debian.org/LTS",
+        "quote": "Debian 11 | bullseye | … | 2024-08-15 - 2026-08-31",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "LTS window 2024-08-15 to 2026-08-31.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/debian",
+      "cycle": "12",
+      "status": "supported",
+      "eolDate": "2028-06-30",
+      "type": "info",
+      "source": {
+        "url": "https://wiki.debian.org/LTS",
+        "quote": "Debian 12 security-team EOL 2026-07-12, LTS to 2028-06-30",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "Quote is the report's paraphrase; security-team EOL 2026-07-12, LTS to 2028-06-30.",
+      "verification": {
+        "state": "candidate",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/debian",
+      "cycle": "13",
+      "status": "supported",
+      "releaseDate": "2025-08-09",
+      "type": "info",
+      "source": {
+        "url": "https://wiki.debian.org/DebianReleases",
+        "quote": "August 9th, 2025",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.0",
+      "status": "eol",
+      "eolDate": "2026-09-07",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-09-16-eol30/",
+        "quote": "OpenSSL 3.0 has reached its EOL as of 7 September 2026.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "1.1.1",
+      "status": "eol",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-09-16-eol30/",
+        "quote": "Versions 3.0, 1.1.1 and 1.0.2 are no longer supported.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "1.0.2",
+      "status": "eol",
+      "type": "eol",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-09-16-eol30/",
+        "quote": "Versions 3.0, 1.1.1 and 1.0.2 are no longer supported.",
+        "seenAt": "2026-11-06"
+      },
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    },
+    {
+      "upstream": "runtime:other/openssl",
+      "cycle": "3.5",
+      "status": "supported",
+      "eolDate": "2030-04-08",
+      "type": "info",
+      "source": {
+        "url": "https://openssl-library.org/post/2026-09-16-eol30/",
+        "quote": "will be supported until 2030-04-08",
+        "seenAt": "2026-11-06"
+      },
+      "notes": "3.5 LTS.",
+      "verification": {
+        "state": "verified",
+        "method": "legacy"
+      }
+    }
+  ]
+}

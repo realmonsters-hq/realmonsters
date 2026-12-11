@@ -1,0 +1,5 @@
+# Every change needs the maintainer's review; data and the Action most of all.
+*                     @realmonsters-hq/maintainers
+/data/                @realmonsters-hq/maintainers
+/action.yml           @realmonsters-hq/maintainers
+/packages/match/src/gates.ts  @realmonsters-hq/maintainers

@@ -1,0 +1,20 @@
+name: Bug or false positive
+description: The scanner, check, MCP server or Action did something wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: The command or workflow step, and a minimal snippet that triggers it. Never paste secrets or private code.
+  - type: input
+    id: version
+    attributes:
+      label: Version and data date
+      description: The first two lines of `realmonsters check` output.

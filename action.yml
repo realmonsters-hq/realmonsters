@@ -1,0 +1,84 @@
+# realMonsters GitHub Action: runs `realmonsters check` on the runner, offline, under Node's permission model.
+# Nothing is installed from npm and nothing leaves the runner: the bundle and the lifecycle data ship inside the action.
+name: realMonsters
+description: Find the upstream changes that will break your product (retiring AI models, end-of-life runtimes, deprecated platforms) before your customers do. Runs offline on your runner.
+author: realMonsters
+branding:
+  icon: shield
+  color: purple
+inputs:
+  path:
+    description: Directory to check, inside the workspace.
+    default: "."
+  fail-on:
+    description: "Fail the step when an open risk is at or above this severity: none, info, low, medium, high, critical. Default none: report only."
+    default: none
+  sarif:
+    description: "Also write SARIF for GitHub code scanning (true or false). Upload it with github/codeql-action/upload-sarif and the security-events: write permission."
+    default: "false"
+  min-severity:
+    description: Lowest severity printed in the log.
+    default: low
+outputs:
+  risk-count:
+    description: Open risks found.
+    value: ${{ steps.check.outputs.risk-count }}
+  max-severity:
+    description: Highest severity found (none, info, low, medium, high, critical).
+    value: ${{ steps.check.outputs.max-severity }}
+  critical:
+    description: Critical risks.
+    value: ${{ steps.check.outputs.critical }}
+  high:
+    description: High risks.
+    value: ${{ steps.check.outputs.high }}
+  dataset-version:
+    description: Version of the lifecycle data used.
+    value: ${{ steps.check.outputs.dataset-version }}
+  dataset-date:
+    description: Date of the lifecycle data used.
+    value: ${{ steps.check.outputs.dataset-date }}
+  sarif-file:
+    description: Path of the SARIF file, when sarif is true.
+    value: ${{ steps.check.outputs.sarif-file }}
+runs:
+  using: composite
+  steps:
+    - id: before
+      shell: bash
+      run: echo "node-dir=$(dirname "$(command -v node 2>/dev/null || echo /nonexistent/node)")" >> "$GITHUB_OUTPUT"
+    # Node 26: its permission model also blocks network access, which is the guarantee this action makes.
+    - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+      with:
+        node-version: 26
+    - id: check
+      shell: bash
+      env:
+        RM_PATH: ${{ inputs.path }}
+        RM_FAIL_ON: ${{ inputs.fail-on }}
+        RM_SARIF: ${{ inputs.sarif }}
+        RM_MIN: ${{ inputs.min-severity }}
+      run: |
+        set -euo pipefail
+        target="$(cd "$GITHUB_WORKSPACE" && realpath -e -- "$RM_PATH")"
+        case "$target" in "$GITHUB_WORKSPACE"|"$GITHUB_WORKSPACE"/*) ;; *) echo "realmonsters: path must be inside the workspace" >&2; exit 2 ;; esac
+        out="$RUNNER_TEMP/realmonsters"; mkdir -p "$out"; : > "$out/outputs"
+        args=(check "$target" --fail-on "$RM_FAIL_ON" --min-severity "$RM_MIN" --report "$out/report.md" --outputs "$out/outputs")
+        if [ "$RM_SARIF" = "true" ]; then args+=(--sarif "$out/realmonsters.sarif"); fi
+        set +e
+        node --permission \
+          --allow-fs-read="$GITHUB_ACTION_PATH/action-dist/*" --allow-fs-read="$target/*" \
+          --allow-fs-write="$out/*" \
+          "$GITHUB_ACTION_PATH/action-dist/realmonsters.mjs" "${args[@]}"
+        code=$?
+        set -e
+        cat "$out/outputs" >> "$GITHUB_OUTPUT"
+        if [ "$RM_SARIF" = "true" ] && [ -f "$out/realmonsters.sarif" ]; then echo "sarif-file=$out/realmonsters.sarif" >> "$GITHUB_OUTPUT"; fi
+        if [ -f "$out/report.md" ]; then cat "$out/report.md" >> "$GITHUB_STEP_SUMMARY"; fi
+        exit $code
+    # Give later steps the Node they had before this action, not ours.
+    - if: always()
+      shell: bash
+      env:
+        RM_NODE_DIR: ${{ steps.before.outputs.node-dir }}
+      run: if [ -d "$RM_NODE_DIR" ]; then echo "$RM_NODE_DIR" >> "$GITHUB_PATH"; fi

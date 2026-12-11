@@ -1,0 +1,4 @@
+# optimizer
+ortools==9.15.6400
+protobuf>=6.33,<7
+numpy

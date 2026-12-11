@@ -1,0 +1,33 @@
+{
+  "name": "realmonsters",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Find the upstream changes that will break your product: retiring AI models, end-of-life runtimes, deprecated platforms. Runs on your stack.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p .",
+    "check": "tsx packages/scan/src/cli.ts check",
+    "lint-data": "tsx scripts/build-dataset.ts --out dist/dataset",
+    "security-gate": "node scripts/security-gate.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.12"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/realmonsters-hq/realmonsters.git"
+  },
+  "homepage": "https://realmonsters.dev"
+}

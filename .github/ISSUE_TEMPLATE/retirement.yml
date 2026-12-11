@@ -1,0 +1,31 @@
+name: Report a retirement or a wrong date
+description: A vendor announced a deprecation, retirement or end of life we do not have, or an entry is wrong.
+title: "[data] "
+labels: [data]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model, runtime or platform id
+      description: Exactly as it appears in code, for example gpt-4o-2024-08-06 or anthropic.claude-3-haiku-20240307-v1:0.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Vendor page
+      description: A link to the vendor's own documentation (not a blog or news site).
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: What the page says
+      description: Paste the sentence or table row with the date (at most a few lines).
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: For a wrong entry, what we show today.

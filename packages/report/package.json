@@ -1,0 +1,14 @@
+{
+  "name": "@realmonsters/report",
+  "version": "0.0.1",
+  "private": true,
+  "description": "realMonsters weekly risk report: markdown and Slack Block Kit",
+  "type": "module",
+  "exports": {
+    ".": "./src/report.ts"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@realmonsters/core": "0.0.1"
+  }
+}

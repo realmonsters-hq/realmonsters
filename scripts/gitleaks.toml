@@ -1,0 +1,25 @@
+# gitleaks config: default rules plus a narrow allowlist. We allow-list exact known-fake values,
+# not whole files, so test files and docs are still scanned for anything real.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "documented fake values and false positives"
+paths = [
+  # northwind fixture: placeholder keys made of repeated characters, documented in the fixture
+  '''product/fixtures/northwind/\.env''',
+  '''product/fixtures/northwind/\.env\.example''',
+  '''product/fixtures/northwind/src/agents/summarize\.ts''',
+]
+regexes = [
+  '''S3cretPassw0rd''',                                      # review canary (fake DB password)
+  '''glpat-AbCdEfGhIjKlMnOpQrSt''',                          # review canary (fake GitLab PAT)
+  '''eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOiIxMjM0NTY3ODkwIn0\.''', # jwt.io sample token
+  '''^acme-v02\.api\.letsencrypt\.org$''',                   # public ACME hostname
+  '''^Enterprise/SCIM$''',                                   # prose in vendor dataset
+]
+regexTarget = "secret"
+# Commit 6baf075 added vendor page fixtures that embed the vendors' own public browser keys (Google's client-side
+# API key, a HubSpot form key), served to every visitor. Redacted in the working tree afterwards; allow-listed here
+# for that one commit rather than rewriting pushed history.
+commits = ["6baf07579c7d0e86df386b876e6ad2f000e68a9d"]

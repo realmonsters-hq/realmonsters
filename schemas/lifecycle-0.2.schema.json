@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://realmonsters.dev/schemas/lifecycle-0.2.schema.json",
+  "title": "realMonsters lifecycle file",
+  "description": "One file of the realMonsters lifecycle library: retirement, end-of-life and deprecation facts, each with the vendor's own words and a link. Facts and compilation under CC BY 4.0; vendor quotes remain the vendors' and are included as short attributed quotations.",
+  "type": "object",
+  "required": ["schema", "updatedAt", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "realmonsters.lifecycle/0.2" },
+    "updatedAt": { "$ref": "#/$defs/date" },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._:@/*+-]{0,119}$", "description": "Identifier allow-list: ids reach coding agents and CI logs." },
+    "label": { "type": "string", "pattern": "^[^<>`\\[\\]\\\\]{1,160}$", "description": "Plain-text label without markup characters." },
+    "entry": {
+      "type": "object",
+      "required": ["upstream", "cycle", "status", "source", "verification"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^chg_[0-9a-z]{10,12}(-\\d+)?$" },
+        "upstream": { "allOf": [{ "$ref": "#/$defs/id" }, { "pattern": "^[a-z-]+:[a-z-]+/.+" }], "description": "kind:ecosystem/name; a trailing * matches every id with that prefix." },
+        "cycle": { "type": "string", "description": "Release line, model id, or descriptive scope. Model entries must match the id pattern." },
+        "status": { "enum": ["supported", "maintenance", "deprecated", "eol", "retired", "preview"] },
+        "type": { "enum": ["eol", "deprecation", "breaking", "behavioral", "security", "preview", "info"] },
+        "releaseDate": { "$ref": "#/$defs/date" },
+        "deprecationDate": { "$ref": "#/$defs/date" },
+        "eolDate": { "$ref": "#/$defs/date" },
+        "retirementDate": { "$ref": "#/$defs/date", "description": "The date calls stop being served as this model or line." },
+        "dateBasis": { "enum": ["vendor", "earliest-possible", "earliest-region"], "description": "Absent means vendor. Non-vendor dates never flip a status and cap severity at High." },
+        "aliasOf": { "$ref": "#/$defs/id", "description": "For an undated alias: the cycle of the snapshot it points to. The deadline is derived and labeled inferred." },
+        "onRetirement": { "enum": ["fails", "redirects", "unknown"], "description": "Absent means unknown. 'redirects' requires a quote that states the rerouting and names the replacement." },
+        "replacement": { "type": "string" },
+        "source": {
+          "type": "object",
+          "required": ["url", "quote", "seenAt"],
+          "additionalProperties": false,
+          "properties": {
+            "url": { "type": "string", "pattern": "^https://" },
+            "quote": { "type": "string", "minLength": 1, "maxLength": 300 },
+            "seenAt": { "$ref": "#/$defs/date" }
+          }
+        },
+        "verification": {
+          "type": "object",
+          "required": ["state"],
+          "additionalProperties": false,
+          "properties": {
+            "state": { "enum": ["candidate", "machine", "quote-checked", "verified", "stale", "retracted"] },
+            "by": { "type": "string" },
+            "at": { "type": "string" },
+            "pr": { "type": "integer" },
+            "snapshot": { "type": "string" },
+            "method": { "enum": ["review", "self-review", "migration", "legacy", "live-quote-match"] },
+            "staleSince": { "$ref": "#/$defs/date" }
+          }
+        },
+        "supersedes": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string", "maxLength": 1000, "description": "Maintainer-only context. Never shown to agents or in reports." }
+      }
+    }
+  }
+}
