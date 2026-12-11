@@ -1,7 +1,7 @@
 # realMonsters GitHub Action: runs `realmonsters check` on the runner, offline, under Node's permission model.
 # Nothing is installed from npm and it makes no network calls at run time: the bundle and the lifecycle data ship inside the action.
-name: realMonsters
-description: Find the upstream changes that will break your product (retiring AI models, end-of-life runtimes, deprecated platforms) before your customers do. Runs offline on your runner.
+name: realMonsters check
+description: "Find the vendor changes that would break your product: retiring AI models, end-of-life runtimes, deprecated platforms."
 author: realMonsters
 branding:
   icon: shield
