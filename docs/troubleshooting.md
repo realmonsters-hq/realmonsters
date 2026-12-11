@@ -18,8 +18,9 @@ The package has two commands and neither is named `scan`, so `npx` cannot tell w
 
 ### `npx` cannot find the package
 
-The packages are **available at launch**. Until then, run from a clone: `npx tsx packages/scan/src/cli.ts check <dir>`. See
-[Getting started → From a clone](getting-started.md#from-a-clone).
+The package is `@realmonsters/scan`, and the program inside it is `realmonsters`, so the command is
+`npx -p @realmonsters/scan realmonsters check .`. If you install from a private registry or mirror, it must proxy the public
+npm registry. To run unreleased code, see [Getting started → From a clone](getting-started.md#from-a-clone).
 
 ### `realmonsters check: unknown option --fail-on=high` (exit 2)
 

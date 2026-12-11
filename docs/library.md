@@ -200,7 +200,7 @@ entry, whose quote does not name a replacement, so findings on the alias offer `
 ## Releases
 
 - **A release ships every Monday** (occasionally the next day, after a holiday), starting January 11, 2027. The first release,
-  on January 5, 2027, is npm `0.1.0` and Action `v1.0.0` (available at launch).
+  on December 11, 2026, is `@realmonsters/scan` 0.1.0, `@realmonsters/mcp` 0.1.1 and Action `v1.0.1`.
 - **Every release has the same three parts:** `@realmonsters/scan` and `@realmonsters/mcp` are published as `0.1.N`; the
   Action gets an immutable GitHub release tagged `v1.0.N`; then the `v1` tag moves to that release. A `v1.0.N` tag never moves.
 - **How each install picks it up:**
@@ -217,7 +217,7 @@ entry, whose quote does not name a replacement, so findings on the alias offer `
 
 ## Use the JSON directly
 
-The files are plain JSON. Raw URLs (available at launch):
+The files are plain JSON. Raw URLs:
 
 ```text
 https://raw.githubusercontent.com/realmonsters-hq/realmonsters/main/data/lifecycle/llm-models.json

@@ -25,8 +25,8 @@ import { fileURLToPath } from "node:url";
 
 /** The date every capture is evaluated as of. Change it, rerun, review the diff. */
 let TODAY = "2026-12-11";
-/** How the docs pin the Action until the v1.0.0 release commit exists. Replace with the full SHA on launch day. */
-const ACTION_REF = "realmonsters-hq/realmonsters@<v1.0.0 commit SHA>  # v1.0.0 (available at launch)";
+/** How the docs pin the Action: the current release commit. */
+const ACTION_REF = "realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1";
 /** actions/checkout, pinned exactly as in .github/workflows/ci.yml. */
 const CHECKOUT_REF = "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1";
 

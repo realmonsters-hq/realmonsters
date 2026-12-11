@@ -1,6 +1,6 @@
 # MCP server for coding agents
 
-`@realmonsters/mcp` (version 0.1.0, available at launch) is a local [Model Context Protocol](https://modelcontextprotocol.io)
+`@realmonsters/mcp` (version 0.1.0) is a local [Model Context Protocol](https://modelcontextprotocol.io)
 server. Your coding agent starts it on your machine and talks to it over stdio. It scans the repository you point it at,
 matches it against the library bundled in the package, and answers four read-only tools and one prompt. It writes nothing and
 makes no network calls.

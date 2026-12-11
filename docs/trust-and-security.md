@@ -57,8 +57,8 @@ does not, and how to check each promise yourself without taking our word for it.
 (`5.9.3`), used to read your imports. Neither package has install scripts. Check it yourself:
 
 ```sh
-npm view @realmonsters/scan@0.1.0 dependencies scripts      # available at launch
-npm view @realmonsters/mcp@0.1.1 dependencies scripts       # available at launch
+npm view @realmonsters/scan@0.1.0 dependencies scripts
+npm view @realmonsters/mcp@0.1.1 dependencies scripts
 ```
 
 The Action has no dependency to install: `action-dist/realmonsters.mjs` is one bundled file with `typescript` inlined.
@@ -133,7 +133,7 @@ ERR_ACCESS_DENIED
 ```
 
 Then run `check` the same way. Allow reads of the package and your repository, and writes to one folder only. With a global
-install (available at launch):
+install:
 
 ```sh
 npm install -g --ignore-scripts @realmonsters/scan@0.1.0
@@ -225,7 +225,7 @@ Do the same on your own repository: take a distinctive line of your code, and a 
 
 ## What CI checks today
 
-The public repository's CI (`.github/workflows/ci.yml`) runs on every pull request and every push to `main` (available at launch):
+The public repository's CI (`.github/workflows/ci.yml`) runs on every pull request and every push to `main`:
 
 - **Tests:** on Node 22, 24 and 26, `npm ci --ignore-scripts`, a strict type check, the test suite and the library lint
   (`scripts/build-dataset.ts`).

@@ -1,6 +1,6 @@
 # CLI reference
 
-The `@realmonsters/scan` package (available at launch) installs one program under two names:
+The `@realmonsters/scan` package installs one program under two names:
 
 | Command | What it does |
 |---|---|

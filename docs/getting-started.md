@@ -5,10 +5,6 @@ one that fits how you work.
 
 **You need:** Node.js 22 or later for the terminal and agent paths. The GitHub Action brings its own Node.
 
-> **Note**
-> The npm packages and the Action are **available at launch**. Until then, use [From a clone](#from-a-clone), which runs the
-> same code.
-
 Every output below is real, captured as of December 11, 2026. Findings depend on the date, so your day counts will differ.
 
 ## Terminal
@@ -86,11 +82,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - uses: realmonsters-hq/realmonsters@<v1.0.0 commit SHA>  # v1.0.0 (available at launch)
+      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
 ```
 
-On launch day, replace `<v1.0.0 commit SHA>` with the full commit SHA from the release (see
-[Pinning](github-action.md#pinning-to-a-commit-sha)). Every action in the file is pinned to a full SHA on purpose.
+Every action in the file is pinned to a full commit SHA on purpose. Dependabot proposes the new pin with each weekly release;
+see [Pinning](github-action.md#pinning-to-a-commit-sha).
 
 Open a run and look at its **Summary** tab: the report is there. By default the job never fails because of a finding
 (`fail-on: none`).

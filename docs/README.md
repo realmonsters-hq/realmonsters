@@ -8,9 +8,7 @@ It runs on your machine, your CI runner or inside your coding agent. There is no
 telemetry, and the check makes no network calls.
 
 > **Note**
-> The npm packages `@realmonsters/scan` and `@realmonsters/mcp` (version 0.1.0) and the GitHub Action
-> `realmonsters-hq/realmonsters` v1 are **available at launch**. Until then, every page shows how to run the same thing from a
-> clone of this repository. realMonsters is pre-release (0.x): flags and output formats may change before 1.0.
+> realMonsters is pre-release (0.x): flags and output formats may change before 1.0.
 
 ## Try it in 60 seconds
 

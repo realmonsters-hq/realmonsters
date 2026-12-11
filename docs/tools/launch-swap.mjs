@@ -79,7 +79,7 @@ if (!CHECK) {
     if (text !== before) { writeFileSync(file, text); changed++; console.log(`updated: ${rel}`); }
   }
   const cap = readFileSync(CAPTURE, "utf8");
-  const ref = `const ACTION_REF = "realmonsters-hq/realmonsters@${sha}  # v1.0.0";`;
+  const ref = `const ACTION_REF = "realmonsters-hq/realmonsters@${sha}  # v1.0.1";`;
   const next = cap.replace(/^const ACTION_REF = ".*";$/m, ref);
   if (!next.includes(ref)) throw new Error("capture.mjs: could not find the ACTION_REF line");
   if (next !== cap) { writeFileSync(CAPTURE, next); changed++; console.log("updated: tools/capture.mjs (ACTION_REF)"); }
