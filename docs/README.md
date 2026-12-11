@@ -20,7 +20,7 @@ telemetry, and the check makes no network calls.
 | Check every pull request in CI | [Getting started: GitHub Actions](getting-started.md#github-actions) |
 | Let my coding agent see the risks and plan the fix | [Getting started: coding agent](getting-started.md#coding-agent) |
 | Run it from a clone (unreleased code or data) | [Getting started: from a clone](getting-started.md#from-a-clone) |
-| See a fuller run on a small, realistic repository | The public demo repository, [`realmonsters-hq/realmonsters-demo`](https://github.com/realmonsters-hq/realmonsters-demo) (available at launch): model ids in code, an Azure deployment in Terraform, and a workflow |
+| See a fuller run on a small, realistic repository | The sample repository that ships with the project, [`fixtures/northwind`](https://github.com/realmonsters-hq/realmonsters/tree/main/fixtures/northwind): model ids in code, an Azure deployment in Terraform, and a workflow |
 
 ## Use it
 

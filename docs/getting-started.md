@@ -41,9 +41,9 @@ days are High: migrations need time for evals and rollout. Add `--report realmon
 says what to move to (`gpt-live-transcribe`). The demo uses `whisper-1` only because its date is a good example; your own
 findings will name the models in your code.
 
-For a fuller run (model ids in code, an Azure OpenAI deployment version in Terraform and a GitHub workflow), clone the public
-demo repository, [`realmonsters-hq/realmonsters-demo`](https://github.com/realmonsters-hq/realmonsters-demo) (available at
-launch), and run the same command in it. Its `main` branch is kept current, so no line in it shows a past date as "retires".
+For a fuller run (model ids in code, an Azure OpenAI deployment version in Terraform and a GitHub workflow), run the same command
+on the sample repository that ships with the project, [`fixtures/northwind`](https://github.com/realmonsters-hq/realmonsters/tree/main/fixtures/northwind). Clone it with
+`git clone --depth 1 https://github.com/realmonsters-hq/realmonsters` and run the command in `realmonsters/fixtures/northwind`.
 
 Now run it on your own project, from its root:
 
