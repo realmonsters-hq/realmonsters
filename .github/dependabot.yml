@@ -4,6 +4,11 @@ updates:
     directory: /
     schedule: { interval: weekly }
     open-pull-requests-limit: 5
+    ignore:
+      # The scanner reads imports with the TypeScript compiler API (ts.createSourceFile), which TypeScript 7 no longer
+      # exposes the same way. Port packages/scan/src/callsites.ts before taking a TypeScript major.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
