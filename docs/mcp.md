@@ -32,7 +32,7 @@ enforce that, use the [hardened setup](#hardened-setup-node---permission).
 From the repository you want checked:
 
 ```sh
-claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.0 --repo "$PWD"
+claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.1 --repo "$PWD"
 ```
 
 `claude mcp add --scope project` writes the server into a checked-in `.mcp.json`, so every teammate's agent runs it. Do that
@@ -48,7 +48,7 @@ the absolute path of your checkout goes into the file; teammates may need to edi
   "mcpServers": {
     "realmonsters": {
       "command": "npx",
-      "args": ["-y", "@realmonsters/mcp@0.1.0", "--repo", "/absolute/path/to/your/repo"]
+      "args": ["-y", "@realmonsters/mcp@0.1.1", "--repo", "/absolute/path/to/your/repo"]
     }
   }
 }
@@ -67,7 +67,7 @@ decides.
     "realmonsters": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@realmonsters/mcp@0.1.0", "--repo", "${workspaceFolder}"]
+      "args": ["-y", "@realmonsters/mcp@0.1.1", "--repo", "${workspaceFolder}"]
     }
   }
 }
@@ -75,8 +75,8 @@ decides.
 
 ### Any other MCP client
 
-Configure a stdio server with the command `npx` and the arguments `-y @realmonsters/mcp@0.1.0 --repo <absolute path>`. Or
-install it once (`npm install -g --ignore-scripts @realmonsters/mcp@0.1.0`) and use the command
+Configure a stdio server with the command `npx` and the arguments `-y @realmonsters/mcp@0.1.1 --repo <absolute path>`. Or
+install it once (`npm install -g --ignore-scripts @realmonsters/mcp@0.1.1`) and use the command
 `realmonsters-mcp --repo <absolute path>`.
 
 ### From a clone
@@ -639,7 +639,7 @@ write. This needs **Node 26 or later**. It is defense in depth, not a sandbox fo
 Install once (pinned, without install scripts), then register it:
 
 ```sh
-npm install -g --ignore-scripts @realmonsters/mcp@0.1.0
+npm install -g --ignore-scripts @realmonsters/mcp@0.1.1
 PKG="$(npm root -g)/@realmonsters/mcp"
 claude mcp add realmonsters -- node --permission \
   --allow-fs-read="$PKG/*" --allow-fs-read="$PWD/*" \

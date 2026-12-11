@@ -58,7 +58,7 @@ does not, and how to check each promise yourself without taking our word for it.
 
 ```sh
 npm view @realmonsters/scan@0.1.0 dependencies scripts      # available at launch
-npm view @realmonsters/mcp@0.1.0 dependencies scripts       # available at launch
+npm view @realmonsters/mcp@0.1.1 dependencies scripts       # available at launch
 ```
 
 The Action has no dependency to install: `action-dist/realmonsters.mjs` is one bundled file with `typescript` inlined.

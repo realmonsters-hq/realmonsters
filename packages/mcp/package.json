@@ -1,10 +1,10 @@
 {
   "name": "@realmonsters/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "realMonsters local MCP server: tells your coding agent which upstream changes put this repository at risk, with file and line and the vendor's own words. Read-only, offline.",
   "type": "module",
   "bin": {
-    "realmonsters-mcp": "./dist/server.js"
+    "realmonsters-mcp": "dist/server.js"
   },
   "exports": {
     ".": {
@@ -33,7 +33,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/realmonsters-hq/realmonsters"
+    "url": "git+https://github.com/realmonsters-hq/realmonsters.git"
   },
   "homepage": "https://github.com/realmonsters-hq/realmonsters",
   "license": "Apache-2.0",

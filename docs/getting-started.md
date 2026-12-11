@@ -106,7 +106,7 @@ Next: [fail the build on High](github-action.md#fail-on-recipes) · [show findin
 In Claude Code, from the root of the repository you want checked:
 
 ```sh
-claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.0 --repo "$PWD"
+claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.1 --repo "$PWD"
 ```
 
 Pin the version. Without `@0.1.0`, `npx -y` runs whatever was published most recently, every time your agent starts the server.

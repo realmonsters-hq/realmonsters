@@ -8,7 +8,7 @@ import { SEVERITY_LEVEL, TRUSTED_STATES, SERVED_STATES, cleanText, displayQuote,
 const target = (v: unknown) => safeId(v) ?? safeLabel(v) ?? null;
 import { onCycle, olderThanCycle, daysBetween } from "../../match/src/versions.js";
 
-export const SERVER_INFO = { name: "realmonsters", title: "realMonsters", version: "0.0.2" };
+export const SERVER_INFO = { name: "realmonsters", title: "realMonsters", version: "0.1.1" };
 const MAX_IMPACT = 100;
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
