@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "entries": [
     {
       "upstream": "github-action:github-actions/*",
@@ -404,9 +404,10 @@
       },
       "notes": "Replaces the earlier \"edge functions deprecated\" row, whose quote could not be found. The docs recommend migrating but give no deprecation or removal date.",
       "verification": {
-        "state": "machine",
+        "state": "stale",
         "method": "migration",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     }
   ]
