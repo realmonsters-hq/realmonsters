@@ -137,6 +137,25 @@ function gfmRows(layer: string): string {
   }).join("\n");
 }
 
+/**
+ * HTML tables embedded in a Markdown twin (or left as text in a page), one row per line with cells joined by " | ",
+ * the same shape as a GFM row. Google AI Studio switched its deprecations table from GFM pipes to <tr><td> in Dec 2026
+ * with the same rows and wording; without this, every quote from that table looked missing.
+ */
+export function htmlTableRows(layer: string): string {
+  // Empty anchors (<a id="..."></a>, OpenAI rows since Dec 2026) carry no text.
+  layer = layer.replace(/<a\s[^>]*>\s*<\/a>/gi, "");
+  if (!/<tr[\s>]/i.test(layer)) return layer;
+  const cell = (c: string) => c.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return layer
+    .replace(/<tr[^>]*>([\s\S]*?)<\/tr>/gi, (_m, row: string) => {
+      const cells = [...row.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((m) => cell(m[1]));
+      return "\n" + cells.join(" | ") + "\n";
+    })
+    .replace(/<\/?(?:table|thead|tbody|tfoot|colgroup|col)[^>]*>/gi, "\n")
+    .split("\n").map((l) => l.trim()).filter(Boolean).join("\n");
+}
+
 /** Markdown twin -> text layer (GFM and Markdoc dialects; `md_dialect` on the source is a hint, not a switch). */
 export function normMd(raw: string): string {
   const lines = markdocTables(fold(raw)).split("\n").map((l) => stripMdMarkup(l).replace(/[ \t\r\f\v]+/g, " ").trim());
@@ -145,6 +164,6 @@ export function normMd(raw: string): string {
 
 /** The layer for a fetched body. Markdown twins served as HTML (an app shell) fall back to the HTML layer. */
 export function textLayer(body: string, kind: TextLayer): { layer: string; kind: TextLayer } {
-  if (kind === "md" && !/^\s*</.test(body)) return { layer: normMd(body), kind: "md" };
-  return { layer: normHtml(body), kind: "html-text" };
+  if (kind === "md" && !/^\s*</.test(body)) return { layer: htmlTableRows(normMd(body)), kind: "md" };
+  return { layer: htmlTableRows(normHtml(body)), kind: "html-text" };
 }

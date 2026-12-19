@@ -1,4 +1,4 @@
-export { NORM_VERSION, fold, normHtml, normMd, textLayer, decodeEntities, type TextLayer } from "./norm.js";
+export { NORM_VERSION, fold, htmlTableRows, normHtml, normMd, textLayer, decodeEntities, type TextLayer } from "./norm.js";
 export { checkQuote, normQuote, type QuoteCheck } from "./quote.js";
 export { layerHash, sha256Hex } from "./hash.js";
 export { parseRegistryYaml, parseSource, cadenceSeconds, ADAPTERS, STATUSES, type Source } from "./registry.js";

@@ -18,7 +18,7 @@
 import { appendFileSync, existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { effectiveStatus, isoToday, type LifecycleEntry, type LifecycleFile } from "@realmonsters/core";
-import { SOURCE_HOSTS, evidenceGates, hostAllowed, passesGates } from "../packages/match/src/gates.js";
+import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
 import { checkQuote, layerHash, normQuote, parseRobots, robotsVerdict, textLayer, USER_AGENT, type RobotsRules, type TextLayer } from "../packages/ingest/src/index.js";
 
 const arg = (k: string, d?: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -62,6 +62,7 @@ const missing: { url: string; e: LifecycleEntry }[] = [];
 const outcomeMissing: { url: string; e: LifecycleEntry }[] = [];
 const unreachable: { url: string; why: string }[] = [];
 const staleFlips: LifecycleEntry[] = [], recovered: LifecycleEntry[] = [];
+const requoted: { url: string; e: LifecycleEntry; old: string }[] = [];
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const robotsCache = new Map<string, RobotsRules>();
@@ -142,6 +143,35 @@ function quoteOnPage(layer: string, loose: string, quote: string, kind: TextLaye
   return q.length > 0 && loose.includes(q);
 }
 
+/**
+ * Vendors reword notes and reshape tables without changing a date (Google, Dec 2026; OpenAI added a column). When an
+ * entry's quote is gone, look on the same page for one line, or up to four consecutive lines, that still names the id
+ * and states the entry's own date, and (for an entry that says calls fail or are rerouted, without outcomeSource) still
+ * says so. The shortest such passage, at most 300 characters, becomes the new quote. Nothing else about the entry
+ * changes; the pull request lists every re-quote for the maintainer to compare. No passage: the entry goes stale as before.
+ */
+function requote(layer: string, loose: string, kind: TextLayer, e: LifecycleEntry): string | undefined {
+  const d = e.retirementDate ?? e.eolDate ?? e.deprecationDate;
+  if (!d) return undefined;
+  const esc = e.cycle.split("").map((c) => (/[.*+?^${}()|[\]\\]/.test(c) ? "\\" + c : c)).join("");
+  const idRe = new RegExp(`(^|[^A-Za-z0-9._-])${esc}(?=$|[^A-Za-z0-9_-]|\\.(?![A-Za-z0-9]))`);
+  const needs = !e.outcomeSource && e.onRetirement === "redirects" ? (q: string) => REDIRECT_WORDS.test(q) && !!e.replacement && looseText(q).includes(looseText(e.replacement))
+    : !e.outcomeSource && e.onRetirement === "fails" ? (q: string) => FAIL_WORDS.test(q) : () => true;
+  const lines = layer.split("\n");
+  let best: string | undefined;
+  for (let i = 0; i < lines.length; i++) {
+    for (let k = 1; k <= 4 && i + k <= lines.length; k++) {
+      const q = lines.slice(i, i + k).join("\n").trim();
+      if (!q || q.length > 300 || (best && q.length >= best.length)) continue;
+      if (/<\/?[a-z][^>]*>/i.test(q)) continue; // never quote markup
+      if (!idRe.test(q) || !datesIn(q).has(d) || !needs(q)) continue;
+      if (!quoteOnPage(layer, loose, q, kind)) continue;
+      best = q;
+    }
+  }
+  return best;
+}
+
 if (!offline) {
   for (const [url, entries] of [...byUrl].sort(([a], [b]) => a.localeCompare(b))) {
     if (/\.pdf$/i.test(new URL(url).pathname)) { unreachable.push({ url, why: "PDF source: not machine-checked; review by hand" }); continue; }
@@ -149,6 +179,17 @@ if (!offline) {
     if (!entries.every(({ e }) => hostAllowed(e))) { unreachable.push({ url, why: "host not on the source allow-list; not fetched" }); continue; }
     const got = await layerFor(url, entries.map((x) => x.e));
     if ("error" in got) { unreachable.push({ url, why: got.error }); continue; }
+    // Re-quote what the vendor only reworded; what is left is really missing.
+    const loose = tableLoose(got.layer);
+    for (const e of [...got.missing]) {
+      const q = requote(got.layer, loose, got.kind, e);
+      if (!q) continue;
+      const old = e.source.quote;
+      e.source = { ...e.source, quote: q, seenAt: today };
+      if (!passesGates(evidenceGates(e))) { e.source = { ...e.source, quote: old }; continue; }
+      requoted.push({ url, e, old });
+      got.missing.splice(got.missing.indexOf(e), 1);
+    }
     for (const e of got.missing) missing.push({ url, e });
     // Verification upkeep: a quote that left the page makes its entry stale; one that is back is re-gated.
     for (const { e } of entries) {
@@ -181,7 +222,7 @@ if (!offline) {
 
 // ---------- 3. write data, state, report ----------
 for (const [name, doc] of files) {
-  if (doc.entries.some((e) => staleFlips.includes(e) || recovered.includes(e)) && today > doc.updatedAt) doc.updatedAt = today;
+  if (doc.entries.some((e) => staleFlips.includes(e) || recovered.includes(e) || requoted.some((r) => r.e === e)) && today > doc.updatedAt) doc.updatedAt = today;
   writeFileSync(path.join(dataDir, name), JSON.stringify(doc, null, 2) + "\n");
 }
 if (!offline) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
@@ -199,6 +240,7 @@ lines.push(`${all.length} entries in ${files.size} files · ${byUrl.size} source
 lines.push(`| | Count |`, `|---|---|`,
   `| Statuses updated from dates | ${statusChanges.length} |`,
   `| Source pages changed since last check | ${realChanges.length} |`,
+  `| Quotes re-taken from a reworded page (same id and date) | ${requoted.length} |`,
   `| Quotes no longer on their page | ${missing.length} |`,
   `| Outcome sentences no longer on their page | ${outcomeMissing.length} |`,
   `| Pages that could not be checked | ${unreachable.length} |`,
@@ -212,6 +254,12 @@ if (realChanges.length) {
 if (outcomeMissing.length) {
   lines.push(`## Outcome sentences no longer on the page: re-check "fails" or "rerouted" for these`, "", `| Entry | Page |`, `|---|---|`);
   for (const m of outcomeMissing) lines.push(`| \`${md(m.e.cycle)}\` (${md(m.e.upstream)}) | ${m.url} |`);
+  lines.push("");
+}
+if (requoted.length) {
+  lines.push(`## Re-quoted: the vendor reworded the page, the id and the date are unchanged`, "", "Compare before merging: the new quote is the vendor's current wording. State and dates are untouched.", "", `| Entry | Date | New quote |`, `|---|---|---|`);
+  const cut = (q: string) => md(q.replace(/\s+/g, " ").slice(0, 160));
+  for (const r of requoted) lines.push(`| \`${md(r.e.cycle)}\` (${md(r.url.replace(/^https:\/\//, ""))}) | ${r.e.retirementDate ?? r.e.eolDate ?? r.e.deprecationDate} | ${cut(r.e.source.quote)} |`);
   lines.push("");
 }
 if (missing.length) {
@@ -241,6 +289,6 @@ let report = lines.join("\n");
 if (report.length > 60_000) report = report.slice(0, 60_000).replace(/\n[^\n]*$/, "") + "\n\n_Report truncated; run the script locally for the full list._\n";
 writeFileSync(reportPath, report);
 
-const reviewNeeded = realChanges.length > 0 || missing.length > 0 || outcomeMissing.length > 0;
+const reviewNeeded = realChanges.length > 0 || missing.length > 0 || outcomeMissing.length > 0 || requoted.length > 0;
 if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `review_needed=${reviewNeeded}\nstatus_changes=${statusChanges.length}\n`);
-console.log(`refresh-data ${today}: ${statusChanges.length} statuses updated · ${realChanges.length} pages changed · ${missing.length} quotes missing · ${unreachable.length} unreachable · ${upcoming.length} due in 30 days → ${reportPath}`);
+console.log(`refresh-data ${today}: ${statusChanges.length} statuses updated · ${realChanges.length} pages changed · ${requoted.length} re-quoted · ${missing.length} quotes missing · ${unreachable.length} unreachable · ${upcoming.length} due in 30 days → ${reportPath}`);
