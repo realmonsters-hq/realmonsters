@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "entries": [
     {
       "upstream": "llm-model:openai/gpt-5",
@@ -17,10 +17,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -38,10 +39,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -59,10 +61,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -80,10 +83,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -101,10 +105,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -122,10 +127,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -143,10 +149,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -164,10 +171,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -185,10 +193,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -206,10 +215,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -227,10 +237,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -248,10 +259,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jun 11, 2026). Replacement as listed: gpt-6.2-sol (reasoning.mode: pro) in the Responses API. Shutdown is on 2026-12-11; the page still showed 'Deprecated' on 2026-12-10.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -269,10 +281,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -374,10 +387,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -395,10 +409,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -416,10 +431,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -437,10 +453,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -458,10 +475,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 14, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -479,10 +497,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -500,10 +519,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Jul 20, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -751,10 +771,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Nov 5, 2026). No model ID is given as a replacement; the page says: The most capable cyber model available to you.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -772,10 +793,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Nov 10, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -793,10 +815,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Nov 10, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -814,10 +837,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Aug 26, 2026). Replacement as listed: gpt-live-transcribe or gpt-transcribe.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -919,10 +943,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Oct 1, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1024,10 +1049,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Dec 1, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1045,10 +1071,11 @@
       },
       "notes": "Listed in the 'Upcoming deprecations' table on the OpenAI deprecations page (notice date Dec 1, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1066,10 +1093,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 2, 2026). Replacement as listed: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1150,10 +1178,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1171,10 +1200,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1192,10 +1222,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1653,10 +1684,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Sep 11, 2026). No model ID is given as a replacement; the page says: The most capable cyber model available to you.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1674,10 +1706,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Sep 26, 2025).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1858,10 +1891,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date May 8, 2026).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1900,10 +1934,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -1921,10 +1956,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 22, 2026).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2256,10 +2292,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Nov 14, 2025). No model ID is given as a replacement; the page says: Image generation guide.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2297,10 +2334,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Sep 15, 2025).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2423,10 +2461,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Sep 26, 2025). Replacement as listed: gpt-5, or gpt-4.1 for latency-sensitive tasks that don't require reasoning. First announced Jun 13, 2023 with an 'earliest estimate' of Jun 13, 2024; the final shutdown date is Mar 26, 2026.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2507,10 +2546,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Nov 18, 2025).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2527,10 +2567,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Nov 17, 2025). The page lists `gpt-5-codex-mini` as the replacement, but that ID does not appear on the current models pages, so no replacement is set.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2548,10 +2589,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 28, 2025). The page lists `omni-moderation`; the current model ID is `omni-moderation-latest`.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2632,10 +2674,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 10, 2025).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2653,10 +2696,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 10, 2025).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2674,10 +2718,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 28, 2025). The model page marks every snapshot of this family as shut down, so the entry also matches dated snapshot IDs.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2695,10 +2740,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Apr 14, 2025). The model page marks every snapshot of this family as shut down, so the entry also matches dated snapshot IDs.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2716,10 +2762,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jun 6, 2024).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2821,10 +2868,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Nov 6, 2023).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -2884,10 +2932,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jul 6, 2023).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -3010,10 +3059,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jul 6, 2023).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -3115,10 +3165,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jul 6, 2023).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -3157,10 +3208,11 @@
       },
       "notes": "Listed in the 'Past deprecations' table on the OpenAI deprecations page (notice date Jul 6, 2023).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -3669,10 +3721,11 @@
       },
       "notes": "GPT-6.2 Astra. Listed as a current model on the OpenAI models page with no deprecation status.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5462,10 +5515,11 @@
       },
       "notes": "Sections 'Gemini 4 models' and 'Live API models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5481,10 +5535,11 @@
       },
       "notes": "Sections 'Gemini 4 models' and 'Live API models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5500,10 +5555,11 @@
       },
       "notes": "Section 'Gemini 4 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5519,10 +5575,11 @@
       },
       "notes": "Section 'Gemini 4 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5538,10 +5595,11 @@
       },
       "notes": "Section 'Gemini 4 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5561,10 +5619,11 @@
       "dateBasis": "earliest-possible",
       "onRetirement": "redirects",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5580,10 +5639,11 @@
       },
       "notes": "Section 'Gemini 3 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5599,10 +5659,11 @@
       },
       "notes": "Section 'Gemini 3 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5619,10 +5680,11 @@
       },
       "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5639,10 +5701,11 @@
       },
       "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5658,10 +5721,11 @@
       },
       "notes": "Section 'Gemini 3 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5679,10 +5743,11 @@
       "notes": "Section 'Gemini 3 models'. Shutdown date is 'N/A': the endpoint is not shutting down. Vendor text: gemini-3.7-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.8-flash. API requests are rerouted to the replacement rather than failing.",
       "onRetirement": "redirects",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5698,10 +5763,11 @@
       },
       "notes": "Section 'Gemini 3 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5717,10 +5783,11 @@
       },
       "notes": "Section 'Gemini 3 models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5738,10 +5805,11 @@
       "notes": "Section 'Gemini 3 models'. Shutdown date is 'N/A': the endpoint is not shutting down. Vendor text: gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash. API requests are rerouted to the replacement rather than failing.",
       "onRetirement": "redirects",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5760,10 +5828,11 @@
       "notes": "Section 'Gemini 3 models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5782,10 +5851,11 @@
       "notes": "Section 'Gemini 3 models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5801,10 +5871,11 @@
       },
       "notes": "Section 'Gemini 3 models > Preview models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5821,10 +5892,11 @@
       },
       "notes": "Section 'Gemini 3 models > Preview models'. No shutdown date announced. Google already recommends gemini-3.6-flash as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5842,10 +5914,11 @@
       },
       "notes": "Section 'Gemini 3 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5863,10 +5936,11 @@
       },
       "notes": "Section 'Gemini 3 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5885,10 +5959,11 @@
       "notes": "Section 'Gemini 2.5 Pro models > Deprecated models'. Vendor text: gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash. API requests are rerouted to the replacement rather than failing. Migration guide: https://aistudio.google.com/docs/whats-new-gemini-3.8#migrate-to-gemini-3-8-flash",
       "onRetirement": "redirects",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5906,10 +5981,11 @@
       },
       "notes": "Section 'Gemini 2.5 Pro models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5927,10 +6003,11 @@
       },
       "notes": "Section 'Gemini 2.5 Pro models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5948,10 +6025,11 @@
       },
       "notes": "Section 'Gemini 2.5 Pro models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5969,10 +6047,11 @@
       },
       "notes": "Section 'Gemini 2.5 Pro models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -5988,10 +6067,11 @@
       },
       "notes": "Section 'Gemini 2.5 Flash models'. No shutdown date announced. Page callout: gemini-2.5-flash-lite is not deprecated and remains available through the API until further notice; access requires prior Gemini 2.5 model usage.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6010,10 +6090,11 @@
       "notes": "Section 'Gemini 2.5 Flash models > Deprecated models'. Vendor text: gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite. API requests are rerouted to the replacement rather than failing. Migration guide: https://aistudio.google.com/docs/whats-new-gemini-3.6#migrate-to-gemini-3-5-flash-lite",
       "onRetirement": "redirects",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6031,10 +6112,11 @@
       },
       "notes": "Section 'Gemini 2.5 Flash models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6052,10 +6134,11 @@
       },
       "notes": "Section 'Gemini 2.5 Flash models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6073,10 +6156,11 @@
       },
       "notes": "Section 'Gemini 2.5 Flash models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6094,10 +6178,11 @@
       },
       "notes": "Section 'Gemini 2.0 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6115,10 +6200,11 @@
       },
       "notes": "Section 'Gemini 2.0 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6136,10 +6222,11 @@
       },
       "notes": "Section 'Gemini 2.0 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6157,10 +6244,11 @@
       },
       "notes": "Section 'Gemini 2.0 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6178,10 +6266,11 @@
       },
       "notes": "Section 'Gemini 2.0 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6199,10 +6288,11 @@
       },
       "notes": "Section 'Gemini 2.0 models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6218,10 +6308,11 @@
       },
       "notes": "Section 'Live API models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6237,10 +6328,11 @@
       },
       "notes": "Section 'Live API models'. Release date listed only as 'August 2026'. No shutdown date announced. Google already recommends gemini-transcribe-live-1 as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6256,10 +6348,11 @@
       },
       "notes": "Section 'Live API models > Preview models'. Release date listed only as 'June 2026'. No shutdown date announced. Google already recommends gemini-4-live-translate as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6276,10 +6369,11 @@
       },
       "notes": "Section 'Live API models > Preview models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6298,10 +6392,11 @@
       "notes": "Section 'Live API models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6319,10 +6414,11 @@
       },
       "notes": "Section 'Live API models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6340,10 +6436,11 @@
       },
       "notes": "Section 'Live API models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6359,10 +6456,11 @@
       },
       "notes": "Section 'Audio models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6378,10 +6476,11 @@
       },
       "notes": "Section 'Audio models'. Release date listed only as 'August 2026'. No shutdown date announced. Google already recommends gemini-transcribe-1 as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6400,10 +6499,11 @@
       "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6422,10 +6522,11 @@
       "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6441,10 +6542,11 @@
       },
       "notes": "Section 'Embedding models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6463,10 +6565,11 @@
       "notes": "Section 'Embedding models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6484,10 +6587,11 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'. Vendor text: effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2. API requests are rerouted to the replacement rather than failing.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       },
       "onRetirement": "redirects",
       "outcomeSource": {
@@ -6511,10 +6615,11 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6532,10 +6637,11 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6552,10 +6658,11 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6572,10 +6679,11 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6592,10 +6700,11 @@
       },
       "notes": "Section 'Embedding models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6611,10 +6720,11 @@
       },
       "notes": "Section 'Nano Banana models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6630,10 +6740,11 @@
       },
       "notes": "Section 'Nano Banana models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6649,10 +6760,11 @@
       },
       "notes": "Section 'Nano Banana models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6669,10 +6781,11 @@
       },
       "notes": "Section 'Nano Banana models'. No shutdown date announced. Google already recommends gemini-nano-banana-3 as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6688,10 +6801,11 @@
       },
       "notes": "Section 'Nano Banana models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6710,10 +6824,11 @@
       "notes": "Section 'Nano Banana models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6731,10 +6846,11 @@
       },
       "notes": "Section 'Nano Banana models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6752,10 +6868,11 @@
       },
       "notes": "Section 'Nano Banana models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6773,10 +6890,11 @@
       },
       "notes": "Section 'Nano Banana models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6794,10 +6912,11 @@
       },
       "notes": "Section 'Nano Banana models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6815,10 +6934,11 @@
       },
       "notes": "Section 'Imagen models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6836,10 +6956,11 @@
       },
       "notes": "Section 'Imagen models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6857,10 +6978,11 @@
       },
       "notes": "Section 'Imagen models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6878,10 +7000,11 @@
       },
       "notes": "Section 'Imagen models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6899,10 +7022,11 @@
       },
       "notes": "Section 'Imagen models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6920,10 +7044,11 @@
       },
       "notes": "Section 'Imagen models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6941,10 +7066,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6962,10 +7088,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -6983,10 +7110,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7004,10 +7132,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'. Alternative named by Google: the GA models on the Gemini Enterprise Agent Platform.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7025,10 +7154,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'. Alternative named by Google: the GA models on the Gemini Enterprise Agent Platform.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7046,10 +7176,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'. Alternative named by Google: the GA models on the Gemini Enterprise Agent Platform.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7067,10 +7198,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7088,10 +7220,11 @@
       },
       "notes": "Section 'Veo models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7107,10 +7240,11 @@
       },
       "notes": "Section 'Gemini Omni Flash models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7128,10 +7262,11 @@
       },
       "notes": "Section 'Gemini Omni Flash models > Deprecated models'. Vendor text: gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash. API requests are rerouted to the replacement rather than failing.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       },
       "onRetirement": "redirects",
       "outcomeSource": {
@@ -7155,10 +7290,11 @@
       },
       "notes": "Section 'Gemini Omni Flash models > Deprecated models'.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7174,10 +7310,11 @@
       },
       "notes": "Section 'Genie models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7193,10 +7330,11 @@
       },
       "notes": "Section 'Lyria models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7212,10 +7350,11 @@
       },
       "notes": "Section 'Lyria models > Preview models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7232,10 +7371,11 @@
       },
       "notes": "Section 'Lyria models > Preview models'. No shutdown date announced. Google already recommends lyria-3.5 as the replacement.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7253,10 +7393,11 @@
       "notes": "Section 'Lyria models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Vendor text: lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview. No replacement. Page callout: Live Music sessions will fail with WebSocket close errors and REST calls return HTTP 4xx; the SDK live.music.connect methods retire the same day.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       },
       "onRetirement": "fails",
       "outcomeSource": {
@@ -7278,10 +7419,11 @@
       },
       "notes": "Section 'Robotics models > Preview models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7297,10 +7439,11 @@
       },
       "notes": "Section 'Robotics models > Preview models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7318,10 +7461,11 @@
       },
       "notes": "Section 'Robotics models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7339,10 +7483,11 @@
       },
       "notes": "Section 'Robotics models > Deprecated models'.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -7358,10 +7503,11 @@
       },
       "notes": "Section 'Gemini Decision models'. No shutdown date announced.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -10190,10 +10336,11 @@
       },
       "notes": "Parse table on the models page; Status column says Live.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12556,10 +12703,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12575,10 +12723,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12594,10 +12743,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12651,10 +12801,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Replacement column on the page: gpt-live-1.1. That model has no row in the schedule, so replacement is left unset.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12710,10 +12861,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. The page names gpt-realtime-2.1 without a version; 2026-07-07 is the only version listed.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12749,10 +12901,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -12768,10 +12921,11 @@
       },
       "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -14333,7 +14487,7 @@
     {
       "upstream": "llm-model:vertex-ai/gemini-live-2.5-flash-native-audio",
       "cycle": "gemini-live-2.5-flash-native-audio",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "releaseDate": "2025-12-12",
       "retirementDate": "2026-12-13",
@@ -14345,10 +14499,11 @@
       },
       "notes": "Table 'Models available for at least 12 months after release'.",
       "verification": {
-        "state": "verified",
+        "state": "stale",
         "method": "review",
         "by": "maintainer",
-        "at": "2026-12-11"
+        "at": "2026-12-11",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -17135,10 +17290,11 @@
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than October 7, 2027. Inference IDs: us., ca., eu., au., jp., global.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -17154,10 +17310,11 @@
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than September 28, 2027. Inference IDs: us., ca., eu., au., jp., global.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
@@ -17173,10 +17330,11 @@
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than September 22, 2027. Inference IDs: us., eu., au., jp., global.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-19"
       }
     },
     {
