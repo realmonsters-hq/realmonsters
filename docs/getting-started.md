@@ -105,7 +105,7 @@ In Claude Code, from the root of the repository you want checked:
 claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.1 --repo "$PWD"
 ```
 
-Pin the version. Without `@0.1.0`, `npx -y` runs whatever was published most recently, every time your agent starts the server.
+Pin the version. Without `@0.1.1`, `npx -y` runs whatever was published most recently, every time your agent starts the server.
 
 Then ask your agent:
 
