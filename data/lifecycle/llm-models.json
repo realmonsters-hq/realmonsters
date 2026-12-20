@@ -15866,9 +15866,9 @@
       "source": {
         "url": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-6",
         "quote": "Release date: February 5, 2026",
-        "seenAt": "2026-12-10"
+        "seenAt": "2026-12-20"
       },
-      "notes": "Claude on Google Cloud model page (Versions: claude-opus-4-6); launch stage 'Generally available'. The quote is the release-date line; the model ID is on the line above it. No retirement date is posted.",
+      "notes": "Claude on Google Cloud model page (Versions: claude-opus-4-6); launch stage 'Generally available'. The quote is the release-date line; the model ID is on the line above it. The page also says 'Retirement Date: Not sooner than February 5, 2027' (added Dec 20, 2026), so no retirement date is recorded.",
       "verification": {
         "state": "machine",
         "method": "migration",
