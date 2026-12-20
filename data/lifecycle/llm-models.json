@@ -5636,7 +5636,7 @@
         "quote": "gemini-3.8-live | September 15, 2026 | No shutdown date announced | gemini-live-1",
         "seenAt": "2026-12-19"
       },
-      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
+      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google recommends gemini-live-1 as the replacement (changed from gemini-4-live on Dec 19, 2026).",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
@@ -5656,7 +5656,7 @@
         "quote": "gemini-3.8-live-extended-thinking | September 15, 2026 | No shutdown date announced | gemini-live-1",
         "seenAt": "2026-12-19"
       },
-      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
+      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google recommends gemini-live-1 as the replacement (changed from gemini-4-live on Dec 19, 2026).",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
@@ -6293,7 +6293,7 @@
         "quote": "gemini-3.1-flash-live-preview | March 11, 2026 | No shutdown date announced | gemini-live-1",
         "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Live API models > Preview models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
+      "notes": "Section 'Live API models > Preview models'. No shutdown date announced. Google recommends gemini-live-1 as the replacement (changed from gemini-4-live on Dec 19, 2026).",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
@@ -10202,20 +10202,20 @@
       "cycle": "parse-v5.0",
       "status": "deprecated",
       "type": "deprecation",
+      "deprecationDate": "2027-02-15",
+      "replacement": "parse-v5.1",
       "source": {
         "url": "https://docs.cohere.com/docs/deprecations.md",
         "quote": "February 15, 2027 | parse-v5.0 | \\$1.50 / 1K pages | parse-v5.1",
         "seenAt": "2026-12-19"
       },
-      "notes": "Deprecations page, \"2026-12-16: Parse 5.0\". Announced Dec 16, 2026: requests to parse-v5.0 return a deprecation notice until it is deprecated on Feb 15, 2027 (Cohere API and Microsoft Foundry). Cohere does not say whether requests fail after that date. parse-v5.1 is a drop-in upgrade with the same inputs and outputs.",
+      "notes": "Deprecations page, \"2026-12-16: Parse 5.0\". Announced Dec 16, 2026: requests to parse-v5.0 return a deprecation notice until it is deprecated on Feb 15, 2027 (Cohere API and Microsoft Foundry). Cohere does not say whether requests fail after that date. Private deployments stop receiving security (CVE) and container fixes after Dec 16, 2026; the SageMaker listing is closed to new subscribers. parse-v5.1 is a drop-in upgrade with the same inputs and outputs.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-19"
-      },
-      "deprecationDate": "2027-02-15",
-      "replacement": "parse-v5.1"
+      }
     },
     {
       "upstream": "llm-model:cohere/parse-v5.1",
@@ -12589,6 +12589,7 @@
       "status": "supported",
       "type": "eol",
       "retirementDate": "2027-03-01",
+      "replacement": "gpt-image-2.6-flare 2026-11-04",
       "source": {
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
         "quote": "gpt-image-1-mini | 2025-10-06 | GA | 2027-03-01 | gpt-image-2.6-flare",
@@ -12600,8 +12601,7 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-19"
-      },
-      "replacement": "gpt-image-2.6-flare 2026-11-04"
+      }
     },
     {
       "upstream": "llm-model:azure-openai/gpt-image-1.5",
@@ -12609,6 +12609,7 @@
       "status": "supported",
       "type": "eol",
       "retirementDate": "2027-03-01",
+      "replacement": "gpt-image-2.6-flare 2026-11-04",
       "source": {
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
         "quote": "gpt-image-1.5 | 2025-12-16 | GA | 2027-03-01 | gpt-image-2.6-flare",
@@ -12620,8 +12621,7 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-19"
-      },
-      "replacement": "gpt-image-2.6-flare 2026-11-04"
+      }
     },
     {
       "upstream": "llm-model:azure-openai/gpt-image-2",
@@ -12629,6 +12629,7 @@
       "status": "supported",
       "type": "eol",
       "retirementDate": "2027-03-01",
+      "replacement": "gpt-image-2.6-flare 2026-11-04",
       "source": {
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
         "quote": "gpt-image-2 | 2026-04-21 | GA | 2027-03-01 | gpt-image-2.6-flare or gpt-image-2.6-sunburst",
@@ -12640,8 +12641,7 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-19"
-      },
-      "replacement": "gpt-image-2.6-flare 2026-11-04"
+      }
     },
     {
       "upstream": "llm-model:azure-openai/gpt-image-2.5-flare",
@@ -17214,7 +17214,7 @@
         "quote": "bedrock-runtime | anthropic.claude-haiku-5-5 | https://bedrock-runtime.{region}.amazonaws.com",
         "seenAt": "2026-12-19"
       },
-      "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than October 7, 2027. Inference IDs: us., ca., eu., au., jp., global.",
+      "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than October 7, 2027. Inference IDs: us., ca., eu., au., jp., in., global.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",

@@ -18,7 +18,7 @@
 import { appendFileSync, existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { effectiveStatus, isoToday, type LifecycleEntry, type LifecycleFile } from "@realmonsters/core";
-import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
+import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, keepsReplacement, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
 import { checkQuote, layerHash, normQuote, parseRobots, robotsVerdict, textLayer, USER_AGENT, type RobotsRules, type TextLayer } from "../packages/ingest/src/index.js";
 
 const arg = (k: string, d?: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -157,9 +157,6 @@ function requote(layer: string, loose: string, kind: TextLayer, e: LifecycleEntr
   const idRe = new RegExp(`(^|[^A-Za-z0-9._-])${esc}(?=$|[^A-Za-z0-9_-]|\\.(?![A-Za-z0-9]))`);
   const needs = !e.outcomeSource && e.onRetirement === "redirects" ? (q: string) => REDIRECT_WORDS.test(q) && !!e.replacement && looseText(q).includes(looseText(e.replacement))
     : !e.outcomeSource && e.onRetirement === "fails" ? (q: string) => FAIL_WORDS.test(q) : () => true;
-  // The replacement the old quote named must still be named: a vendor that changed it needs a person, not a re-quote.
-  const keepsReplacement = e.replacement && looseText(e.source.quote).includes(looseText(e.replacement.split(" ")[0]))
-    ? (q: string) => looseText(q).includes(looseText(e.replacement!.split(" ")[0])) : () => true;
   const lines = layer.split("\n");
   let best: string | undefined;
   for (let i = 0; i < lines.length; i++) {
@@ -167,7 +164,7 @@ function requote(layer: string, loose: string, kind: TextLayer, e: LifecycleEntr
       const q = lines.slice(i, i + k).join("\n").trim();
       if (!q || q.length > 300 || (best && q.length >= best.length)) continue;
       if (/<\/?[a-z][^>]*>/i.test(q)) continue; // never quote markup
-      if (!idRe.test(q) || !datesIn(q).has(d) || !needs(q) || !keepsReplacement(q)) continue;
+      if (!idRe.test(q) || !datesIn(q).has(d) || !needs(q) || !keepsReplacement(e.source.quote, q, e.cycle.split(" ")[0], e.replacement)) continue;
       if (!quoteOnPage(layer, loose, q, kind)) continue;
       best = q;
     }

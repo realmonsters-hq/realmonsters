@@ -47,6 +47,25 @@ export function datesIn(text: string): Set<string> {
 /** Lowercase alphanumerics only, so "Claude Opus 4.5", "claude-opus-4-5" and "`gpt-4o` | 2024-08-06" compare by content. */
 export const looseText = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
+/** A regex for `id` as a whole token: not part of a longer id ("gpt-4.1" does not match inside "gpt-4.1-mini"). */
+export function tokenRe(id: string): RegExp {
+  const esc = id.split("").map((c) => (/[.*+?^${}()|[\]\\]/.test(c) ? "\\" + c : c)).join("");
+  return new RegExp(`(^|[^A-Za-z0-9._-])${esc}(?=$|[^A-Za-z0-9_-]|\\.(?![A-Za-z0-9]))`, "i");
+}
+
+/**
+ * Whether `quote` still names the replacement `oldQuote` named, as a whole token, with the entry's own id removed first
+ * (so "gpt-3.5-turbo-0613 → gpt-3.5-turbo" is not satisfied by the id itself). Every alternative in "a or b" must stay.
+ * True when the old quote never named the replacement: then there is nothing to keep.
+ */
+export function keepsReplacement(oldQuote: string, quote: string, id: string, replacement: string | undefined): boolean {
+  if (!replacement) return true;
+  const strip = (q: string) => q.replace(new RegExp(tokenRe(id).source, "gi"), "$1 ");
+  const names = replacement.split(/\s+or\s+|,\s*/).map((r) => r.split(" ")[0]).filter((r) => r.length >= 2);
+  const named = names.filter((r) => tokenRe(r).test(strip(oldQuote)));
+  return named.every((r) => tokenRe(r).test(strip(quote)));
+}
+
 /** The date this entry is about: the shutdown, end-of-life or deprecation date. */
 export const deadlineOf = (e: LifecycleEntry) => e.retirementDate ?? e.eolDate ?? e.deprecationDate;
 
