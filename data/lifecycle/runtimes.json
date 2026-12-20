@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-20",
   "entries": [
     {
       "upstream": "runtime:other/node",
@@ -997,10 +997,11 @@
       },
       "notes": "Rolling release. Table \"MariaDB Server rolling releases\" gives Community EOL as \"Q4 2026\" with no day, so eolDate is left unset; treat it as ending by 2026-12-31.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-20"
       }
     },
     {
