@@ -581,7 +581,7 @@
       "changedAt": "2026-12-20"
     },
     "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-6": {
-      "hash": "334ec2866889a006f898827724e8b851e9f972ce3182fc866462e34dd3ced939",
+      "hash": "ab662e6cf82c24aadca31de25839936a72a51fa65ef862d2559141eeb065ad96",
       "kind": "html-text",
       "fetchedFrom": "https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-4-6",
       "checkedAt": "2026-12-20",
