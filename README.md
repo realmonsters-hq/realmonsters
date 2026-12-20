@@ -8,10 +8,11 @@ find out.
   run time (the library ships inside the package), and nothing needs an account.
 - **Every finding cites the vendor.** With `--report` (and in SARIF, the Action's job summary and the MCP tools): the vendor's
   own words, a link and the date it was checked.
-- **An open library behind it.** 1,046 lifecycle entries across nine AI model platforms and eleven runtimes, under CC BY 4.0.
+- **An open library behind it.** More than 1,000 lifecycle entries across nine AI model platforms and eleven runtimes, under CC BY 4.0.
   A daily job re-checks every cited vendor page.
 
-> Status: pre-release (0.x). Interfaces may change before 1.0.
+> Status: early. The npm packages are 0.x, so their interfaces may change before 1.0. The Action ships with them as
+> `v1.0.N` (see [Releases](docs/library.md#releases)).
 
 ## Quick start
 
@@ -61,8 +62,8 @@ read-only and offline; see [packages/mcp](packages/mcp/README.md) for the harden
 
 | Area | Coverage |
 |---|---|
-| AI models | OpenAI (226 entries), Anthropic (38), Google Gemini API (93), Mistral (102), Cohere (48), xAI (64) |
-| Cloud AI platforms | AWS Bedrock (162), Azure OpenAI (131, matched per deployed version from Terraform, Bicep, ARM or CLI), Vertex AI (86) |
+| AI models | OpenAI (226 entries), Anthropic (38), Google Gemini API (94), Mistral (102), Cohere (49), xAI (64) |
+| Cloud AI platforms | AWS Bedrock (162), Azure OpenAI (133, matched per deployed version from Terraform, Bicep, ARM or CLI), Vertex AI (86) |
 | Runtimes | Node.js, Python, PostgreSQL, MySQL, MariaDB, Redis, nginx, Ubuntu, Debian, Alpine, OpenSSL |
 | Platforms | GitHub Actions runners and runtimes, Vercel, Let's Encrypt, selected vendor API versions |
 

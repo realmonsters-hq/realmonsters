@@ -1,6 +1,6 @@
 {
   "name": "@realmonsters/scan",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "realMonsters CLI: finds the upstream changes that will break your product (retiring AI models, end-of-life runtimes, deprecated platforms) and where they land in your code. Runs offline; never reads secrets or copies source.",
   "type": "module",
   "bin": {
