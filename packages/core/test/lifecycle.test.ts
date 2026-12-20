@@ -49,6 +49,10 @@ describe("lifecycle dataset integrity (what the daily refresh must keep true)", 
     for (const { e } of all) { const k = `${e.upstream}|${e.cycle}|${e.type ?? ""}`; if (seen.has(k)) dups.push(k); seen.add(k); }
     expect(dups).toEqual([]);
   });
+  it("an earliest possible date is only on a model the vendor has deprecated (docs/library.md#support-floors)", () => {
+    const bad = all.filter(({ e }) => e.dateBasis === "earliest-possible" && e.status !== "deprecated" && e.status !== "retired").map(({ e }) => `${e.upstream} ${e.cycle} ${e.status}`);
+    expect(bad).toEqual([]);
+  });
   it("stored statuses agree with the dates as of the file's updatedAt", () => {
     const bad: string[] = [];
     for (const f of files) {

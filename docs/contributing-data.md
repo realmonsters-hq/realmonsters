@@ -67,7 +67,7 @@ Add or fix the entry in `data/lifecycle/` yourself. Each entry needs:
 | `source.seenAt` | The date you read the page, `YYYY-MM-DD`. |
 | `verification` | `{ "state": "machine", "method": "migration", "at": "<date>" }`. Never mark your own entry `verified`. |
 | `notes` | Optional. Absolute dates only ("on 2026-12-10", never "today"). |
-| `dateBasis`, `aliasOf`, `onRetirement` | Use them when the vendor's page says so: "no earlier than" dates, per-Region dates, aliases, rerouting. `redirects` needs a quote that states the rerouting and names the replacement. |
+| `dateBasis`, `aliasOf`, `onRetirement` | Use them when the vendor's page says so: "no earlier than" dates on a deprecated model (a "not sooner than" floor on a supported model goes in `notes` only; see [support floors](library.md#support-floors)), per-Region dates, aliases, rerouting. `redirects` needs a quote that states the rerouting and names the replacement. |
 | `replacement` | Only what the vendor names. If the quote does not contain it, realMonsters will label it "not named by the vendor" (see [the replacement rule](library.md#how-dates-reroutes-and-replacements-are-labeled)). |
 
 Then, from your clone:
@@ -119,7 +119,9 @@ fork.
 3. **Check the quote.** It is on the live page word for word, at most 300 characters, and it names the id. When the vendor's
    text is a table row, check that the row's id and date belong together.
 4. **Check the date.** It is the retirement or end-of-life date the vendor states, not the date the page was published. If the
-   vendor says "no earlier than", per Region or only dates a snapshot, the entry uses `dateBasis` or `aliasOf` to say so.
+   vendor says "no earlier than", per Region or only dates a snapshot, the entry uses `dateBasis` or `aliasOf` to say so. A
+   "not sooner than" floor on a model that is still supported is not a retirement date: it goes in `notes`
+   ([support floors](library.md#support-floors)).
 5. **Check the outcome and the replacement.** `onRetirement` is set only when the vendor says what happens to calls (they fail,
    or they are rerouted); otherwise it stays unset and the scanner says the vendor does not say. `replacement` holds only what
    the vendor names.
