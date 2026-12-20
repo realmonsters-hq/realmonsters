@@ -9,6 +9,10 @@ updates:
       # exposes the same way. Port packages/scan/src/callsites.ts before taking a TypeScript major.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
+      # Types must match the oldest Node the packages support (engines: node >=22), or tsc would accept APIs Node 22
+      # lacks. Raise this with the engines floor.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }

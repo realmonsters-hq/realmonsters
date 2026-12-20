@@ -5,7 +5,7 @@
   "description": "Find the upstream changes that will break your product: retiring AI models, end-of-life runtimes, deprecated platforms. Runs on your stack.",
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.12"
   },
   "workspaces": [
     "packages/*"
