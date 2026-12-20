@@ -116,6 +116,8 @@ function severityOf(c: ChangeItem, usage: Usage, days: number | undefined, nonPr
   }
   else if (c.status === "preview") { level = 1; why = "preview release; nothing to do yet"; }
   else if (c.deadlineKind === "deprecation" && c.status !== "retired" && past && c.type !== "security") { level = 2; why = `deprecated since ${c.deadline}; no shutdown date announced yet`; }
+  // An upcoming deprecation date is not a shutdown either (N11): Medium when it is close, never High.
+  else if (c.deadlineKind === "deprecation" && c.status !== "retired" && days !== undefined && c.type !== "security") { level = days <= 90 ? 3 : 2; why = `deprecated ${inDays(days)}; calls keep working after that date unless the vendor announces a shutdown`; }
   else if (c.type === "security") { level = past || (days !== undefined && days <= 30) ? 5 : 4; why = "security change"; }
   else if (retirement && days !== undefined && days <= 14) {
     level = 5;

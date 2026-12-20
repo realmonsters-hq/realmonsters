@@ -146,7 +146,8 @@ export function htmlTableRows(layer: string): string {
   // Empty anchors (<a id="..."></a>, OpenAI rows since Dec 2026) carry no text.
   layer = layer.replace(/<a\s[^>]*>\s*<\/a>/gi, "");
   if (!/<tr[\s>]/i.test(layer)) return layer;
-  const cell = (c: string) => c.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  // A cell's text: tags dropped, and Markdown links written inside the HTML cell reduced to their text (Google, Dec 19, 2026).
+  const cell = (c: string) => c.replace(/<[^>]+>/g, " ").replace(/\[([^\]]{1,200})\]\((?:https?:\/\/|\/)[^)\s]*\)/g, "$1").replace(/\s+/g, " ").trim();
   return layer
     .replace(/<tr[^>]*>([\s\S]*?)<\/tr>/gi, (_m, row: string) => {
       const cells = [...row.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((m) => cell(m[1]));

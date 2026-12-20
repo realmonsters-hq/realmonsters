@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "entries": [
     {
       "upstream": "llm-model:openai/gpt-5",
@@ -3664,15 +3664,15 @@
       "type": "info",
       "source": {
         "url": "https://developers.openai.com/api/docs/models.md",
-        "quote": "- [GPT-6.2 Astra](/api/docs/models/gpt-6.2-astra.md): Our most capable model for your hardest projects, from start to finish.",
-        "seenAt": "2026-12-10"
+        "quote": "GPT-6.2 Astra: A reasoning model for coding, computer use, and document editing.",
+        "seenAt": "2026-12-19"
       },
-      "notes": "GPT-6.2 Astra. Listed as a current model on the OpenAI models page with no deprecation status.",
+      "notes": "GPT-6.2 Astra. Listed in the full model catalog on the OpenAI models page with no deprecation status. Since Dec 19, 2026 the featured flagship is GPT-6.3 Astra.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {
@@ -5469,6 +5469,25 @@
       }
     },
     {
+      "upstream": "llm-model:google/gemini-live-1",
+      "cycle": "gemini-live-1",
+      "status": "supported",
+      "type": "info",
+      "releaseDate": "2026-12-16",
+      "source": {
+        "url": "https://aistudio.google.com/docs/deprecations",
+        "quote": "gemini-live-1 | December 16, 2026 | No shutdown date announced",
+        "seenAt": "2026-12-19"
+      },
+      "notes": "Live API models. No shutdown date announced. Google's recommended replacement for gemini-3.8-live and gemini-3.1-flash-live-preview since Dec 19, 2026.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
+      }
+    },
+    {
       "upstream": "llm-model:google/gemini-4-live-translate",
       "cycle": "gemini-4-live-translate",
       "status": "supported",
@@ -5547,7 +5566,7 @@
     {
       "upstream": "llm-model:google/gemini-4-argon",
       "cycle": "gemini-4-argon",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "releaseDate": "2026-10-13",
       "retirementDate": "2026-12-15",
@@ -5611,18 +5630,18 @@
       "status": "supported",
       "type": "info",
       "releaseDate": "2026-09-15",
-      "replacement": "gemini-4-live",
+      "replacement": "gemini-live-1",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-3.8-live | September 15, 2026 | No shutdown date announced | gemini-4-live",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-3.8-live | September 15, 2026 | No shutdown date announced | gemini-live-1",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement.",
+      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {
@@ -5631,18 +5650,18 @@
       "status": "supported",
       "type": "info",
       "releaseDate": "2026-09-15",
-      "replacement": "gemini-4-live",
+      "replacement": "gemini-live-1",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-3.8-live-extended-thinking | September 15, 2026 | No shutdown date announced | gemini-4-live",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-3.8-live-extended-thinking | September 15, 2026 | No shutdown date announced | gemini-live-1",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement.",
+      "notes": "Sections 'Gemini 3 models' and 'Live API models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {
@@ -5772,20 +5791,20 @@
       "status": "deprecated",
       "type": "eol",
       "releaseDate": "2026-02-26",
-      "retirementDate": "2026-12-18",
+      "retirementDate": "2027-01-30",
       "replacement": "gemini-3.8-flash-tts",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-3.1-flash-tts-preview | February 26, 2026 | December 18, 2026 | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-3.1-flash-tts-preview | February 26, 2026 | January 30, 2027 | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Gemini 3 models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
+      "notes": "Section 'Gemini 3 models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts. Dec 19, 2026: Google moved the shutdown from Dec 18, 2026 to Jan 30, 2027.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -6268,18 +6287,18 @@
       "status": "preview",
       "type": "info",
       "releaseDate": "2026-03-11",
-      "replacement": "gemini-4-live",
+      "replacement": "gemini-live-1",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-3.1-flash-live-preview | March 11, 2026 | No shutdown date announced | gemini-4-live",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-3.1-flash-live-preview | March 11, 2026 | No shutdown date announced | gemini-live-1",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Live API models > Preview models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement.",
+      "notes": "Section 'Live API models > Preview models'. No shutdown date announced. Google already recommends gemini-4-live as the replacement. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {
@@ -6289,19 +6308,19 @@
       "type": "eol",
       "releaseDate": "2025-12-12",
       "retirementDate": "2027-03-31",
-      "replacement": "gemini-4-live",
+      "replacement": "gemini-live-1",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-2.5-flash-native-audio-preview-12-2025 | December 12, 2025 | March 31, 2027 | gemini-4-live",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-2.5-flash-native-audio-preview-12-2025 | December 12, 2025 | March 31, 2027 | gemini-live-1",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Live API models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice.",
+      "notes": "Section 'Live API models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Dec 19, 2026: Google changed the recommended replacement from gemini-4-live to gemini-live-1.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -6390,20 +6409,20 @@
       "status": "deprecated",
       "type": "eol",
       "releaseDate": "2025-05-20",
-      "retirementDate": "2026-12-18",
+      "retirementDate": "2027-01-30",
       "replacement": "gemini-3.8-flash-tts",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-2.5-flash-preview-tts | May 20, 2025 | December 18, 2026 | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-2.5-flash-preview-tts | May 20, 2025 | January 30, 2027 | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
+      "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts. Dec 19, 2026: Google moved the shutdown from Dec 18, 2026 to Jan 30, 2027.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -6412,20 +6431,20 @@
       "status": "deprecated",
       "type": "eol",
       "releaseDate": "2025-05-20",
-      "retirementDate": "2026-12-18",
+      "retirementDate": "2027-01-30",
       "replacement": "gemini-3.8-flash-tts",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-2.5-pro-preview-tts | May 20, 2025 | December 18, 2026 | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-2.5-pro-preview-tts | May 20, 2025 | January 30, 2027 | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts.",
+      "notes": "Section 'Audio models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Alternative named by Google: gemini-3.8-flash-lite-tts. Dec 19, 2026: Google moved the shutdown from Dec 18, 2026 to Jan 30, 2027.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -7241,7 +7260,7 @@
     {
       "upstream": "llm-model:google/lyria-realtime-exp",
       "cycle": "lyria-realtime-exp",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "releaseDate": "2025-05-20",
       "retirementDate": "2026-12-15",
@@ -10181,19 +10200,40 @@
     {
       "upstream": "llm-model:cohere/parse-v5.0",
       "cycle": "parse-v5.0",
-      "status": "supported",
-      "type": "info",
+      "status": "deprecated",
+      "type": "deprecation",
       "source": {
-        "url": "https://docs.cohere.com/docs/models.md",
-        "quote": "| `parse-v5.0` | Live   | For document intelligence workloads that demand accurate, high-volume parsing | [Parse](../../v2/reference/parse) |",
-        "seenAt": "2026-12-10"
+        "url": "https://docs.cohere.com/docs/deprecations.md",
+        "quote": "February 15, 2027 | parse-v5.0 | \\$1.50 / 1K pages | parse-v5.1",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Parse table on the models page; Status column says Live.",
+      "notes": "Deprecations page, \"2026-12-16: Parse 5.0\". Announced Dec 16, 2026: requests to parse-v5.0 return a deprecation notice until it is deprecated on Feb 15, 2027 (Cohere API and Microsoft Foundry). Cohere does not say whether requests fail after that date. parse-v5.1 is a drop-in upgrade with the same inputs and outputs.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
+      },
+      "deprecationDate": "2027-02-15",
+      "replacement": "parse-v5.1"
+    },
+    {
+      "upstream": "llm-model:cohere/parse-v5.1",
+      "cycle": "parse-v5.1",
+      "status": "supported",
+      "type": "info",
+      "releaseDate": "2026-12-16",
+      "source": {
+        "url": "https://docs.cohere.com/docs/models.md",
+        "quote": "parse-v5.1 | Live | For document intelligence workloads that demand accurate, high-volume parsing. Supports 80 languages.",
+        "seenAt": "2026-12-19"
+      },
+      "notes": "Parse table on the models page; Status column says Live. Released Dec 16, 2026 as a drop-in upgrade to parse-v5.0.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -12548,57 +12588,60 @@
       "cycle": "gpt-image-1-mini 2025-10-06",
       "status": "supported",
       "type": "eol",
-      "retirementDate": "2027-04-07",
+      "retirementDate": "2027-03-01",
       "source": {
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-        "quote": "gpt-image-1-mini | 2025-10-06 | GA | 2027-04-07",
-        "seenAt": "2026-12-10"
+        "quote": "gpt-image-1-mini | 2025-10-06 | GA | 2027-03-01 | gpt-image-2.6-flare",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
+      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Dec 19, 2026: Microsoft moved the retirement from 2027-04-07 to 2027-03-01 and named gpt-image-2.6-flare as the replacement.",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
-      }
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
+      },
+      "replacement": "gpt-image-2.6-flare 2026-11-04"
     },
     {
       "upstream": "llm-model:azure-openai/gpt-image-1.5",
       "cycle": "gpt-image-1.5 2025-12-16",
       "status": "supported",
       "type": "eol",
-      "retirementDate": "2027-06-16",
+      "retirementDate": "2027-03-01",
       "source": {
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-        "quote": "gpt-image-1.5 | 2025-12-16 | GA | 2027-06-16",
-        "seenAt": "2026-12-10"
+        "quote": "gpt-image-1.5 | 2025-12-16 | GA | 2027-03-01 | gpt-image-2.6-flare",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
+      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Dec 19, 2026: Microsoft moved the retirement from 2027-06-16 to 2027-03-01 and named gpt-image-2.6-flare as the replacement.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
-      }
+        "at": "2026-12-19"
+      },
+      "replacement": "gpt-image-2.6-flare 2026-11-04"
     },
     {
       "upstream": "llm-model:azure-openai/gpt-image-2",
       "cycle": "gpt-image-2 2026-04-21",
       "status": "supported",
       "type": "eol",
-      "retirementDate": "2027-10-21",
+      "retirementDate": "2027-03-01",
       "source": {
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-        "quote": "gpt-image-2 | 2026-04-21 | GA | 2027-10-21",
-        "seenAt": "2026-12-10"
+        "quote": "gpt-image-2 | 2026-04-21 | GA | 2027-03-01 | gpt-image-2.6-flare or gpt-image-2.6-sunburst",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
+      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA. Dec 19, 2026: Microsoft moved the retirement from 2027-10-21 to 2027-03-01 and named gpt-image-2.6-flare or gpt-image-2.6-sunburst as the replacement.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
-      }
+        "at": "2026-12-19"
+      },
+      "replacement": "gpt-image-2.6-flare 2026-11-04"
     },
     {
       "upstream": "llm-model:azure-openai/gpt-image-2.5-flare",
@@ -12636,6 +12679,44 @@
         "method": "live-quote-match",
         "by": "refresh-data",
         "at": "2026-12-10"
+      }
+    },
+    {
+      "upstream": "llm-model:azure-openai/gpt-image-2.6-flare",
+      "cycle": "gpt-image-2.6-flare 2026-11-04",
+      "status": "supported",
+      "type": "eol",
+      "retirementDate": "2027-11-04",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+        "quote": "gpt-image-2.6-flare | 2026-11-04 | GA | 2027-11-04",
+        "seenAt": "2026-12-19"
+      },
+      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
+      }
+    },
+    {
+      "upstream": "llm-model:azure-openai/gpt-image-2.6-sunburst",
+      "cycle": "gpt-image-2.6-sunburst 2026-11-04",
+      "status": "supported",
+      "type": "eol",
+      "retirementDate": "2027-11-04",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+        "quote": "gpt-image-2.6-sunburst | 2026-11-04 | GA | 2027-11-04",
+        "seenAt": "2026-12-19"
+      },
+      "notes": "Azure OpenAI table of the Model retirement schedule; lifecycle stage on the page: GA.",
+      "verification": {
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -14336,19 +14417,19 @@
       "status": "deprecated",
       "type": "eol",
       "releaseDate": "2025-12-12",
-      "retirementDate": "2026-12-13",
+      "retirementDate": "2027-03-31",
       "replacement": "gemini-3.8-live",
       "source": {
         "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
-        "quote": "gemini-live-2.5-flash-native-audio | December 12, 2025 | December 13, 2026 | gemini-3.8-live",
-        "seenAt": "2026-12-10"
+        "quote": "gemini-live-2.5-flash-native-audio | December 12, 2025 | March 31, 2027 | gemini-3.8-live",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Table 'Models available for at least 12 months after release'.",
+      "notes": "Table 'Models available for at least 12 months after release'. Dec 19, 2026: Google moved the retirement from Dec 13, 2026 to Mar 31, 2027.",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -17130,15 +17211,15 @@
       "releaseDate": "2026-10-07",
       "source": {
         "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.md",
-        "quote": "| bedrock-runtime | anthropic.claude-haiku-5-5 | N/A | `us.anthropic.claude-haiku-5-5`<br />`ca.anthropic.claude-haiku-5-5`<br />`eu.anthropic.claude-haiku-5-5`",
-        "seenAt": "2026-12-10"
+        "quote": "bedrock-runtime | anthropic.claude-haiku-5-5 | https://bedrock-runtime.{region}.amazonaws.com",
+        "seenAt": "2026-12-19"
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than October 7, 2027. Inference IDs: us., ca., eu., au., jp., global.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {
@@ -17149,15 +17230,15 @@
       "releaseDate": "2026-09-28",
       "source": {
         "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.md",
-        "quote": "| bedrock-runtime | anthropic.claude-sonnet-5-5 | N/A | `us.anthropic.claude-sonnet-5-5`<br />`ca.anthropic.claude-sonnet-5-5`<br />`eu.anthropic.claude-sonnet-5-5`",
-        "seenAt": "2026-12-10"
+        "quote": "bedrock-runtime | anthropic.claude-sonnet-5-5 | https://bedrock-runtime.{region}.amazonaws.com",
+        "seenAt": "2026-12-19"
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than September 28, 2027. Inference IDs: us., ca., eu., au., jp., global.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {
@@ -17168,15 +17249,15 @@
       "releaseDate": "2026-09-22",
       "source": {
         "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.md",
-        "quote": "| bedrock-runtime | anthropic.claude-opus-5-5 | `https://bedrock-runtime.eu-west-2.amazonaws.com`",
-        "seenAt": "2026-12-10"
+        "quote": "bedrock-runtime | anthropic.claude-opus-5-5 | https://bedrock-runtime.{region}.amazonaws.com",
+        "seenAt": "2026-12-19"
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than September 22, 2027. Inference IDs: us., eu., au., jp., global.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     },
     {

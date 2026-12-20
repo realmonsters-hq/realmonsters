@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-19",
   "entries": [
     {
       "upstream": "github-action:github-actions/*",
@@ -399,14 +399,14 @@
       "type": "info",
       "source": {
         "url": "https://vercel.com/docs/functions/runtimes/edge",
-        "quote": "We recommend migrating from edge to Node.js for improved performance and",
-        "seenAt": "2026-12-10"
+        "quote": "Vercel recommends migrating to Node.js for improved performance and reliability.",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Replaces the earlier \"edge functions deprecated\" row, whose quote could not be found. The docs recommend migrating but give no deprecation or removal date.",
+      "notes": "Replaces the earlier \"edge functions deprecated\" row, whose quote could not be found. The docs recommend migrating but give no deprecation or removal date. Since Dec 14, 2026 the page also says setting runtime = 'edge' is deprecated starting in Next.js 16.3.",
       "verification": {
         "state": "machine",
         "method": "migration",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     }
   ]
