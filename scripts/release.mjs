@@ -13,8 +13,9 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const REPO = "realmonsters-hq/realmonsters";
 const OUT = path.join(ROOT, "dist", "release");
 const [cmd, ...rest] = process.argv.slice(2);
@@ -61,12 +62,13 @@ function entryChanges(prev) {
     const extra = e.cycle === last ? "" : e.cycle.startsWith(last + " ") ? e.cycle.slice(last.length) : ` ${e.cycle}`;
     return `\`${base}${extra}\``;
   };
+  const dir = path.join(ROOT, "data/lifecycle");
+  const names = [...new Set([...readdirSync(dir), ...git("ls-tree", "--name-only", `${prev}:data/lifecycle`).split("\n")])].filter((f) => f.endsWith(".json"));
   const load = (ref) => {
     const m = new Map();
-    const dir = path.join(ROOT, "data/lifecycle");
-    for (const f of readdirSync(dir).filter((f) => f.endsWith(".json"))) {
+    for (const f of names) {
       let text;
-      try { text = ref ? git("show", `${ref}:data/lifecycle/${f}`) : readFileSync(path.join(dir, f), "utf8"); } catch { continue; }
+      try { text = ref ? git("show", `${ref}:data/lifecycle/${f}`) : readFileSync(path.join(dir, f), "utf8"); } catch { continue; } // file absent on that side
       for (const e of JSON.parse(text).entries) m.set(key(e), e);
     }
     return m;
@@ -74,10 +76,11 @@ function entryChanges(prev) {
   const before = load(prev), after = load(null), out = [];
   // An entry whose type changed has a new key: pair it with the old one by upstream and cycle.
   const loose = (e) => `${e.upstream}|${e.cycle}`;
-  const gone = new Map([...before].filter(([k]) => !after.has(k)).map(([k, o]) => [loose(o), k]));
+  const gone = new Map();
+  for (const [k, o] of before) if (!after.has(k)) gone.set(loose(o), [...(gone.get(loose(o)) ?? []), k]);
   for (const [k, e] of after) {
     let o = before.get(k);
-    if (!o && gone.has(loose(e))) { o = before.get(gone.get(loose(e))); before.delete(gone.get(loose(e))); gone.delete(loose(e)); }
+    if (!o && gone.get(loose(e))?.length) { const ok = gone.get(loose(e)).shift(); o = before.get(ok); before.delete(ok); }
     if (!o) { out.push(`- Added ${name(e)}: ${e.status}${e.retirementDate ? `, retires ${e.retirementDate}` : ""}`); continue; }
     const diffs = ["type", ...FIELDS].filter((f) => (o[f] ?? "") !== (e[f] ?? "")).map((f) => `${f} ${o[f] ?? "none"} → ${e[f] ?? "none"}`);
     if ((o.verification?.state === "stale") !== (e.verification?.state === "stale")) diffs.push(e.verification?.state === "stale" ? "marked stale (the vendor removed the quote)" : "no longer stale");
@@ -90,6 +93,8 @@ function entryChanges(prev) {
 if (cmd === "prepare") {
   const version = opt("--version");
   if (!/^0\.1\.\d+$/.test(version ?? "")) fail("prepare needs --version 0.1.N");
+  const current = Number(readJson("packages/scan/package.json").version.split(".")[2]);
+  if (Number(version.split(".")[2]) <= current) fail(`--version must be newer than ${readJson("packages/scan/package.json").version}`);
   for (const p of ["packages/scan/package.json", "packages/mcp/package.json"]) { const j = readJson(p); j.version = version; writeJson(p, j); }
   const mcp = readJson("packages/mcp/package.json");
   if (mcp.devDependencies?.["@realmonsters/scan"]) { mcp.devDependencies["@realmonsters/scan"] = version; writeJson("packages/mcp/package.json", mcp); }
@@ -101,14 +106,24 @@ if (cmd === "prepare") {
 } else if (cmd === "cut") {
   const { version, tag } = versions();
   // A dry run checks a branch as it stands; a real cut only releases a clean main that matches GitHub.
-  git("fetch", "--quiet", "origin", "main", "--tags");
+  git("fetch", "--quiet", "--force", "origin", "main", "--tags");
+  // Untracked files count: the builds would bundle a stray file under data/ or packages/ into the release.
+  const dirty = git("status", "--porcelain");
   if (!dryRun) {
     if (git("rev-parse", "--abbrev-ref", "HEAD") !== "main") fail("cut runs on main");
-    if (git("status", "--porcelain", "--untracked-files=no")) fail("the working tree has changes");
+    if (dirty) fail(`the working tree has changes or untracked files:\n${dirty}`);
     if (git("rev-parse", "HEAD") !== git("rev-parse", "origin/main")) fail("main is not at origin/main; pull first");
+  } else if (dirty) console.error(`note: uncommitted or untracked files would block a real cut:\n${dirty}`);
+  // Resume: a tag already on GitHub means an earlier cut stopped partway. Finish that release instead of burning N.
+  const onRemote = git("ls-remote", "--tags", "origin", `refs/tags/${tag}`) !== "";
+  if (!onRemote && tags().includes(tag)) git("tag", "-d", tag); // a local-only tag from a failed push
+  let resumeSha = "";
+  if (onRemote) {
+    resumeSha = git("rev-parse", `${tag}^{commit}`);
+    if (git("rev-parse", `${resumeSha}^`) !== git("rev-parse", "HEAD")) fail(`${tag} is on GitHub but was not cut from this main commit; run prepare with the next version`);
+    console.error(`${tag} is already on GitHub (${resumeSha}): resuming that release.`);
   }
-  if (tags().includes(tag)) fail(`${tag} already exists: run prepare with the next version`);
-  const prev = tags().at(-1);
+  const prev = tags().filter((t) => t !== tag).at(-1);
   const lib = library();
   console.error(`Releasing ${tag} with packages ${version}; library as of ${lib.date}, ${lib.entries} entries${prev ? `; previous release ${prev}` : ""}.`);
 
@@ -143,17 +158,20 @@ if (cmd === "prepare") {
   if (!help.startsWith(`realMonsters ${version}`) || !head.includes(`Data: ${lib.date}`)) fail(`the packed scanner is wrong:\n${help.split("\n")[0]}\n${head.split("\n").slice(0, 2).join("\n")}`);
 
   // 4. Release notes: what changed since the previous release.
-  const since = prev ? git("log", "-1", "--format=%cs", prev) : "2026-12-01";
-  const prs = JSON.parse(run("gh", ["pr", "list", "-R", REPO, "--state", "merged", "--search", `merged:>=${since}`, "--limit", "200", "--json", "number,title,files,author"], { quiet: true }));
+  const sinceIso = prev ? git("log", "-1", "--format=%cI", prev) : "2026-12-01T00:00:00Z", since = sinceIso.slice(0, 10);
+  const prs = JSON.parse(run("gh", ["pr", "list", "-R", REPO, "--state", "merged", "--base", "main", "--search", `merged:>=${sinceIso}`, "--limit", "200", "--json", "number,title,files,author"], { quiet: true }));
   const isData = (p) => (p.files ?? []).some((f) => f.path.startsWith("data/lifecycle/"));
   const line = (p) => `- ${p.title} (#${p.number})`;
   // Maintainers are never thanked (and their handle never lands in public notes): RM_MAINTAINERS, else the repository
   // variable of that name. Without either, the Thanks section is left out rather than risk naming them.
-  let maintainers = process.env.RM_MAINTAINERS ?? "";
-  if (!maintainers) try { maintainers = run("gh", ["variable", "get", "RM_MAINTAINERS", "-R", REPO], { quiet: true }); } catch {}
+  // The person cutting the release is always a maintainer too.
+  let raw = process.env.RM_MAINTAINERS ?? "";
+  if (!raw.trim()) try { raw = run("gh", ["variable", "get", "RM_MAINTAINERS", "-R", REPO], { quiet: true }); } catch {}
+  try { raw += "," + run("gh", ["api", "user", "--jq", ".login"], { quiet: true }); } catch {}
+  const maintainers = [...new Set(raw.split(/[\s,]+/).map((h) => h.replace(/^@/, "").trim().toLowerCase()).filter((h) => /^[a-z0-9][a-z0-9-]{0,38}$/.test(h)))];
   let thanks = "";
-  if (maintainers) try { thanks = run("node", ["scripts/release-thanks.mjs", "--since", since, "--exclude", maintainers], { quiet: true }); } catch {}
-  else console.error("note: RM_MAINTAINERS is not available, so the notes have no Thanks section");
+  if (maintainers.length) try { thanks = run("node", ["scripts/release-thanks.mjs", "--since", since, "--exclude", maintainers.join(",")], { quiet: true }); } catch {}
+  else console.error("note: no maintainer handle is available, so the notes have no Thanks section");
   const notes = [
     `Packages: \`@realmonsters/scan\` ${version} and \`@realmonsters/mcp\` ${version}. Library as of ${lib.date}: ${lib.entries} entries.`,
     "",
@@ -164,6 +182,8 @@ if (cmd === "prepare") {
     ...(thanks && !thanks.startsWith("No outside") ? [thanks, ""] : []),
   ];
   const notesFile = path.join(OUT, "notes.md");
+  const leak = maintainers.find((h) => new RegExp(`(^|[^A-Za-z0-9-])@?${h}(?![A-Za-z0-9-])`, "i").test(notes.join("\n")));
+  if (leak) fail("the release notes name a maintainer; they must not. Nothing was tagged or published.");
 
   if (dryRun) {
     writeFileSync(notesFile, notes.join("\n").replace("<sha>", "<release commit SHA>"));
@@ -172,23 +192,36 @@ if (cmd === "prepare") {
   }
 
   // 5. The release commit (main plus action-dist, never on main), its tag, the GitHub release, then v1 moves.
-  git("checkout", "--quiet", "--detach");
+  // Every step can be re-run: a pushed tag is resumed above, an existing release is kept, and v1 is always re-pointed.
+  let sha = resumeSha;
   try {
-    git("add", "-f", "action-dist");
-    git("commit", "--quiet", "-m", `Release ${tag}: Action bundle (packages ${version}, library as of ${lib.date})`);
-    const sha = git("rev-parse", "HEAD");
+    if (!sha) {
+      git("checkout", "--quiet", "--detach");
+      git("add", "-f", "action-dist");
+      git("commit", "--quiet", "-m", `Release ${tag}: Action bundle (packages ${version}, library as of ${lib.date})`);
+      sha = git("rev-parse", "HEAD");
+      git("tag", "-a", tag, "-m", tag);
+      git("push", "--quiet", "origin", `refs/tags/${tag}`);
+    } else if (run("git", ["show", `${sha}:action-dist/realmonsters.mjs`], { quiet: true, maxBuffer: 256 << 20 }) !== readFileSync(path.join(ROOT, "action-dist/realmonsters.mjs"), "utf8").trim()) {
+      fail(`the rebuilt Action bundle differs from the one in ${tag}; investigate before publishing anything`);
+    }
     writeFileSync(notesFile, notes.join("\n").replace("<sha>", sha));
-    git("tag", "-a", tag, "-m", tag);
-    git("push", "--quiet", "origin", `refs/tags/${tag}`);
-    run("gh", ["release", "create", tag, "-R", REPO, "--verify-tag", "--title", tag, "--notes-file", notesFile, "--latest"]);
-    git("tag", "-f", "-a", "v1", "-m", `v1 → ${tag}`, sha);
+    let released = false;
+    try { run("gh", ["release", "view", tag, "-R", REPO, "--json", "tagName"], { quiet: true }); released = true; } catch {}
+    if (!released) run("gh", ["release", "create", tag, "-R", REPO, "--verify-tag", "--title", tag, "--notes-file", notesFile, "--latest"]);
+    git("tag", "-f", "-a", "v1", "-m", "v1 (moves to the latest v1.0.N)", sha);
     git("push", "--quiet", "--force", "origin", "refs/tags/v1");
-    console.log(`\nReleased ${tag} at ${sha}; v1 now points to it.\n\nNow publish both packages (needs your npm 2FA):\n`);
-    for (const t of tarballs) console.log(`  npm publish ${t} --access public`);
-    console.log(`\nThen: node scripts/release.mjs pins`);
+  } catch (err) {
+    console.error(`\nrelease: stopped partway: ${String(err.message ?? err).split("\n")[0]}`);
+    console.error(sha ? `${tag} may already be on GitHub. Fix the cause and run "node scripts/release.mjs cut" again: it resumes that release.` : "Nothing was pushed. Fix the cause and run cut again.");
+    process.exitCode = 1;
   } finally {
-    git("checkout", "--quiet", "main");
+    try { git("reset", "--quiet"); git("checkout", "--quiet", "main"); } catch (e) { console.error(`release: could not return to main: ${e.message}`); }
   }
+  if (process.exitCode) process.exit(process.exitCode);
+  console.log(`\nReleased ${tag} at ${sha}; v1 now points to it.\n\nNow publish both packages (needs your npm 2FA):\n`);
+  for (const t of tarballs) console.log(`  npm publish ${t} --access public`);
+  console.log(`\nThen: node scripts/release.mjs pins`);
 } else if (cmd === "pins") {
   const { version, tag } = versions();
   if (!tags().includes(tag)) fail(`${tag} does not exist yet: run cut first`);
@@ -198,13 +231,15 @@ if (cmd === "prepare") {
     if (v !== version) fail(`${p}@${version} is not on npm yet: publish it first`);
   }
   const sha = git("rev-parse", `${tag}^{commit}`);
-  const files = ["README.md", ...readdirSync(path.join(ROOT, "docs")).filter((f) => f.endsWith(".md")).map((f) => `docs/${f}`),
+  const files = ["README.md", "docs/tools/capture.mjs", ...readdirSync(path.join(ROOT, "docs")).filter((f) => f.endsWith(".md")).map((f) => `docs/${f}`),
     ...["scan", "mcp"].map((p) => `packages/${p}/README.md`)].filter((f) => existsSync(path.join(ROOT, f)));
   let changed = 0;
   for (const f of files) {
     const before = readFileSync(path.join(ROOT, f), "utf8");
     const after = before
       .replace(/@realmonsters\/(scan|mcp)@0\.1\.\d+/g, `@realmonsters/$1@${version}`)
+      .replace(/`@0\.1\.\d+`/g, `\`@${version}\``)                     // "Without `@0.1.1`", "pin `@0.1.0`"
+      .replace(/\(version 0\.1\.\d+\)/g, `(version ${version})`)
       .replace(/realmonsters-hq\/realmonsters@[0-9a-f]{40}(\s+#\s*)v1\.0\.\d+/g, `realmonsters-hq/realmonsters@${sha}$1${tag}`);
     if (after !== before) { writeFileSync(path.join(ROOT, f), after); changed++; }
   }

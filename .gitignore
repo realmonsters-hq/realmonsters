@@ -9,3 +9,4 @@ inventory.json
 matched.json
 *.sarif
 sbom/
+tsconfig.tsbuildinfo
