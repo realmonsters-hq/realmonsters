@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { toChangeItem } from "../src/changes.js";
-import { keepsReplacement } from "../src/gates.js";
+import { FAIL_WORDS, keepsReplacement, tokenRe } from "../src/gates.js";
 import { match } from "../src/match.js";
 import type { Inventory } from "@realmonsters/core";
 
@@ -35,5 +35,18 @@ describe("re-quote keeps the named replacement", () => {
     expect(keepsReplacement("a | 24.x or 26.x", "a | 26.x", "a", "24.x or 26.x")).toBe(false);
     expect(keepsReplacement("a | 24.x or 26.x", "a | 24.x or 26.x", "a", "24.x or 26.x")).toBe(true);
     expect(keepsReplacement("On Oct 1 Node.js 20 is disabled", "Node.js 20 is disabled on Oct 1", "20", "24.x or 26.x")).toBe(true);
+  });
+});
+
+describe("evidence words", () => {
+  it("an id is a whole token: 3.25 is not inside 3.25.0, but a sentence-ending period is fine", () => {
+    expect(tokenRe("3.25").test("| 3.25.0 | 2028-11-01")).toBe(false);
+    expect(tokenRe("3.25").test("v3.25 is supported until 2028.")).toBe(false);
+    expect(tokenRe("3.25").test("Branch 3.25. Ends 2028-11-01")).toBe(true);
+    expect(tokenRe("gpt-4.1").test("use gpt-4.1-mini")).toBe(false);
+  });
+  it("a shutdown with no rerouting says calls fail", () => {
+    expect(FAIL_WORDS.test("were shut down on December 15, 2026, with no automatic rerouting")).toBe(true);
+    expect(FAIL_WORDS.test("will be shut down. Requests reroute to x")).toBe(false);
   });
 });

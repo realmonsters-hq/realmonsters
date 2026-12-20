@@ -5573,17 +5573,17 @@
       "replacement": "gemini-4-carbon",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "gemini-4-argon | October 13, 2026 | December 15, 2026 | gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
-        "seenAt": "2026-12-10"
+        "quote": "Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon.",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Gemini 4 models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Vendor text: gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses. API requests are rerouted to the replacement rather than failing. Migration guides: https://aistudio.google.com/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon and https://aistudio.google.com/docs/whats-new-gemini-4-neon#migrate-from-gemini-4",
+      "notes": "Section 'Gemini 4 models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Since Dec 19, 2026 the page narrows the reroute: requests from existing projects route to gemini-4-carbon (billed at Gemini Carbon rates), and new projects cannot call gemini-4-argon at all. Migration guides: https://aistudio.google.com/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon and https://aistudio.google.com/docs/whats-new-gemini-4-neon#migrate-from-gemini-4",
       "dateBasis": "earliest-possible",
       "onRetirement": "redirects",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       }
     },
     {
@@ -7266,23 +7266,18 @@
       "retirementDate": "2026-12-15",
       "source": {
         "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "lyria-realtime-exp | May 20, 2025 | December 15, 2026 | None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.)",
-        "seenAt": "2026-12-10"
+        "quote": "lyria-realtime-exp | May 20, 2025 | December 15, 2026 | None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-4, lyria-3.5, and lyria-3-clip-preview.)",
+        "seenAt": "2026-12-19"
       },
-      "notes": "Section 'Lyria models > Preview models'. Google lists shutdown dates as the earliest possible dates; the exact date is communicated with advance notice. Vendor text: lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview. No replacement. Page callout: Live Music sessions will fail with WebSocket close errors and REST calls return HTTP 4xx; the SDK live.music.connect methods retire the same day.",
+      "notes": "Section 'Lyria models > Preview models'. Shut down on December 15, 2026, together with the Live Music API BidiGenerateMusic endpoint, with no automatic rerouting. No replacement; for non-real-time music generation Google points to lyria-4, lyria-3.5 and lyria-3-clip-preview. Before the shutdown the page said Live Music sessions fail with WebSocket close errors and REST calls return HTTP 4xx; that callout has since been removed.",
       "dateBasis": "earliest-possible",
       "verification": {
-        "state": "verified",
-        "method": "review",
-        "by": "maintainer",
-        "at": "2026-12-11"
+        "state": "quote-checked",
+        "method": "live-quote-match",
+        "by": "refresh-data",
+        "at": "2026-12-19"
       },
-      "onRetirement": "fails",
-      "outcomeSource": {
-        "url": "https://aistudio.google.com/docs/deprecations",
-        "quote": "API requests won't automatically reroute. Live Music sessions will fail with WebSocket close errors, and REST calls to `lyria-realtime-exp` will return HTTP `4xx` errors.",
-        "seenAt": "2026-12-11"
-      }
+      "onRetirement": "fails"
     },
     {
       "upstream": "llm-model:google/gemini-robotics-er-2-preview",

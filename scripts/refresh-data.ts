@@ -18,7 +18,7 @@
 import { appendFileSync, existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { effectiveStatus, isoToday, type LifecycleEntry, type LifecycleFile } from "@realmonsters/core";
-import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, keepsReplacement, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
+import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, keepsReplacement, tokenRe, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
 import { checkQuote, layerHash, normQuote, parseRobots, robotsVerdict, textLayer, USER_AGENT, type RobotsRules, type TextLayer } from "../packages/ingest/src/index.js";
 
 const arg = (k: string, d?: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -150,11 +150,11 @@ function quoteOnPage(layer: string, loose: string, quote: string, kind: TextLaye
  * says so. The shortest such passage, at most 300 characters, becomes the new quote. Nothing else about the entry
  * changes; the pull request lists every re-quote for the maintainer to compare. No passage: the entry goes stale as before.
  */
+const NARROWED = /\bcannot\b|can't|no longer (?:available|served|accessible)|\bonly\b|\bexisting projects\b|\bfail/i;
 function requote(layer: string, loose: string, kind: TextLayer, e: LifecycleEntry): string | undefined {
   const d = e.retirementDate ?? e.eolDate ?? e.deprecationDate;
   if (!d) return undefined;
-  const esc = e.cycle.split("").map((c) => (/[.*+?^${}()|[\]\\]/.test(c) ? "\\" + c : c)).join("");
-  const idRe = new RegExp(`(^|[^A-Za-z0-9._-])${esc}(?=$|[^A-Za-z0-9_-]|\\.(?![A-Za-z0-9]))`);
+  const idRe = tokenRe(e.cycle);
   const needs = !e.outcomeSource && e.onRetirement === "redirects" ? (q: string) => REDIRECT_WORDS.test(q) && !!e.replacement && looseText(q).includes(looseText(e.replacement))
     : !e.outcomeSource && e.onRetirement === "fails" ? (q: string) => FAIL_WORDS.test(q) : () => true;
   const lines = layer.split("\n");
@@ -164,6 +164,9 @@ function requote(layer: string, loose: string, kind: TextLayer, e: LifecycleEntr
       const q = lines.slice(i, i + k).join("\n").trim();
       if (!q || q.length > 300 || (best && q.length >= best.length)) continue;
       if (/<\/?[a-z][^>]*>/i.test(q)) continue; // never quote markup
+      if (/^\s*>/m.test(q)) continue; // never quote a fragment of a callout box; its table row says the same
+      // New failure wording on a reroute ("new projects cannot call it") changes what happens: a person must look.
+      if (e.onRetirement === "redirects" && NARROWED.test(q) && !NARROWED.test(e.source.quote)) continue;
       if (!idRe.test(q) || !datesIn(q).has(d) || !needs(q) || !keepsReplacement(e.source.quote, q, e.cycle.split(" ")[0], e.replacement)) continue;
       if (!quoteOnPage(layer, loose, q, kind)) continue;
       best = q;

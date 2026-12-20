@@ -1437,15 +1437,15 @@
       "type": "info",
       "source": {
         "url": "https://alpinelinux.org/releases/",
-        "quote": "v3.25 | 2026-12-03 | 3.25-stable | | 3.25.0 | • 2028-11-01 | main and community",
-        "seenAt": "2026-12-10"
+        "quote": "v3.25 | 2026-12-03 | 3.25-stable | | 3.25.1 | 3.25.0 | • 2028-11-01 | main and community",
+        "seenAt": "2026-12-19"
       },
       "notes": "Columns: Branch | Branch date | Git Branch | Minor releases | End of support | Support level (\"main and community\"). Latest stable branch.",
       "verification": {
         "state": "quote-checked",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-19"
       }
     }
   ]
