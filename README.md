@@ -79,8 +79,8 @@ Each finding says how its evidence was checked:
 - **Machine-extracted:** not every check passed; shown at Low.
 
 Dates the vendor has not committed to are labeled as such: "no earlier than" shutdown dates, the earliest of several Regions,
-and an alias's date inferred from the snapshot it points to. A minimum support promise on a model that is still supported ("not
-sooner than") is not treated as a retirement ([support floors](docs/library.md#support-floors)). When a vendor reroutes retired models instead of failing, the finding says
+and an alias's date inferred from the snapshot it points to. A minimum support promise on a model that is still supported
+("not sooner than") is not treated as a retirement ([support floors](docs/library.md#support-floors)). When a vendor reroutes retired models instead of failing, the finding says
 "rerouted", and it never says "calls fail" unless the vendor does.
 
 ## Why not endoflife.date, Dependabot or Renovate?

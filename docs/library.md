@@ -114,7 +114,7 @@ How an entry moves between states:
 | Calls are rerouted to another model | `onRetirement: "redirects"` | "will be rerouted to gemini-4-carbon in 4 days; calls keep working, output and cost change" |
 
 <a id="support-floors"></a>**Support floors.** Some vendors publish a "retirement date not sooner than" for models that are still
-supported (Anthropic, Google Cloud and Azure OpenAI do, for example). That is a promised minimum support window,
+supported (Amazon Bedrock, Anthropic and Google Cloud do, for example). That is a promised minimum support window,
 not a retirement: nothing has been announced, and the model may keep running long after it. So realMonsters records it only in
 the entry's `notes` and sets no `retirementDate`, and scans show nothing for it. Once the vendor deprecates the model or
 announces a shutdown, the entry gets that date: `dateBasis: "earliest-possible"` if the vendor still says "no earlier than",
