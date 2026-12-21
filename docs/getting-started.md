@@ -14,7 +14,7 @@ No repository handy? Make a one-line one:
 ```sh
 mkdir try-realmonsters && cd try-realmonsters
 echo 'export const MODEL = "whisper-1";' > app.ts
-npx -p @realmonsters/scan@0.1.0 realmonsters check .
+npx -p @realmonsters/scan@0.1.2 realmonsters check .
 ```
 
 You will see:
@@ -44,15 +44,15 @@ on the sample repository that ships with the project, [`fixtures/northwind`](htt
 Now run it on your own project, from its root:
 
 ```sh
-npx -p @realmonsters/scan@0.1.0 realmonsters check .
+npx -p @realmonsters/scan@0.1.2 realmonsters check .
 ```
 
 To see the vendor's words and link for the most urgent findings, write the Markdown report (a summary: up to three locations
 per item). For every location, use `--json` instead:
 
 ```sh
-npx -p @realmonsters/scan@0.1.0 realmonsters check . --report realmonsters.md
-npx -p @realmonsters/scan@0.1.0 realmonsters check . -q --json realmonsters.json
+npx -p @realmonsters/scan@0.1.2 realmonsters check . --report realmonsters.md
+npx -p @realmonsters/scan@0.1.2 realmonsters check . -q --json realmonsters.json
 ```
 
 `npx` downloads the package from npm the first time. The check itself makes no network calls: the library ships inside the
@@ -82,7 +82,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+      - uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
 ```
 
 Every action in the file is pinned to a full commit SHA on purpose. Dependabot proposes the new pin with each weekly release;
@@ -102,10 +102,10 @@ Next: [fail the build on High](github-action.md#fail-on-recipes) · [show findin
 In Claude Code, from the root of the repository you want checked:
 
 ```sh
-claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.1 --repo "$PWD"
+claude mcp add realmonsters -- npx -y @realmonsters/mcp@0.1.2 --repo "$PWD"
 ```
 
-Pin the version. Without `@0.1.1`, `npx -y` runs whatever was published most recently, every time your agent starts the server.
+Pin the version. Without `@0.1.2`, `npx -y` runs whatever was published most recently, every time your agent starts the server.
 
 Then ask your agent:
 

@@ -14,7 +14,7 @@ with no arguments prints the scanner's help, not the checker's; use `realmonster
 ### `npx @realmonsters/scan check .` does not run
 
 The package has two commands and neither is named `scan`, so `npx` cannot tell which one to run. Name it:
-`npx -p @realmonsters/scan@0.1.0 realmonsters check .`
+`npx -p @realmonsters/scan@0.1.2 realmonsters check .`
 
 ### `npx` cannot find the package
 

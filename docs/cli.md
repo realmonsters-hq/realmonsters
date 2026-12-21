@@ -12,8 +12,8 @@ scanner. So `realmonsters .` (without `check`) prints inventory JSON, not risks,
 the scanner's help.
 
 ```sh
-npx -p @realmonsters/scan@0.1.0 realmonsters check .           # one-off
-npm install -g --ignore-scripts @realmonsters/scan@0.1.0        # or install it, then run: realmonsters check .
+npx -p @realmonsters/scan@0.1.2 realmonsters check .           # one-off
+npm install -g --ignore-scripts @realmonsters/scan@0.1.2        # or install it, then run: realmonsters check .
 ```
 
 From a clone: `npx tsx packages/scan/src/cli.ts check <dir>` (see [Getting started](getting-started.md#from-a-clone)).

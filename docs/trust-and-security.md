@@ -57,8 +57,8 @@ does not, and how to check each promise yourself without taking our word for it.
 (`5.9.3`), used to read your imports. Neither package has install scripts. Check it yourself:
 
 ```sh
-npm view @realmonsters/scan@0.1.0 dependencies scripts
-npm view @realmonsters/mcp@0.1.1 dependencies scripts
+npm view @realmonsters/scan@0.1.2 dependencies scripts
+npm view @realmonsters/mcp@0.1.2 dependencies scripts
 ```
 
 The Action has no dependency to install: `action-dist/realmonsters.mjs` is one bundled file with `typescript` inlined.
@@ -136,7 +136,7 @@ Then run `check` the same way. Allow reads of the package and your repository, a
 install:
 
 ```sh
-npm install -g --ignore-scripts @realmonsters/scan@0.1.0
+npm install -g --ignore-scripts @realmonsters/scan@0.1.2
 PKG="$(npm root -g)/@realmonsters/scan"
 mkdir -p /tmp/realmonsters-out
 node --permission \

@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+      - uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
 ```
 
 - **Report only.** The default `fail-on: none` never fails the job because of a finding. The Markdown report goes to the run's
@@ -123,7 +123,7 @@ jobs:
         with:
           persist-credentials: false
       - id: realmonsters
-        uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+        uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
         with:
           sarif: true          # keep path at its default "."
       - if: always() && steps.realmonsters.outputs.sarif-file != '' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
@@ -159,7 +159,7 @@ Start with the default for a week, read the summaries, then turn on a threshold.
 **Block pull requests on Critical only:**
 
 ```yaml
-      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+      - uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
         with:
           fail-on: critical
 ```
@@ -172,7 +172,7 @@ The upload step's `if: always()` keeps it running after the failure.
 
 ```yaml
       - id: realmonsters
-        uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+        uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
       - if: always() && (steps.realmonsters.outputs.max-severity == 'high' || steps.realmonsters.outputs.max-severity == 'critical')
         env:
           HIGH: ${{ steps.realmonsters.outputs.high || '0' }}
@@ -184,7 +184,7 @@ The upload step's `if: always()` keeps it running after the failure.
 request, keep pull requests report-only and fail only on the schedule:
 
 ```yaml
-      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+      - uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
         with:
           fail-on: ${{ github.event_name == 'schedule' && 'high' || 'none' }}
 ```
@@ -192,7 +192,7 @@ request, keep pull requests report-only and fail only on the schedule:
 **Check one service in a monorepo** (without SARIF, see above):
 
 ```yaml
-      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+      - uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
         with:
           path: services/billing
           fail-on: high
@@ -201,7 +201,7 @@ request, keep pull requests report-only and fail only on the schedule:
 **Another CI system.** Run the CLI directly and use its exit code:
 
 ```sh
-npx -p @realmonsters/scan@0.1.0 realmonsters check . --fail-on high --report realmonsters.md
+npx -p @realmonsters/scan@0.1.2 realmonsters check . --fail-on high --report realmonsters.md
 ```
 
 ## Pinning to a commit SHA
@@ -209,7 +209,7 @@ npx -p @realmonsters/scan@0.1.0 realmonsters check . --fail-on high --report rea
 Tags can move; a full commit SHA cannot. Pin the Action, and keep the version as a comment so Dependabot can propose updates:
 
 ```yaml
-      - uses: realmonsters-hq/realmonsters@dc884025e7f93e87698c4b52d40f4934dbb0876a  # v1.0.1
+      - uses: realmonsters-hq/realmonsters@d4e11d441e1749599dce7a59eacc67458ad12cf8  # v1.0.2
 ```
 
 `@v1` also works and follows every v1 release. We recommend the full SHA, as above.
