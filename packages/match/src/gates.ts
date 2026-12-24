@@ -66,7 +66,6 @@ export function keepsReplacement(oldQuote: string, quote: string, id: string, re
   return named.every((r) => tokenRe(r).test(strip(quote)));
 }
 
-/** The date this entry is about: the shutdown, end-of-life or deprecation date. */
 /**
  * The refresh's circuit breaker: when one page loses many quotes at once, the page changed format (or our reader broke),
  * not every row at once. Normal days lose 0 to 4 quotes per page. On Dec 24, 2026 a link move on Mistral's page made 50 of
@@ -78,6 +77,7 @@ export const FORMAT_SHIFT = { many: 10, minMissing: 5, fraction: 0.15, wholePage
 export const formatShift = (total: number, missing: number) =>
   missing >= FORMAT_SHIFT.many || (missing >= FORMAT_SHIFT.minMissing && missing / Math.max(total, 1) >= FORMAT_SHIFT.fraction) || (total >= FORMAT_SHIFT.wholePageMin && missing === total);
 
+/** The date this entry is about: the shutdown, end-of-life or deprecation date. */
 export const deadlineOf = (e: LifecycleEntry) => e.retirementDate ?? e.eolDate ?? e.deprecationDate;
 
 export interface GateResult { date: boolean; id: boolean; host: boolean }

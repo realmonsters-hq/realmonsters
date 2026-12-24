@@ -187,8 +187,10 @@ if (!offline) {
     if ("error" in got) { unreachable.push({ url, why: got.error }); continue; }
     // Circuit breaker: too many quotes gone at once means a format change, not a vendor edit of every row. Nothing on the
     // page is re-quoted, marked stale or recovered; it is reported first, and the next run checks it again.
-    const shift = formatShift(entries.length, got.missing.length);
-    if (shift) shifted.push({ url, missing: got.missing.length, of: entries.length });
+    // Count only quotes lost since the last run: entries already stale are old news and must not add up to a trip.
+    const lostToday = got.missing.filter((e) => e.verification?.state !== "stale").length;
+    const shift = formatShift(entries.length, lostToday);
+    if (shift) shifted.push({ url, missing: lostToday, of: entries.length });
     // Re-quote what the vendor only reworded; what is left is really missing.
     const loose = tableLoose(got.layer);
     for (const e of shift ? [] : [...got.missing]) {
