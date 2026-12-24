@@ -221,11 +221,12 @@ entry, whose quote does not name a replacement, so findings on the alias offer `
   separate corrections file: every correction is a commit in `data/lifecycle/`, and the next release's notes name it. The thank-you list
   comes from `node scripts/release-thanks.mjs --since <previous release date>`: merged data fixes, reports labeled `accepted`,
   and recorded [community checks](contributing-data.md#community-checks).
-- **How a release is cut:** [`scripts/release.mjs`](../scripts/release.mjs), in three steps. `prepare --version 0.1.N`
-  bumps both packages in a pull request. `cut`, on main, runs the tests, builds the Action bundle and both npm tarballs, checks
-  that each carries exactly the library in `data/lifecycle/`, tags and releases `v1.0.N`, and moves `v1`. The maintainer then
-  publishes the two tarballs to npm. `pins` moves the docs' version pins only once npm has the new version, so a copied
-  command never names a version that isn't published.
+- **How a release is cut:** [`.github/workflows/release.yml`](../.github/workflows/release.yml) runs
+  `node scripts/release.mjs ship` every Monday when the library changed since the last release. It bumps both packages,
+  runs the tests, builds the Action bundle and both npm tarballs, and checks that each carries exactly the library in
+  `data/lifecycle/`. Then, in this order, it publishes both packages to npm (trusted publishing, with provenance), tags and
+  releases `v1.0.N`, moves `v1`, and commits the docs' version pins to main. A copied command never names a version npm
+  doesn't have, and a failed run can be re-run safely. The steps also run by hand: `prepare`, `cut` and `pins`.
 - **To hear about releases,** watch the repository on GitHub (Watch → Custom → Releases). If a week's release is skipped, the
   next release's notes say so.
 

@@ -238,7 +238,7 @@ What CI does **not** check yet, and is planned before launch:
 - that the npm `dist/` folders match their source;
 - the composite Action itself (`uses: ./`), including its path check and output steps.
 
-There is no release workflow yet, so there is no npm provenance or signature. This page will say when there is.
+Releases are published by a workflow ([`.github/workflows/release.yml`](../.github/workflows/release.yml)) with npm trusted publishing, so each version published that way carries npm provenance linking it to the commit and workflow run that built it: check with `npm audit signatures`, or look for the provenance badge on npmjs.com. Versions 0.1.2 and earlier were published by hand and have none.
 
 ## Supply chain
 

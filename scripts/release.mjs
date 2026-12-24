@@ -21,8 +21,10 @@ const OUT = path.join(ROOT, "dist", "release");
 const [cmd, ...rest] = process.argv.slice(2);
 const opt = (k) => { const i = rest.indexOf(k); return i >= 0 ? rest[i + 1] : undefined; };
 const dryRun = rest.includes("--dry-run");
+const allowBump = rest.includes("--allow-bump"); // ship: HEAD may be the one "Release 0.1.N" commit on top of origin/main
+const publish = rest.includes("--publish");      // ship: publish to npm (trusted publishing) before anything is tagged
 
-const run = (bin, args, o = {}) => execFileSync(bin, args, { cwd: ROOT, encoding: "utf8", stdio: o.quiet ? ["ignore", "pipe", "pipe"] : ["ignore", "pipe", "inherit"], maxBuffer: 64 << 20, ...o }).trim();
+const run = (bin, args, o = {}) => (execFileSync(bin, args, { cwd: ROOT, encoding: "utf8", stdio: o.quiet ? ["ignore", "pipe", "pipe"] : ["ignore", "pipe", "inherit"], maxBuffer: 64 << 20, ...o }) ?? "").toString().trim(); // inherited stdio returns null
 const git = (...a) => run("git", a, { quiet: true });
 const fail = (m) => { console.error(`release: ${m}`); process.exit(1); };
 const readJson = (p) => JSON.parse(readFileSync(path.join(ROOT, p), "utf8"));
@@ -110,9 +112,16 @@ if (cmd === "prepare") {
   // Untracked files count: the builds would bundle a stray file under data/ or packages/ into the release.
   const dirty = git("status", "--porcelain");
   if (!dryRun) {
-    if (git("rev-parse", "--abbrev-ref", "HEAD") !== "main") fail("cut runs on main");
+    if (git("rev-parse", "--abbrev-ref", "HEAD") !== "main" && !allowBump) fail("cut runs on main");
     if (dirty) fail(`the working tree has changes or untracked files:\n${dirty}`);
-    if (git("rev-parse", "HEAD") !== git("rev-parse", "origin/main")) fail("main is not at origin/main; pull first");
+    const head = git("rev-parse", "HEAD"), base = git("rev-parse", "origin/main");
+    // ship: HEAD may be its one bump commit, touching only the version files, on top of a commit that is on main.
+    const VERSION_FILES = new Set(["package-lock.json", "packages/scan/package.json", "packages/mcp/package.json", SERVER_TS]);
+    let bumpOnly = false;
+    if (allowBump) {
+      try { git("merge-base", "--is-ancestor", "HEAD^", base); bumpOnly = git("diff", "--name-only", "HEAD^", "HEAD").split("\n").every((f) => VERSION_FILES.has(f)); } catch {}
+    }
+    if (head !== base && !bumpOnly) fail("main is not at origin/main; pull first");
   } else if (dirty) console.error(`note: uncommitted or untracked files would block a real cut:\n${dirty}`);
   // Resume: a tag already on GitHub means an earlier cut stopped partway. Finish that release instead of burning N.
   const onRemote = git("ls-remote", "--tags", "origin", `refs/tags/${tag}`) !== "";
@@ -124,6 +133,7 @@ if (cmd === "prepare") {
     console.error(`${tag} is already on GitHub (${resumeSha}): resuming that release.`);
   }
   const prev = tags().filter((t) => t !== tag).at(-1);
+  const startRef = git("rev-parse", "--abbrev-ref", "HEAD");
   const lib = library();
   console.error(`Releasing ${tag} with packages ${version}; library as of ${lib.date}, ${lib.entries} entries${prev ? `; previous release ${prev}` : ""}.`);
 
@@ -171,6 +181,7 @@ if (cmd === "prepare") {
   const maintainers = [...new Set(raw.split(/[\s,]+/).map((h) => h.replace(/^@/, "").trim().toLowerCase()).filter((h) => /^[a-z0-9][a-z0-9-]{0,38}$/.test(h)))];
   let thanks = "";
   if (maintainers.length) try { thanks = run("node", ["scripts/release-thanks.mjs", "--since", since, "--exclude", maintainers.join(",")], { quiet: true }); } catch {}
+  else if (publish) fail("an unattended release needs RM_MAINTAINERS (the repository variable), so the notes can be checked for maintainer handles");
   else console.error("note: no maintainer handle is available, so the notes have no Thanks section");
   const notes = [
     `Packages: \`@realmonsters/scan\` ${version} and \`@realmonsters/mcp\` ${version}. Library as of ${lib.date}: ${lib.entries} entries.`,
@@ -189,6 +200,22 @@ if (cmd === "prepare") {
     writeFileSync(notesFile, notes.join("\n").replace("<sha>", "<release commit SHA>"));
     console.log(`Dry run passed. Would tag ${tag} and move v1. Tarballs: ${tarballs.join(", ")}. Notes: ${notesFile}`);
     process.exit(0);
+  }
+
+  // 4b. ship: npm first, so v1 never points at a release whose packages failed to publish. Re-runnable: a version npm
+  // already has must be byte-identical to the tarball just built (the build is deterministic), or nothing goes further.
+  if (publish) {
+    for (const t of tarballs) {
+      const pkg = JSON.parse(readFileSync(path.join(OUT, path.basename(t).startsWith("realmonsters-scan") ? "scan" : "mcp", "package/package.json"), "utf8"));
+      let have = "";
+      try { have = run("npm", ["view", `${pkg.name}@${version}`, "dist.shasum"], { quiet: true }); }
+      catch (e) { if (!/E404|404 Not Found|is not in this registry/i.test(`${e.stderr ?? ""}${e.message ?? ""}`)) fail(`could not ask npm about ${pkg.name}@${version}: ${String(e.stderr ?? e.message).split("\n")[0]}`); }
+      const mine = createHash("sha1").update(readFileSync(t)).digest("hex");
+      if (have && have !== mine) fail(`${pkg.name}@${version} is on npm with a different tarball (${have}, built ${mine}); investigate before tagging`);
+      if (have) { console.error(`${pkg.name}@${version} is already on npm (same tarball)`); continue; }
+      run("npm", ["publish", t, "--access", "public", "--provenance"]);
+      console.error(`published ${pkg.name}@${version}`);
+    }
   }
 
   // 5. The release commit (main plus action-dist, never on main), its tag, the GitHub release, then v1 moves.
@@ -216,12 +243,60 @@ if (cmd === "prepare") {
     console.error(sha ? `${tag} may already be on GitHub. Fix the cause and run "node scripts/release.mjs cut" again: it resumes that release.` : "Nothing was pushed. Fix the cause and run cut again.");
     process.exitCode = 1;
   } finally {
-    try { git("reset", "--quiet"); git("checkout", "--quiet", "main"); } catch (e) { console.error(`release: could not return to main: ${e.message}`); }
+    try { git("reset", "--quiet"); git("checkout", "--quiet", startRef === "HEAD" ? "main" : startRef); } catch (e) { console.error(`release: could not return to ${startRef}: ${e.message}`); }
   }
   if (process.exitCode) process.exit(process.exitCode);
-  console.log(`\nReleased ${tag} at ${sha}; v1 now points to it.\n\nNow publish both packages (needs your npm 2FA):\n`);
-  for (const t of tarballs) console.log(`  npm publish ${t} --access public`);
+  console.log(`\nReleased ${tag} at ${sha}; v1 now points to it.`);
+  if (!publish) {
+    console.log(`\nNow publish both packages (needs your npm 2FA):\n`);
+    for (const t of tarballs) console.log(`  npm publish ${t} --access public`);
+  }
   console.log(`\nThen: node scripts/release.mjs pins`);
+} else if (cmd === "ship") {
+  // The whole weekly release, unattended (.github/workflows/release.yml): bump, publish, tag, pins, push main.
+  // The bump commit is pushed to a holding branch (release-wip/0.1.N) before anything is published. A rerun after any
+  // failure resumes from that exact commit, so it rebuilds the same bytes npm already has, even if main moved since.
+  git("fetch", "--quiet", "--force", "origin", "main", "--tags");
+  if (git("status", "--porcelain")) fail("ship needs a clean checkout");
+  const BOT = ["-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "-c", "commit.gpgsign=false"];
+  try { git("config", "user.name"); } catch { git("config", "user.name", "github-actions[bot]"); git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"); }
+  git("checkout", "--quiet", "-B", "main", "origin/main");
+  const n = Number(versions().version.split(".")[2]), next = `0.1.${n + 1}`, nextTag = `v1.0.${n + 1}`, wip = `release-wip/${next}`;
+  const resuming = git("ls-remote", "--heads", "origin", `refs/heads/${wip}`) !== "";
+  if (resuming) {
+    git("fetch", "--quiet", "origin", `+refs/heads/${wip}:refs/remotes/origin/${wip}`);
+    git("checkout", "--quiet", "-B", wip, `origin/${wip}`);
+    console.error(`${wip} is on GitHub: finishing that release.`);
+  } else {
+    if (tags().includes(nextTag)) fail(`${nextTag} exists but ${wip} does not; finish that release by hand`);
+    if (!rest.includes("--force")) {
+      const latest = tags().at(-1);
+      const diff = latest ? git("diff", `${latest}..origin/main`, "--", "data/lifecycle") : "x";
+      const real = diff.split("\n").some((l) => /^[+-]\s/.test(l) && !/"(seenAt|updatedAt|at)":/.test(l));
+      if (!real) { console.log(`Nothing to release: no library change since ${latest}.`); process.exit(0); }
+    }
+    console.error(`Shipping ${next} (${nextTag}).`);
+    run("node", ["scripts/release.mjs", "prepare", "--version", next]);
+    run("git", [...BOT, "commit", "--quiet", "-am", `Release ${next}: packages and Action ${nextTag}`]);
+    git("checkout", "--quiet", "-B", wip);
+    if (!dryRun) git("push", "--quiet", "origin", `HEAD:refs/heads/${wip}`);
+  }
+  run("node", ["scripts/release.mjs", "cut", "--allow-bump", ...(dryRun ? ["--dry-run"] : ["--publish"])], { stdio: ["ignore", "inherit", "inherit"] });
+  if (dryRun) { git("checkout", "--quiet", "main"); git("branch", "--quiet", "-D", wip); process.exit(0); }
+  // npm can take a few minutes to serve a new version ("being processed"); pins refuses until it does.
+  for (let i = 0; ; i++) {
+    try { run("node", ["scripts/release.mjs", "pins"]); break; }
+    catch (e) { if (i >= 20) throw e; console.error("waiting for npm to serve the new version..."); execFileSync("sleep", ["30"]); }
+  }
+  run("git", [...BOT, "commit", "--quiet", "-am", `Docs: pin ${next} and Action ${nextTag} (release.mjs pins)`]);
+  // Land the bump and the pins on main, on top of whatever merged meanwhile; retry once if main moves again.
+  for (let i = 0; ; i++) {
+    git("fetch", "--quiet", "origin", "main");
+    run("git", [...BOT, "rebase", "--quiet", "origin/main"]);
+    try { git("push", "--quiet", "origin", "HEAD:main"); break; } catch (e) { if (i >= 2) throw e; }
+  }
+  git("push", "--quiet", "origin", "--delete", wip);
+  console.log(`Shipped ${next}: npm, ${nextTag}, v1 and the docs' pins are all live.`);
 } else if (cmd === "pins") {
   const { version, tag } = versions();
   if (!tags().includes(tag)) fail(`${tag} does not exist yet: run cut first`);
@@ -245,5 +320,5 @@ if (cmd === "prepare") {
   }
   console.log(`Pinned ${changed} file(s) to ${version} and ${tag} (${sha}). Commit and open a pull request.`);
 } else {
-  fail("usage: node scripts/release.mjs prepare --version 0.1.N | cut [--dry-run] | pins");
+  fail("usage: node scripts/release.mjs prepare --version 0.1.N | cut [--dry-run] | pins | ship [--dry-run] [--force]");
 }

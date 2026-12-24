@@ -1,0 +1,47 @@
+# The weekly release, unattended (retro, Dec 24, 2026): every Monday, if the library changed since the last release,
+# `node scripts/release.mjs ship` publishes @realmonsters/scan and @realmonsters/mcp 0.1.N to npm (trusted publishing, with
+# provenance), tags and releases Action v1.0.N, moves v1, and commits the docs' pins to main. Safe to re-run after any
+# failure. npm trusted publishing must name this file (release.yml) for both packages on npmjs.com.
+name: release
+on:
+  schedule:
+    - cron: "7 15 * * 1"    # Mondays 15:07 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Release even if the library has not changed
+        type: boolean
+        default: false
+permissions:
+  contents: write    # the version and pins commits on main, the v1.0.N tag and release, moving v1
+  id-token: write    # npm trusted publishing (OIDC) and provenance
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  ship:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0     # tags and history, for the release notes and the resume checks
+          # persist-credentials stays on (the default) here, unlike the other workflows: ship pushes the holding
+          # branch, the v1.0.N tag, v1 and main with this job's GITHUB_TOKEN.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
+        with:
+          node-version: 26     # no registry-url: trusted publishing uses OIDC, and no npm token exists or is wanted
+      - name: npm supports trusted publishing
+        run: |
+          v=$(npm -v); echo "npm $v"
+          node -e 'const [a,b,c]=process.argv[1].split(".").map(Number); process.exit(a>11||(a===11&&(b>5||(b===5&&c>=1)))?0:1)' "$v" || { echo "::error::npm $v is older than 11.5.1, which trusted publishing needs"; exit 1; }
+      - name: Install
+        run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: Ship
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RM_MAINTAINERS: ${{ vars.RM_MAINTAINERS }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/release.mjs ship ${{ inputs.force && '--force' || '' }}
