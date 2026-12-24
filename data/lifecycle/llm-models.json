@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-24",
   "entries": [
     {
       "upstream": "llm-model:openai/gpt-5",
@@ -17177,10 +17177,11 @@
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than November 9, 2027. Inference IDs: us., global.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-24"
       }
     },
     {
@@ -17196,10 +17197,11 @@
       },
       "notes": "Model card, Programmatic Access table; lifecycle 'Active', no EOL date announced. EOL no sooner than November 9, 2027. Inference IDs: us., global.",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2026-12-24"
       }
     },
     {
