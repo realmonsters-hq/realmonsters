@@ -102,7 +102,9 @@ function candidates(url: string): { url: string; kind: TextLayer }[] {
   const u = new URL(url);
   const out: { url: string; kind: TextLayer }[] = [];
   if (!/\.[a-z0-9]{1,5}$/i.test(u.pathname) && !u.search && !u.pathname.endsWith("/")) out.push({ url: `${url}.md`, kind: "md" });
-  if (/\.md$/i.test(u.pathname)) out.push({ url, kind: "md" });
+  // llms.txt files are Markdown too (Mistral): read them as Markdown, so link targets are stripped like on any .md page.
+  // Read as HTML, a moved link target alone made all 102 Mistral quotes look gone (Dec 24, 2026).
+  if (/\.(md|txt)$/i.test(u.pathname)) out.push({ url, kind: "md" });
   else out.push({ url, kind: "html-text" });
   return out;
 }
