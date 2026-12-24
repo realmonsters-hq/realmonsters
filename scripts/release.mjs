@@ -262,10 +262,17 @@ if (cmd === "prepare") {
   try { git("config", "user.name"); } catch { git("config", "user.name", "github-actions[bot]"); git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"); }
   git("checkout", "--quiet", "-B", "main", "origin/main");
   const n = Number(versions().version.split(".")[2]), next = `0.1.${n + 1}`, nextTag = `v1.0.${n + 1}`, wip = `release-wip/${next}`;
-  const resuming = git("ls-remote", "--heads", "origin", `refs/heads/${wip}`) !== "";
+  let resuming = git("ls-remote", "--heads", "origin", `refs/heads/${wip}`) !== "";
+  // A holding branch from a run that failed before anything was published (tests, npm down) is dropped: this run starts
+  // again from main, so a fix merged since is picked up and last week's data is never shipped late.
+  if (resuming && !tags().includes(nextTag)) {
+    const onNpm = ["@realmonsters/scan", "@realmonsters/mcp"].some((p) => { try { run("npm", ["view", `${p}@${next}`, "version"], { quiet: true }); return true; } catch (e) { if (/E404|404 Not Found|is not in this registry/i.test(`${e.stderr ?? ""}${e.message ?? ""}`)) return false; throw e; } });
+    if (!onNpm) { console.error(`${wip} never published anything: starting again from main.`); if (!dryRun) git("push", "--quiet", "origin", "--delete", wip); resuming = false; }
+  }
   if (resuming) {
     git("fetch", "--quiet", "origin", `+refs/heads/${wip}:refs/remotes/origin/${wip}`);
     git("checkout", "--quiet", "-B", wip, `origin/${wip}`);
+    run("npm", ["ci", "--no-audit", "--no-fund", "--ignore-scripts"], { quiet: true }); // that commit's dependencies, so the rebuild matches npm byte for byte
     console.error(`${wip} is on GitHub: finishing that release.`);
   } else {
     if (tags().includes(nextTag)) fail(`${nextTag} exists but ${wip} does not; finish that release by hand`);
