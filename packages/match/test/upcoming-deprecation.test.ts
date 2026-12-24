@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { toChangeItem } from "../src/changes.js";
-import { FAIL_WORDS, keepsReplacement, tokenRe } from "../src/gates.js";
+import { FAIL_WORDS, formatShift, keepsReplacement, tokenRe } from "../src/gates.js";
 import { match } from "../src/match.js";
 import type { Inventory } from "@realmonsters/core";
 
@@ -48,5 +48,19 @@ describe("evidence words", () => {
   it("a shutdown with no rerouting says calls fail", () => {
     expect(FAIL_WORDS.test("were shut down on December 15, 2026, with no automatic rerouting")).toBe(true);
     expect(FAIL_WORDS.test("will be shut down. Requests reroute to x")).toBe(false);
+  });
+});
+
+describe("refresh circuit breaker", () => {
+  it("flags a page that loses many quotes at once, not a normal day's edits", () => {
+    expect(formatShift(102, 50)).toBe(true);   // Mistral, Dec 24, 2026
+    expect(formatShift(169, 4)).toBe(false);   // a busy normal day
+    expect(formatShift(1, 1)).toBe(false);     // a one-entry page losing its row is a real edit
+    expect(formatShift(20, 4)).toBe(false);    // 20% but fewer than 5
+    expect(formatShift(40, 5)).toBe(false);    // 5 but only 12.5%
+    expect(formatShift(30, 5)).toBe(true);     // 5 and 16.7%
+    expect(formatShift(400, 10)).toBe(true);   // 10 at once, however big the page
+    expect(formatShift(3, 3)).toBe(true);      // a whole small page
+    expect(formatShift(2, 2)).toBe(false);
   });
 });

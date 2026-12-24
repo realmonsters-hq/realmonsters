@@ -18,7 +18,7 @@
 import { appendFileSync, existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { effectiveStatus, isoToday, type LifecycleEntry, type LifecycleFile } from "@realmonsters/core";
-import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, keepsReplacement, tokenRe, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
+import { FAIL_WORDS, REDIRECT_WORDS, SOURCE_HOSTS, FORMAT_SHIFT, formatShift, keepsReplacement, tokenRe, datesIn, evidenceGates, hostAllowed, looseText, passesGates } from "../packages/match/src/gates.js";
 import { checkQuote, layerHash, normQuote, parseRobots, robotsVerdict, textLayer, USER_AGENT, type RobotsRules, type TextLayer } from "../packages/ingest/src/index.js";
 
 const arg = (k: string, d?: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -61,6 +61,7 @@ const changed: { url: string; entries: number; firstSeen: boolean }[] = [];
 const missing: { url: string; e: LifecycleEntry }[] = [];
 const outcomeMissing: { url: string; e: LifecycleEntry }[] = [];
 const unreachable: { url: string; why: string }[] = [];
+const shifted: { url: string; missing: number; of: number }[] = [];
 const staleFlips: LifecycleEntry[] = [], recovered: LifecycleEntry[] = [];
 const requoted: { url: string; e: LifecycleEntry; old: string }[] = [];
 
@@ -184,9 +185,13 @@ if (!offline) {
     if (!entries.every(({ e }) => hostAllowed(e))) { unreachable.push({ url, why: "host not on the source allow-list; not fetched" }); continue; }
     const got = await layerFor(url, entries.map((x) => x.e));
     if ("error" in got) { unreachable.push({ url, why: got.error }); continue; }
+    // Circuit breaker: too many quotes gone at once means a format change, not a vendor edit of every row. Nothing on the
+    // page is re-quoted, marked stale or recovered; it is reported first, and the next run checks it again.
+    const shift = formatShift(entries.length, got.missing.length);
+    if (shift) shifted.push({ url, missing: got.missing.length, of: entries.length });
     // Re-quote what the vendor only reworded; what is left is really missing.
     const loose = tableLoose(got.layer);
-    for (const e of [...got.missing]) {
+    for (const e of shift ? [] : [...got.missing]) {
       const q = requote(got.layer, loose, got.kind, e);
       if (!q) continue;
       const old = e.source.quote;
@@ -195,9 +200,9 @@ if (!offline) {
       requoted.push({ url, e, old });
       got.missing.splice(got.missing.indexOf(e), 1);
     }
-    for (const e of got.missing) missing.push({ url, e });
+    if (!shift) for (const e of got.missing) missing.push({ url, e });
     // Verification upkeep: a quote that left the page makes its entry stale; one that is back is re-gated.
-    for (const { e } of entries) {
+    for (const { e } of shift ? [] : entries) {
       const st = e.verification?.state;
       if (got.missing.includes(e)) {
         if (st === "quote-checked" || st === "community" || st === "verified" || st === "machine") { e.verification = { ...e.verification!, state: "stale", staleSince: today }; staleFlips.push(e); }
@@ -242,6 +247,13 @@ const md = (s: string) => s.replace(/[|\\`*_[\]<>]/g, (c) => `\\${c}`);
 const lines: string[] = [];
 lines.push(`# Library refresh ${today}`, "");
 lines.push(`${all.length} entries in ${files.size} files · ${byUrl.size} source pages${offline ? " (offline: sources not checked)" : ""}.`, "");
+if (shifted.length) {
+  lines.push(`## ⚠ Pages that look reformatted: nothing on them was marked stale`, "",
+    `Each lost ${FORMAT_SHIFT.many} or more quotes in one day, ${FORMAT_SHIFT.minMissing} or more that are at least ${FORMAT_SHIFT.fraction * 100}% of the page, or every quote on a page that has ${FORMAT_SHIFT.wholePageMin} or more. That is a format change (or a reader bug), not a vendor editing every row. Their entries keep their state and keep warning. Open the page: if the vendor really removed the rows, edit the entries by hand; if the format changed, fix the reader (\`packages/ingest\`, \`scripts/refresh-data.ts\`).`, "",
+    `| Page | Quotes missing |`, `|---|---|`);
+  for (const s of shifted) lines.push(`| ${s.url} | ${s.missing} of ${s.of} |`);
+  lines.push("");
+}
 lines.push(`| | Count |`, `|---|---|`,
   `| Statuses updated from dates | ${statusChanges.length} |`,
   `| Source pages changed since last check | ${realChanges.length} |`,
@@ -249,6 +261,7 @@ lines.push(`| | Count |`, `|---|---|`,
   `| Quotes no longer on their page | ${missing.length} |`,
   `| Outcome sentences no longer on their page | ${outcomeMissing.length} |`,
   `| Pages that could not be checked | ${unreachable.length} |`,
+  `| Pages that look reformatted (circuit breaker; nothing marked stale) | ${shifted.length} |`,
   `| Entries marked stale (quote gone) / recovered | ${staleFlips.length} / ${recovered.length} |`,
   `| Retirements or end of life in the next 30 days | ${upcoming.length} |`, "");
 if (realChanges.length) {
@@ -294,6 +307,6 @@ let report = lines.join("\n");
 if (report.length > 60_000) report = report.slice(0, 60_000).replace(/\n[^\n]*$/, "") + "\n\n_Report truncated; run the script locally for the full list._\n";
 writeFileSync(reportPath, report);
 
-const reviewNeeded = realChanges.length > 0 || missing.length > 0 || outcomeMissing.length > 0 || requoted.length > 0;
-if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `review_needed=${reviewNeeded}\nstatus_changes=${statusChanges.length}\n`);
+const reviewNeeded = shifted.length > 0 || realChanges.length > 0 || missing.length > 0 || outcomeMissing.length > 0 || requoted.length > 0;
+if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `review_needed=${reviewNeeded}\nstatus_changes=${statusChanges.length}\nformat_shift=${shifted.length}\n`);
 console.log(`refresh-data ${today}: ${statusChanges.length} statuses updated · ${realChanges.length} pages changed · ${requoted.length} re-quoted · ${missing.length} quotes missing · ${unreachable.length} unreachable · ${upcoming.length} due in 30 days → ${reportPath}`);

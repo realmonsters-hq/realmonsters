@@ -42,11 +42,18 @@ jobs:
         run: npx tsx scripts/refresh-data.ts --report "$RUNNER_TEMP/refresh-report.md"
       - name: Lint the dataset
         run: npx tsx scripts/build-dataset.ts --out "$RUNNER_TEMP/dataset"
+      # CI does not run by itself on pull requests this workflow opens (GITHUB_TOKEN), so the same checks run here, on the
+      # refreshed data, before anything is pushed. A failure pushes nothing and fails this run.
+      - name: Typecheck and tests on the refreshed data
+        run: |
+          npx tsc --noEmit -p .
+          npx vitest run
       - name: Open or update the pull request
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           REVIEW_NEEDED: ${{ steps.refresh.outputs.review_needed }}
+          FORMAT_SHIFT: ${{ steps.refresh.outputs.format_shift }}
           COMMUNITY: ${{ steps.community.outputs.community_changes }}
         run: |
           set -euo pipefail
@@ -62,6 +69,7 @@ jobs:
           git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" data-refresh
           title="Library refresh $today"
           if [ "$REVIEW_NEEDED" = "true" ]; then title="$title (review needed)"; fi
+          if [ "${FORMAT_SHIFT:-0}" != "0" ]; then title="$title: $FORMAT_SHIFT page(s) look reformatted"; fi
           if gh pr view data-refresh --repo "$REPO" --json state -q .state 2>/dev/null | grep -q OPEN; then
             gh pr edit data-refresh --repo "$REPO" --title "$title" --body-file "$RUNNER_TEMP/refresh-report.md"
           else
