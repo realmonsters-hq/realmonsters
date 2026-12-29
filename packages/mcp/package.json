@@ -1,6 +1,6 @@
 {
   "name": "@realmonsters/mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "realMonsters local MCP server: tells your coding agent which upstream changes put this repository at risk, with file and line and the vendor's own words. Read-only, offline.",
   "type": "module",
   "bin": {
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@realmonsters/core": "0.0.1",
-    "@realmonsters/scan": "0.1.2",
+    "@realmonsters/scan": "0.1.3",
     "@realmonsters/match": "0.0.1"
   },
   "repository": {
