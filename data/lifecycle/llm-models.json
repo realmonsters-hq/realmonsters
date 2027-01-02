@@ -1,6 +1,6 @@
 {
   "schema": "realmonsters.lifecycle/0.2",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2027-01-02",
   "entries": [
     {
       "upstream": "llm-model:openai/gpt-5",
@@ -5757,10 +5757,11 @@
       "notes": "Section 'Gemini 3 models'. Shutdown date is 'N/A': the endpoint is not shutting down. Vendor text: gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash. API requests are rerouted to the replacement rather than failing.",
       "onRetirement": "redirects",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2027-01-02"
       }
     },
     {
@@ -7381,7 +7382,7 @@
     {
       "upstream": "llm-model:mistral/codestral-2508",
       "cycle": "codestral-2508",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "releaseDate": "2025-07-30",
       "deprecationDate": "2026-11-30",
@@ -7402,7 +7403,7 @@
     {
       "upstream": "llm-model:mistral/codestral-latest",
       "cycle": "codestral-latest",
-      "status": "deprecated",
+      "status": "retired",
       "type": "eol",
       "releaseDate": "2025-07-30",
       "deprecationDate": "2026-11-30",
@@ -8790,10 +8791,11 @@
       },
       "notes": "Current models list, GLM 5.3; lifecycle stage on the model page: GA. Third-party model hosted on the Mistral API (1-month deprecation notice applies to third-party models).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2027-01-02"
       }
     },
     {
@@ -8809,10 +8811,11 @@
       },
       "notes": "Current models list, GLM 5.3; lifecycle stage on the model page: GA. Alias listed alongside zai-glm-5-3. Third-party model hosted on the Mistral API (1-month deprecation notice applies to third-party models).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2027-01-02"
       }
     },
     {
@@ -8828,10 +8831,11 @@
       },
       "notes": "Current models list, GLM 5.3; lifecycle stage on the model page: GA. Floating alias that currently points to GLM 5.3; Mistral warns aliases can change behavior and pricing silently. Third-party model hosted on the Mistral API (1-month deprecation notice applies to third-party models).",
       "verification": {
-        "state": "quote-checked",
+        "state": "stale",
         "method": "live-quote-match",
         "by": "refresh-data",
-        "at": "2026-12-10"
+        "at": "2026-12-10",
+        "staleSince": "2027-01-02"
       }
     },
     {
